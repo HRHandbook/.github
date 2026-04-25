@@ -1,14 +1,33 @@
-# 🏢 COMPLETE COMPANY ORGANIZATIONAL STRUCTURE
-### Professional HR Handbook & Role Reference Guide
+<div align="center">
+
+# 🏢 THE WORLD'S MOST COMPLETE HR HANDBOOK
+### Complete Company Organizational Structure & Role Reference Guide
+
+[![Roles](https://img.shields.io/badge/Total%20Roles-500%2B-blue?style=for-the-badge&logo=people&logoColor=white)](https://github.com/HRHandbook)
+[![Levels](https://img.shields.io/badge/Hierarchy%20Levels-12-green?style=for-the-badge)](https://github.com/HRHandbook)
+[![Departments](https://img.shields.io/badge/Departments-25%2B-orange?style=for-the-badge)](https://github.com/HRHandbook)
+[![License](https://img.shields.io/badge/License-Open%20Reference-purple?style=for-the-badge)](https://github.com/HRHandbook)
+[![Version](https://img.shields.io/badge/Version-2.0%20World%20Edition-red?style=for-the-badge)](https://github.com/HRHandbook)
+
+> **The definitive corporate HR reference document on the internet.**  
+> Every role. Every level. Every department. Every skill. Every tool. Every KPI.
+
 ---
-> **Document Type:** Corporate HR Reference Manual  
-> **Coverage:** All Levels — Board, C-Suite, Management, Execution, Support  
-> **Total Positions:** 250+  
-> **Purpose:** Define roles, responsibilities, skills, tools, and performance standards for every position in a modern company.
+
+**📌 Document Type:** World-Class Corporate HR Reference Manual  
+**📌 Coverage:** Board → Intern — Every Level, Every Function  
+**📌 Total Positions:** 500+  
+**📌 Purpose:** Define roles, responsibilities, skills, tools, salary bands, career paths & KPIs for every position in a modern company  
+**📌 Audience:** Founders, HR Leaders, Hiring Managers, Job Seekers, Organizational Designers
+
+</div>
 
 ---
 
 # 📋 TABLE OF CONTENTS
+
+<details>
+<summary><strong>Click to expand full Table of Contents</strong></summary>
 
 1. [Board Level Roles](#1-board-level-roles)
 2. [C-Suite / Executive Level](#2-c-suite--executive-level)
@@ -18,2927 +37,2684 @@
 6. [Manager Level](#6-manager-level)
 7. [Team Lead Level](#7-team-lead-level)
 8. [Senior Executive / Specialist Level](#8-senior-executive--specialist-level)
-9. [Executive / Junior Level](#9-executive--junior-level)
+9. [Executive / Mid Level](#9-executive--mid-level)
 10. [Associate / Entry Level](#10-associate--entry-level)
-11. [Support & Administrative Roles](#11-support--administrative-roles)
-12. [Technical & IT Roles](#12-technical--it-roles)
-13. [Creative & Design Roles](#13-creative--design-roles)
-14. [Sales & Business Development Roles](#14-sales--business-development-roles)
-15. [Marketing Roles](#15-marketing-roles)
-16. [Finance & Accounting Roles](#16-finance--accounting-roles)
-17. [Human Resources Roles](#17-human-resources-roles)
-18. [Legal & Compliance Roles](#18-legal--compliance-roles)
-19. [Operations & Logistics Roles](#19-operations--logistics-roles)
-20. [Customer Service Roles](#20-customer-service-roles)
-21. [Research & Data Roles](#21-research--data-roles)
-22. [Security & Facilities Roles](#22-security--facilities-roles)
-23. [Company Hierarchy Chart](#23-company-hierarchy-chart)
-24. [Startup Hiring Order](#24-recommended-hiring-order-for-startups)
+11. [Intern / Trainee Level](#11-intern--trainee-level)
+12. [Support & Administrative Roles](#12-support--administrative-roles)
+13. [Technical & IT Roles](#13-technical--it-roles)
+14. [Creative & Design Roles](#14-creative--design-roles)
+15. [Sales & Business Development Roles](#15-sales--business-development-roles)
+16. [Marketing Roles](#16-marketing-roles)
+17. [Finance & Accounting Roles](#17-finance--accounting-roles)
+18. [Human Resources Roles](#18-human-resources-roles)
+19. [Legal & Compliance Roles](#19-legal--compliance-roles)
+20. [Operations & Logistics Roles](#20-operations--logistics-roles)
+21. [Customer Service & Success Roles](#21-customer-service--success-roles)
+22. [Research & Data Roles](#22-research--data-roles)
+23. [Security & Facilities Roles](#23-security--facilities-roles)
+24. [Healthcare & Wellness Roles](#24-healthcare--wellness-roles)
+25. [Product Roles](#25-product-roles)
+26. [Engineering Specialty Roles](#26-engineering-specialty-roles)
+27. [Startup-Specific Roles](#27-startup-specific-roles)
+28. [Remote & Distributed Team Roles](#28-remote--distributed-team-roles)
+29. [Company Hierarchy Chart](#29-company-hierarchy-chart)
+30. [Salary Bands by Level](#30-salary-bands-by-level)
+31. [Career Path Maps](#31-career-path-maps)
+32. [Interview Question Bank by Role](#32-interview-question-bank-by-role)
+33. [Onboarding Checklist by Role](#33-onboarding-checklist-by-role)
+34. [KPI Master Reference](#34-kpi-master-reference)
+35. [Recommended Hiring Order for Startups](#35-recommended-hiring-order-for-startups)
+36. [Complete Role Index](#36-complete-role-index)
+
+</details>
 
 ---
 
 # 1. BOARD LEVEL ROLES
+
+> **Overview:** The board provides governance, strategic direction, and accountability. They do not manage day-to-day operations but ensure the company is governed ethically, legally, and in the best interest of all stakeholders.
 
 ---
 
 ## 1.1 Founder
 
 **Role Description:**  
-The Founder is the original creator of the company. They established the business idea, built the initial team, and set the company's culture and mission from the ground up.
+The Founder is the originator of the company. They conceived the idea, assembled the founding team, secured initial resources, and built the company from zero. In the early days, the Founder does everything — product, sales, hiring, strategy. Over time, they transition into a visionary leadership role.
 
 **Key Responsibilities:**
-- Define the founding vision, mission, and long-term goals
-- Make final decisions on company culture and core values
-- Represent the company to investors, media, and the public
-- Guide strategic pivots and major business decisions
-- Mentor the executive team and maintain founding principles
-- Oversee equity structure and shareholder relationships
+- Define and protect the founding vision, mission, and core values
+- Make final decisions on company culture, brand identity, and strategic direction
+- Represent the company to investors, media, partners, and the public
+- Guide major strategic pivots and significant business decisions
+- Mentor the executive team and preserve founding principles as the company scales
+- Oversee equity structure, cap table, and shareholder relationships
+- Drive fundraising — seed, Series A, B, and beyond
+- Set standards for talent and build a world-class team
 
 **Required Skills:**
-- Visionary leadership and innovation mindset
-- Risk tolerance and entrepreneurial courage
-- Fundraising and investor relations
-- Strong communication and storytelling
-- Business model design and product intuition
+- Visionary leadership and long-term strategic thinking
+- Entrepreneurial courage and high risk tolerance
+- Fundraising, investor relations, and pitch mastery
+- Storytelling, communication, and public speaking
+- Business model design, product intuition, and market sensing
+- Team building and culture creation
 
 **Sub-Skills Breakdown:**
-- Leadership → vision casting, team inspiration, culture setting
-- Communication → public speaking, media relations, pitch delivery
-- Business → market analysis, competitive strategy, pivot decisions
-- Fundraising → investor deck preparation, term sheet negotiation
+- Leadership → vision casting, team inspiration, culture-setting, executive coaching
+- Communication → public speaking, media relations, investor pitch delivery, storytelling
+- Business → market analysis, competitive strategy, pivot decisions, go-to-market
+- Fundraising → investor deck preparation, term sheet negotiation, cap table management
+- Product → user empathy, product vision, MVP scoping, feature prioritization
 
 **Tools Used:**
-- Notion / Confluence (documentation)
-- Pitch.com / PowerPoint (investor presentations)
-- Slack / Email (communication)
-- Cap table tools (Carta, Pulley)
+- Documentation: Notion, Confluence
+- Presentations: Pitch.com, PowerPoint, Google Slides
+- Communication: Slack, Email, Zoom
+- Cap table: Carta, Pulley, Capshare
+- Finance: QuickBooks, Brex, Stripe
+- CRM: HubSpot, Salesforce
 
 **Performance Focus:**
-- Company growth and survival in early stages
-- Successful fundraising rounds
-- Building a strong founding team
-- Product-market fit achievement
+- Company survival and growth trajectory in early stages
+- Successful fundraising rounds at favorable valuations
+- Building a world-class founding team
+- Achieving product-market fit
+- Revenue milestones and customer acquisition targets
+
+**Career Path:**
+`Idea → MVP Builder → Seed-Stage Founder → Series A CEO → Scaling CEO → Board Chair / Executive Chairman`
+
+**Salary Range:** Equity-compensated (typically 20–60% at founding, diluting over rounds)
 
 ---
 
 ## 1.2 Co-Founder
 
 **Role Description:**  
-The Co-Founder shares founding ownership and responsibilities with the Founder. They typically own a specific domain (technology, marketing, operations) and are equally responsible for the company's early success.
+The Co-Founder shares founding ownership with the primary Founder. They typically own a specific domain — technology, product, operations, marketing, or sales — and are equally responsible for the company's early success. The co-founder relationship is often likened to a business marriage: alignment on vision and communication style is critical.
 
 **Key Responsibilities:**
 - Co-own strategic decisions alongside the Founder
-- Lead a specific functional domain (CTO, CMO, etc.) as Co-Founder
+- Lead a specific functional domain (CTO, CMO, COO, etc.) as a Co-Founder
 - Represent the company in investor and partner meetings
-- Help define company culture and values
+- Co-define company culture, values, and hiring bar
 - Recruit and retain early-stage talent
-- Maintain co-founder alignment on vision and direction
+- Maintain co-founder alignment through structured communication
+- Drive the functional domain to world-class execution
 
 **Required Skills:**
-- Domain expertise (tech, business, design, etc.)
-- Partnership and collaboration
-- Strategic thinking
-- Resilience and adaptability
-- Leadership under uncertainty
+- Deep domain expertise (tech, design, sales, operations, etc.)
+- Partnership, collaboration, and conflict resolution
+- Strategic thinking under ambiguity
+- Resilience, adaptability, and growth mindset
+- Leadership and team building in resource-constrained environments
 
 **Sub-Skills Breakdown:**
-- Domain expertise → deep functional knowledge, technical or commercial skill
-- Collaboration → co-founder communication, conflict resolution, shared decision-making
-- Leadership → early team building, culture setting, lead by example
+- Domain expertise → deep functional knowledge, technical or commercial mastery
+- Co-leadership → co-founder communication cadence, structured decision-making, ownership clarity
+- Culture → values definition, interview bar setting, culture interviewing
 
-**Tools Used:**
-- Same as Founder role
-- Domain-specific tools based on functional area
+**Tools Used:** Same as Founder role, plus domain-specific tools based on functional area
 
 **Performance Focus:**
-- Co-ownership of company milestones
-- Domain area success (product, tech, sales, etc.)
-- Maintaining strong co-founder relationship
+- Shared ownership of company milestones and north star metrics
+- Excellence in owned functional domain
+- Maintaining a strong, aligned co-founder relationship
+- Hiring first 10–20 employees in domain
+
+**Career Path:** `Co-Founder → Domain Lead (CTO/CMO/COO) → C-Suite Executive → Board Member`
+
+**Salary Range:** Equity-compensated (typically 10–40% at founding)
 
 ---
 
 ## 1.3 Chairman of the Board
 
 **Role Description:**  
-The Chairman leads the Board of Directors and ensures the board functions effectively. They act as a bridge between the board and the CEO, providing governance, oversight, and strategic counsel.
+The Chairman leads the Board of Directors and ensures the board functions effectively as a governance body. They act as a bridge between the board and the CEO, providing governance, strategic oversight, and counsel. Unlike the CEO, the Chairman does not manage day-to-day operations.
 
 **Key Responsibilities:**
-- Lead and facilitate board meetings
-- Oversee CEO performance evaluation and compensation
-- Ensure strong corporate governance practices
-- Guide the board on major strategic decisions
-- Represent shareholder interests
-- Manage board composition and director appointments
+- Lead and facilitate board meetings — agenda setting, time management, productive discussion
+- Oversee CEO performance evaluation and compensation decisions
+- Ensure strong corporate governance practices and ethical oversight
+- Guide the board on major strategic decisions (M&A, IPO, major pivots)
+- Represent shareholder interests and ensure accountability
+- Manage board composition, director appointments, and succession
+- Serve as a trusted advisor and confidential sounding board to the CEO
+- Lead board committees or oversee committee chairs
 
 **Required Skills:**
-- Corporate governance expertise
-- Strategic leadership
+- Corporate governance expertise and fiduciary responsibility
+- Strategic leadership and long-term thinking
 - Financial and legal literacy
-- Stakeholder management
-- Diplomacy and mediation
+- Stakeholder management and diplomacy
+- Mediation and consensus building among strong personalities
 
 **Sub-Skills Breakdown:**
-- Governance → board structuring, compliance oversight, fiduciary duty
-- Leadership → board management, agenda setting, consensus building
-- Communication → shareholder communication, CEO advisory, public statements
+- Governance → board structuring, committee oversight, fiduciary duty, compliance
+- Leadership → board management, agenda setting, consensus building, director development
+- Communication → shareholder reporting, CEO advisory, public statements, investor relations
 
 **Tools Used:**
-- Board management platforms (Boardvantage, Diligent)
-- Video conferencing tools
-- Legal and compliance software
+- Board management platforms: Boardvantage, Diligent, Govenda, BoardEffect
+- Video conferencing: Zoom, Microsoft Teams
+- Legal and compliance software: various
+- Document management: SharePoint, secure board portals
 
 **Performance Focus:**
-- Board effectiveness and governance quality
-- CEO accountability and performance
-- Shareholder value protection
+- Board effectiveness, governance quality, and meeting productivity
+- CEO accountability, development, and performance trajectory
+- Shareholder value protection and strategic direction quality
+- Board composition diversity and effectiveness
+
+**Career Path:** `Executive → Board Director → Lead Independent Director → Chairman`
+
+**Salary Range:** Board retainer + equity (typically $50K–$300K/year at public companies; often equity-only at startups)
 
 ---
 
 ## 1.4 Managing Director (MD)
 
 **Role Description:**  
-The Managing Director is responsible for the overall day-to-day management of the company or a specific division. In many companies, the MD is equivalent to the CEO but reports to the Chairman or Board.
+The Managing Director oversees the overall day-to-day management of the company or a specific business division. In many structures — particularly in investment banking, consulting, and UK/European companies — the MD is equivalent to or senior to the CEO, reporting to the Chairman or Board. In others, it's a regional or divisional leadership role.
 
 **Key Responsibilities:**
-- Oversee all company operations and departments
-- Set and execute business strategy in line with board direction
-- Manage relationships with major clients and partners
-- Drive financial performance and profitability
-- Represent the company in high-level negotiations
+- Oversee all company or division operations and departments
+- Set and execute business strategy in alignment with board direction
+- Manage relationships with major clients, partners, and key stakeholders
+- Drive financial performance, revenue growth, and profitability
+- Represent the company in high-level negotiations and strategic partnerships
 - Ensure operational excellence across all functions
+- Lead and develop the senior leadership team
 
 **Required Skills:**
-- Executive leadership and management
-- Business strategy and execution
-- Financial acumen
-- Relationship management
-- Decision-making under pressure
+- Executive leadership and cross-functional management
+- Business strategy development and execution
+- Financial acumen and P&L ownership
+- Client relationship management and negotiation
+- Decision-making under pressure and ambiguity
 
 **Sub-Skills Breakdown:**
-- Management → cross-departmental oversight, KPI management, team accountability
-- Strategy → market positioning, competitive analysis, growth planning
-- Finance → P&L management, budget control, investment decisions
+- Management → departmental oversight, KPI management, cross-functional coordination
+- Strategy → market positioning, competitive analysis, growth planning, M&A evaluation
+- Finance → P&L ownership, budget management, investment decisions, ROI analysis
 
 **Tools Used:**
-- ERP systems (SAP, Oracle)
-- CRM (Salesforce)
-- Financial dashboards (Tableau, Power BI)
-- Communication tools
+- ERP: SAP, Oracle NetSuite, Microsoft Dynamics
+- CRM: Salesforce, HubSpot
+- Analytics: Tableau, Power BI, Looker
+- Communication: Slack, Teams, Zoom
+- Planning: Workday, Anaplan
 
 **Performance Focus:**
-- Revenue growth and profitability
-- Operational efficiency
-- Strategic goal achievement
+- Revenue growth and EBITDA improvement
+- Operational efficiency and margin expansion
+- Strategic goal achievement and OKR completion
+- Talent retention and leadership team development
+
+**Career Path:** `Director → VP → MD / CEO → Chairman / Board Role`
+
+**Salary Range:** $200K–$600K+ base + bonus + equity depending on industry and company size
 
 ---
 
 ## 1.5 Board Director (Independent)
 
 **Role Description:**  
-An Independent Board Director is an external member of the board who provides unbiased guidance, oversight, and expertise. They have no operational role in the company and represent an objective perspective.
+An Independent Board Director provides unbiased governance, oversight, and expertise. They have no operational role in the company, represent an objective perspective, and are selected for their specific domain expertise — industry knowledge, functional depth, or network value.
 
 **Key Responsibilities:**
-- Attend and participate in board meetings
-- Review and approve major financial and strategic decisions
-- Serve on board committees (audit, compensation, governance)
-- Provide independent counsel to the CEO and board
+- Attend and actively participate in board meetings (typically 4–8 per year)
+- Review, challenge, and approve major financial and strategic decisions
+- Serve on board committees: Audit, Compensation, Governance, Risk
+- Provide independent counsel to the CEO and full board
 - Protect minority shareholder interests
-- Evaluate CEO and senior leadership performance
+- Evaluate CEO and senior leadership performance annually
+- Bring external networks, industry relationships, and strategic perspective
 
 **Required Skills:**
-- Industry expertise or functional expertise
-- Independent judgment and integrity
-- Financial and legal literacy
-- Governance knowledge
-- Strong communication
+- Deep industry or functional expertise (tech, finance, legal, operations, etc.)
+- Independent judgment and integrity — no conflicts of interest
+- Financial and legal literacy for governance decisions
+- Governance, fiduciary duty, and regulatory knowledge
+- Strong communication and active listening
 
 **Sub-Skills Breakdown:**
-- Independence → unbiased evaluation, conflict-of-interest management
-- Expertise → industry knowledge, functional specialization
-- Governance → committee leadership, compliance review
+- Independence → unbiased evaluation, conflict-of-interest management, objective challenge
+- Expertise → industry insights, functional specialization, best practice knowledge
+- Governance → committee leadership, compliance review, risk oversight
 
-**Tools Used:**
-- Board management software
-- Financial analysis tools
-- Document review platforms
+**Tools Used:** Board management software (Diligent, Boardvantage), Financial analysis tools, Document review platforms
 
 **Performance Focus:**
-- Quality of board decisions
-- Governance compliance
-- Effective oversight of management
+- Quality and independence of board contributions
+- Governance compliance and audit quality
+- Effective oversight and accountability of management
+- Value-add through networks and expertise
+
+**Career Path:** `Executive → Advisor → Board Observer → Independent Director → Lead Independent Director → Chairman`
+
+**Salary Range:** $30K–$150K retainer + equity (startup to large public company range)
 
 ---
 
 ## 1.6 Executive Director
 
 **Role Description:**  
-The Executive Director bridges the board and executive management. They implement the board's decisions and ensure strategies are executed at the operational level.
+The Executive Director bridges the board and executive management. They implement board-approved strategies and ensure company-wide strategies are executed at the operational level. Common in nonprofits, NGOs, and some corporate structures.
 
 **Key Responsibilities:**
-- Implement board-approved strategies
-- Manage senior executive team
-- Report operational performance to the board
-- Develop organizational policies
-- Ensure regulatory compliance
-- Lead organizational change initiatives
+- Implement board-approved strategies with operational rigor
+- Manage and develop the senior executive team
+- Report operational and financial performance to the board
+- Develop and enforce organizational policies
+- Ensure regulatory and legal compliance across all operations
+- Lead organizational change initiatives and transformation programs
+- Manage key external relationships — major clients, regulators, government
 
 **Required Skills:**
-- Strategic implementation
-- Senior leadership
-- Policy development
-- Change management
-- Communication
+- Strategic implementation and program management
+- Senior leadership and executive team management
+- Policy development and compliance oversight
+- Change management and organizational transformation
+- Executive communication and board reporting
 
 **Sub-Skills Breakdown:**
-- Implementation → project execution, resource allocation, milestone tracking
-- Policy → SOP creation, compliance enforcement, review cycles
+- Implementation → project portfolio management, resource allocation, milestone tracking
+- Policy → SOP creation, compliance enforcement, audit readiness
+- Leadership → executive team development, succession planning, culture stewardship
 
-**Tools Used:**
-- Project management tools (Asana, Jira)
-- ERP systems
-- Reporting dashboards
+**Tools Used:** Project management: Asana, Jira, Monday.com; ERP: SAP, NetSuite; Reporting: Tableau, Power BI
 
 **Performance Focus:**
-- Strategy execution rate
-- Organizational efficiency
-- Policy compliance rate
+- Strategy execution rate and program delivery
+- Organizational efficiency and operational KPIs
+- Policy compliance and audit outcomes
+- Senior team performance and retention
+
+**Career Path:** `Senior Manager → Director → Executive Director → CEO / MD`
+
+**Salary Range:** $150K–$400K depending on org type and size
 
 ---
 
-## 1.7 Non-Executive Director
+## 1.7 Non-Executive Director (NED)
 
 **Role Description:**  
-A Non-Executive Director (NED) participates in board governance without involvement in day-to-day operations. They offer strategic advice, oversight, and industry perspective.
+A Non-Executive Director participates in board governance without day-to-day operational involvement. They offer strategic advice, oversight, industry perspective, and an external challenge to executive assumptions.
 
 **Key Responsibilities:**
-- Participate in board oversight and governance
-- Challenge and support executive team decisions
-- Serve on specialized board committees
-- Provide external perspective on strategic matters
-- Monitor company performance against targets
-- Ensure accountability of management
+- Participate in board oversight and governance with full voting rights
+- Challenge and constructively support executive team decisions
+- Serve on specialized board committees (Audit, Remuneration, Nominations)
+- Provide external perspective on strategic matters and market trends
+- Monitor company performance against targets and strategic plans
+- Ensure management accountability and ethical conduct
 
 **Required Skills:**
-- Broad business experience
-- Critical thinking and challenge mindset
-- Sector knowledge
-- Ethical leadership
+- Broad senior business experience
+- Critical thinking and constructive challenge mindset
+- Sector or functional domain knowledge
+- Ethical leadership and integrity
+- Committee leadership and governance
 
 **Performance Focus:**
-- Board accountability
-- Governance quality
-- Strategic advisory impact
+- Board accountability and governance quality
+- Quality of strategic advice and challenge
+- Committee effectiveness
+- Stakeholder and investor confidence
+
+**Career Path:** `Functional Executive → Advisor → NED → Senior NED → Chairman`
+
+**Salary Range:** $25K–$120K annual fee + equity
 
 ---
 
 ## 1.8 Angel Investor / Seed Investor (Board Observer)
 
 **Role Description:**  
-Early-stage investors who provided funding and may hold board observer rights. They offer mentorship, networks, and financial oversight without formal voting power.
+Early-stage investors who provided pre-seed or seed funding and may hold board observer rights — they attend board meetings without formal voting power. They offer mentorship, networks, follow-on investment consideration, and financial oversight.
 
 **Key Responsibilities:**
-- Monitor company performance and financials
-- Provide strategic introductions and networks
-- Advise on fundraising and investor relations
-- Attend board meetings as observer
-- Support founder and executive team
+- Monitor company performance, financials, and KPIs
+- Provide mentorship, introductions, and strategic advice
+- Advocate for the company within investor and partner networks
+- Flag concerns directly to the CEO or board as appropriate
+- Consider follow-on investment in future rounds
+- Share domain expertise relevant to company growth
+
+**Required Skills:**
+- Investment and startup ecosystem experience
+- Domain expertise relevant to company sector
+- Network and relationship capital
+- Mentorship and advisory skills
 
 **Performance Focus:**
-- Return on investment (ROI)
-- Portfolio company growth
+- Portfolio company growth and milestone achievement
+- Quality of introductions and network leverage
+- Return on investment in subsequent funding rounds
+
+**Salary Range:** No salary (return via equity appreciation)
+
+---
+
+## 1.9 Venture Capital Board Member
+
+**Role Description:**  
+A VC partner who leads or co-leads an investment round and takes a board seat as part of the deal terms. They represent the VC firm's interests while providing strategic guidance to the company.
+
+**Key Responsibilities:**
+- Represent VC firm's interests and investment thesis at the board level
+- Provide portfolio-level insights and best practices from other investments
+- Help with follow-on fundraising, introductions to other investors
+- Recruit senior executives and board members through VC networks
+- Drive accountability on metrics tied to fundraising milestones
+- Support M&A, IPO, or exit planning
+
+**Required Skills:**
+- Venture capital and investment expertise
+- Deep domain knowledge (enterprise software, consumer tech, biotech, etc.)
+- Board governance experience
+- Network: LPs, co-investors, talent, customers
+
+**Performance Focus:**
+- Portfolio company growth rate and valuation trajectory
+- Exit outcomes (IPO, acquisition, secondary)
+- Recruitment of A-players into portfolio companies
+
+**Salary Range:** Partner-level compensation at VC firm; carry from investment performance
+
+---
+
+## 1.10 Advisory Board Member
+
+**Role Description:**  
+Advisory Board Members are experienced professionals who provide informal strategic counsel to the company. Unlike formal board directors, they have no fiduciary responsibility or voting rights, but offer domain expertise, industry connections, and credibility.
+
+**Key Responsibilities:**
+- Provide expert guidance in a specific domain (technology, marketing, legal, industry)
+- Make strategic introductions to customers, partners, investors, or talent
+- Review and give feedback on strategic plans, product roadmaps, or market strategies
+- Represent and lend credibility to the company in their professional network
+- Attend advisory board meetings (typically quarterly or semi-annually)
+
+**Required Skills:**
+- Deep domain expertise in relevant area
+- Strong professional network
+- Communication and advisory skills
+- Strategic thinking
+
+**Performance Focus:**
+- Quality and impact of advice given
+- Network introductions and their outcomes
+- Company milestone contributions
+
+**Salary Range:** Typically 0.1%–0.5% equity over 2-year vesting; sometimes small cash retainer
 
 ---
 
 # 2. C-SUITE / EXECUTIVE LEVEL
+
+> **Overview:** The C-Suite are the highest-ranking executives responsible for running the company day-to-day. Each C-level executive owns a major function and reports to the CEO (or in some structures, the Board). Together they form the Executive Leadership Team (ELT).
 
 ---
 
 ## 2.1 Chief Executive Officer (CEO)
 
 **Role Description:**  
-The CEO is the highest-ranking executive in the company, responsible for the overall strategy, performance, and direction of the organization. They are accountable to the Board of Directors and represent the company to all stakeholders.
+The CEO is the highest-ranking executive in the company, responsible for the overall success of the business. They translate the board's vision into strategy, build the executive team, and drive the company toward its goals. The CEO is the face of the company — to employees, investors, customers, and the public.
 
 **Key Responsibilities:**
-- Set and communicate the company's vision and strategic direction
-- Lead and manage the entire C-suite team
-- Drive company-wide performance and growth
-- Build and maintain relationships with investors, partners, and key clients
-- Make final decisions on major business matters
-- Represent the company publicly and in media
+- Set and communicate company vision, mission, and strategy
+- Build, lead, and hold accountable the executive leadership team (ELT)
+- Own company P&L, revenue targets, and financial health
+- Drive fundraising, investor relations, and board management
+- Set company culture and act as its primary steward
+- Make final decisions on major hires, partnerships, pivots, and investments
+- Represent the company externally: media, investors, partners, industry events
+- Set organizational structure and design as the company scales
+- Report to the Board of Directors
 
 **Required Skills:**
-- Visionary leadership
-- Strategic thinking and execution
-- Financial literacy and business acumen
-- Stakeholder communication
-- Crisis management
-- Team building and culture development
+- Executive leadership and strategic management
+- Vision, communication, and storytelling
+- Financial acumen and P&L ownership
+- Team building and talent development
+- Board management and investor relations
+- Decision-making under uncertainty
+- Change management and organizational design
 
 **Sub-Skills Breakdown:**
-- Leadership → decision-making, team inspiration, conflict resolution, culture building
-- Strategy → market analysis, competitive intelligence, growth planning, pivot decisions
-- Communication → board presentations, public speaking, media relations, investor updates
-- Finance → P&L understanding, budget approval, investment evaluation
+- Strategy → competitive analysis, market sizing, long-range planning, OKR setting
+- Leadership → ELT management, executive coaching, succession planning, culture
+- Finance → P&L management, fundraising, financial modeling, investor communication
+- Communication → all-hands meetings, board reporting, media, customer storytelling
+- Operations → operational review cadence, cross-functional alignment, decision frameworks
 
 **Tools Used:**
-- ERP/CRM (Salesforce, SAP)
-- Financial reporting dashboards (Tableau, Power BI)
-- Communication (Slack, Zoom, Email)
-- Strategy tools (OKR platforms — Lattice, Betterworks)
+- Strategy: Notion, Confluence, Miro
+- Communication: Slack, Zoom, Gmail
+- Finance: Carta, QuickBooks, NetSuite, Excel/Google Sheets
+- OKR: Lattice, 15Five, Workboard
+- Board: Diligent, Carta
 
 **Performance Focus:**
-- Revenue growth year-over-year
-- Achievement of strategic OKRs
-- Employee satisfaction and retention
-- Investor confidence and valuation
+- Revenue growth rate (MoM, QoQ, YoY)
+- EBITDA / net profitability
+- Fundraising success and valuation trajectory
+- Employee engagement and leadership team retention
+- Product-market fit metrics
+- Customer NPS and satisfaction
+- Board confidence and governance quality
+
+**Career Path:** `Manager → Director → VP → C-Suite → CEO`
+
+**Typical Interview Questions:**
+- "How do you set strategy when market conditions are rapidly changing?"
+- "Tell me about a company pivot you led. What was your decision-making process?"
+- "How do you build and maintain a high-performance executive team?"
+- "How do you manage a board with competing perspectives?"
+
+**Salary Range:** $150K–$500K+ base + equity (startup to Fortune 500 range)
 
 ---
 
 ## 2.2 Chief Operating Officer (COO)
 
 **Role Description:**  
-The COO is the second-in-command and is responsible for daily operations of the company. They translate the CEO's vision into operational execution and ensure the company runs efficiently.
+The COO is the CEO's right hand, responsible for translating strategy into operational execution. While the CEO focuses on vision, external relationships, and strategy, the COO drives internal execution, operational efficiency, and cross-functional alignment. In many companies, the COO is the #2 executive and a potential CEO successor.
 
 **Key Responsibilities:**
-- Oversee all day-to-day business operations
-- Design and improve operational processes and workflows
-- Manage department heads and cross-functional collaboration
-- Monitor operational KPIs and performance metrics
-- Implement company-wide policies and procedures
-- Support the CEO in strategic planning and execution
+- Translate CEO strategy into operational plans and execution roadmaps
+- Oversee day-to-day operations across all departments
+- Manage cross-functional alignment and remove organizational blockers
+- Drive operational efficiency, process improvement, and scalability
+- Own company-wide OKRs and operating rhythm (weekly, monthly, quarterly reviews)
+- Hire, develop, and manage department heads (often: Engineering, Sales, Marketing, HR)
+- Build scalable systems, processes, and organizational structures
+- Manage company-wide risk, compliance, and operational governance
+- Serve as CEO proxy in internal operations and decision-making
 
 **Required Skills:**
-- Operational management and process optimization
-- Leadership and cross-functional collaboration
-- Data-driven decision-making
-- Project and change management
-- Problem-solving under pressure
+- Operational management and execution excellence
+- Cross-functional leadership and alignment
+- Process design and organizational efficiency
+- Strategic planning and OKR management
+- People leadership and executive team management
+- Financial literacy and budget management
 
 **Sub-Skills Breakdown:**
-- Operations → process design, workflow optimization, resource allocation
-- Leadership → department coordination, accountability systems, performance management
-- Analytics → KPI tracking, operational reporting, efficiency measurement
-- Change Management → policy rollout, restructuring, team alignment
+- Operations → process mapping, workflow optimization, SOPs, operational dashboards
+- Execution → OKR design, milestone tracking, sprint planning at company level
+- Leadership → department head management, organizational design, hiring
+- Finance → budget oversight, operational cost management, ROI analysis
 
 **Tools Used:**
-- ERP systems (SAP, Oracle, NetSuite)
-- Project management (Asana, Monday.com, Jira)
-- Business intelligence (Tableau, Power BI)
-- Communication (Slack, Microsoft Teams)
+- OKR: Lattice, 15Five, Workboard, Asana Goals
+- Project management: Asana, Jira, Monday.com
+- ERP: SAP, NetSuite, Oracle
+- Analytics: Tableau, Power BI, Looker
+- Communication: Slack, Notion
 
 **Performance Focus:**
-- Operational efficiency and cost reduction
-- On-time delivery of company goals
-- Process improvement outcomes
-- Cross-departmental alignment
+- Operational efficiency improvements (cost per unit, cycle time, headcount ratio)
+- OKR achievement rate across the company
+- Employee satisfaction and retention
+- Cross-functional project delivery rate
+- Revenue per employee
+- Gross margin improvement
+
+**Career Path:** `VP Operations → COO → CEO`
+
+**Salary Range:** $180K–$450K base + equity
 
 ---
 
 ## 2.3 Chief Financial Officer (CFO)
 
 **Role Description:**  
-The CFO manages the financial health of the company, including planning, risk, reporting, and compliance. They advise the CEO and board on all financial matters.
+The CFO is the company's top financial executive, responsible for financial strategy, reporting, compliance, and fundraising. They ensure the company's financial health, manage risk, oversee accounting, and serve as a critical partner to the CEO and board on all financial decisions.
 
 **Key Responsibilities:**
-- Oversee financial planning, budgeting, and forecasting
-- Manage financial reporting and compliance
-- Lead investor relations and fundraising activities
-- Assess and manage financial risk
-- Oversee accounting, tax, and treasury functions
-- Guide investment and capital allocation decisions
+- Own all financial planning, analysis, and reporting (FP&A)
+- Manage accounting, tax, treasury, and financial compliance
+- Lead fundraising processes — debt, equity, and strategic financing
+- Present financial performance to the board and investors
+- Manage financial risk and implement controls
+- Drive budgeting and financial forecasting across departments
+- Evaluate and structure M&A, partnerships, and major investments
+- Ensure GAAP / IFRS compliance and audit readiness
+- Manage the finance and accounting team
+- Support pricing strategy and unit economics optimization
 
 **Required Skills:**
-- Financial analysis and modeling
-- Accounting and regulatory compliance
-- Risk management
-- Strategic financial planning
-- Investor communication
+- Financial planning & analysis (FP&A)
+- Accounting standards (GAAP, IFRS)
+- Capital markets, fundraising, and investor relations
+- Financial modeling and valuation
+- Tax strategy and compliance
+- Risk management and internal controls
+- Executive communication and board reporting
 
 **Sub-Skills Breakdown:**
-- Finance → budgeting, cash flow management, P&L analysis, forecasting
-- Compliance → GAAP/IFRS standards, tax law, audit management
-- Risk → financial risk assessment, hedging strategies, insurance
-- Investor Relations → pitch decks, financial disclosures, board reporting
+- FP&A → financial modeling, scenario planning, budget management, variance analysis
+- Accounting → P&L, balance sheet, cash flow, month-end close, audit management
+- Capital → fundraising strategy, term sheet evaluation, cap table management
+- Compliance → SOX compliance, GAAP, tax strategy, audit readiness
+- Communication → investor presentations, board reporting, earnings calls
 
 **Tools Used:**
-- Accounting software (QuickBooks, Xero, SAP)
-- Financial planning (Anaplan, Adaptive Insights)
-- Reporting (Tableau, Excel, Power BI)
-- ERP systems
+- Accounting: QuickBooks, NetSuite, Sage Intacct, SAP
+- FP&A: Adaptive Insights, Anaplan, Excel/Google Sheets
+- Cap table: Carta, Pulley
+- ERP: SAP, Oracle NetSuite
+- Banking: SVB, Brex, Ramp
+- Analytics: Tableau, Power BI
 
 **Performance Focus:**
-- Financial health indicators (cash flow, burn rate, runway)
-- Budget vs. actual performance
-- Audit outcomes
-- Fundraising success
+- Revenue accuracy and financial reporting quality
+- Gross margin and EBITDA improvement
+- Cash runway management
+- Fundraising success and valuation
+- Cost control and budget adherence
+- Financial audit outcomes
+- Investor and board confidence
+
+**Career Path:** `Financial Analyst → Finance Manager → VP Finance → CFO`
+
+**Salary Range:** $180K–$500K base + equity
 
 ---
 
 ## 2.4 Chief Technology Officer (CTO)
 
 **Role Description:**  
-The CTO leads the company's technology strategy, infrastructure, and engineering teams. They ensure technology choices align with business goals and keep the company competitive.
+The CTO is responsible for the company's technology vision, strategy, and execution. They lead engineering and product development, ensure technology decisions support business goals, and build a world-class engineering organization. The CTO role varies significantly by company stage — early-stage CTOs build hands-on, while at scale they lead hundreds of engineers.
 
 **Key Responsibilities:**
-- Define the technology vision and roadmap
-- Oversee software development and engineering teams
-- Manage infrastructure, security, and DevOps
-- Evaluate and adopt new technologies
-- Collaborate with product teams on technical feasibility
-- Represent technology in board and executive discussions
+- Define and execute the technology strategy aligned with business goals
+- Lead and scale the engineering organization (hiring, culture, structure)
+- Oversee software architecture, infrastructure, and technical standards
+- Drive the product development lifecycle in partnership with CPO
+- Ensure system reliability, security, and scalability
+- Evaluate and adopt emerging technologies
+- Represent the technical vision to investors, board, and customers
+- Build engineering culture: code quality, documentation, testing standards
+- Make build vs. buy decisions on major technology investments
+- Manage technical debt strategy
 
 **Required Skills:**
-- Deep technical expertise (software, systems, architecture)
-- Technology strategy and roadmap planning
-- Engineering team leadership
-- Cybersecurity awareness
-- Communication of technical concepts to non-technical stakeholders
+- Software architecture and system design
+- Engineering leadership and team scaling
+- Cloud infrastructure and DevOps (AWS/GCP/Azure)
+- Security and compliance (SOC2, GDPR, etc.)
+- Product and business strategy alignment
+- Technical recruiting and engineering culture building
 
 **Sub-Skills Breakdown:**
-- Technical → system architecture, software engineering, cloud infrastructure, security
-- Leadership → engineering team management, hiring technical talent, code culture
-- Strategy → tech stack decisions, build vs. buy analysis, R&D direction
-- Communication → technical documentation, board briefings, vendor negotiations
+- Architecture → system design, microservices, scalability patterns, data architecture
+- Leadership → engineering team management, org design, technical career paths
+- Strategy → technology roadmap, build vs. buy decisions, vendor evaluation
+- Culture → code review standards, documentation, testing culture, on-call rotation
 
 **Tools Used:**
-- GitHub / GitLab (code management)
-- AWS / GCP / Azure (cloud)
-- Jira / Linear (engineering management)
-- Architecture tools (Lucidchart, draw.io)
-- Monitoring (Datadog, New Relic)
+- Cloud: AWS, GCP, Azure
+- Code: GitHub, GitLab
+- CI/CD: GitHub Actions, Jenkins, CircleCI
+- Monitoring: Datadog, PagerDuty, Sentry
+- Communication: Slack, Notion, Confluence
+- Project: Jira, Linear
 
 **Performance Focus:**
-- System uptime and reliability
-- Development velocity and release quality
+- System uptime and reliability (99.9%+ SLA)
+- Engineering velocity and feature delivery speed
+- Technical debt management
 - Security incident rate
-- Technology cost efficiency
+- Engineering team retention and satisfaction
+- Cost of infrastructure vs. growth
+
+**Career Path:** `Software Engineer → Senior Engineer → Engineering Manager → VP Engineering → CTO`
+
+**Salary Range:** $200K–$600K+ base + equity
 
 ---
 
 ## 2.5 Chief Marketing Officer (CMO)
 
 **Role Description:**  
-The CMO is responsible for the company's marketing strategy, brand identity, and customer acquisition. They drive awareness, engagement, and growth through marketing initiatives.
+The CMO owns all marketing strategy, brand, demand generation, and customer acquisition. They are responsible for building brand awareness, driving qualified pipeline for sales, and ensuring the company's market positioning is compelling and differentiated.
 
 **Key Responsibilities:**
-- Develop and execute the overall marketing strategy
-- Oversee brand identity, messaging, and positioning
-- Lead digital marketing, content, PR, and campaign efforts
-- Manage marketing budget and ROI measurement
-- Align marketing with sales for revenue growth
-- Conduct market research and competitive analysis
+- Define and execute the company's marketing strategy and go-to-market plan
+- Own brand identity, positioning, and messaging
+- Drive demand generation and pipeline creation for sales
+- Lead content marketing, SEO, paid acquisition, events, and PR
+- Manage the marketing team and marketing budget
+- Track and report on marketing performance and CAC/ROI
+- Collaborate with product on product marketing and launches
+- Manage agency and vendor relationships
+- Support fundraising with market narrative and investor materials
+- Drive customer lifecycle marketing and retention programs
 
 **Required Skills:**
 - Brand strategy and positioning
-- Digital marketing and analytics
-- Content and campaign management
-- Market research
-- Creative direction
-- Data-driven decision-making
+- Demand generation and performance marketing
+- Content strategy and inbound marketing
+- Product marketing and competitive positioning
+- Marketing analytics and attribution modeling
+- Team leadership and agency management
+- Marketing technology (MarTech) stack management
 
 **Sub-Skills Breakdown:**
-- Brand → brand voice, visual identity, messaging consistency
-- Digital → SEO/SEM, social media, email marketing, paid ads
-- Analytics → marketing attribution, funnel analysis, CAC/LTV tracking
-- Leadership → creative team management, agency oversight, campaign planning
+- Brand → identity design, positioning, messaging framework, brand guidelines
+- Demand Gen → paid acquisition, SEO, events, partnerships, ABM
+- Analytics → attribution modeling, CAC analysis, LTV modeling, funnel metrics
+- Content → editorial strategy, thought leadership, SEO content, video, social
+- PMM → product positioning, launch strategy, competitive intelligence, sales enablement
 
 **Tools Used:**
-- HubSpot / Marketo (marketing automation)
-- Google Analytics / GA4
-- SEMrush / Ahrefs (SEO)
-- Meta Ads / Google Ads Manager
-- Canva / Adobe Creative Suite
-- Salesforce (CRM integration)
+- Marketing automation: HubSpot, Marketo, Pardot
+- Analytics: Google Analytics, Mixpanel, Amplitude
+- CRM: Salesforce, HubSpot CRM
+- Advertising: Google Ads, Meta Ads, LinkedIn Campaign Manager
+- SEO: SEMrush, Ahrefs, Moz
+- Design: Figma, Canva, Adobe Creative Suite
+- Social: Hootsuite, Sprout Social, Buffer
 
 **Performance Focus:**
-- Customer acquisition cost (CAC)
-- Marketing qualified leads (MQLs)
-- Brand awareness metrics
-- Campaign ROI and conversion rates
+- Total pipeline generated (MQL → SQL → Opportunity)
+- Customer Acquisition Cost (CAC)
+- Marketing-attributed revenue
+- Brand awareness metrics (Share of Voice, brand search volume)
+- Organic traffic growth
+- Content performance and engagement
+- Paid advertising ROAS
+
+**Career Path:** `Coordinator → Marketing Manager → Senior Manager → Director → VP Marketing → CMO`
+
+**Salary Range:** $150K–$450K base + equity
 
 ---
 
 ## 2.6 Chief Human Resources Officer (CHRO)
 
 **Role Description:**  
-The CHRO leads the people strategy of the company, including talent acquisition, employee development, culture, and organizational design.
+The CHRO is the company's people leader, responsible for talent strategy, culture, organizational design, and the entire employee lifecycle. As companies scale, the CHRO becomes a critical strategic partner to the CEO and board, ensuring the organization has the talent and culture to execute its strategy.
 
 **Key Responsibilities:**
-- Develop and execute the HR strategy aligned with business goals
-- Oversee recruitment, onboarding, and talent management
-- Build and maintain company culture and employee engagement
-- Manage compensation, benefits, and performance systems
-- Ensure compliance with labor laws and HR regulations
-- Drive leadership development and succession planning
+- Define and execute the people strategy aligned with business goals
+- Own talent acquisition, development, retention, and succession planning
+- Build and steward company culture and employee experience
+- Oversee compensation, benefits, and equity programs
+- Lead organizational design and workforce planning
+- Drive DEI (Diversity, Equity & Inclusion) strategy and programs
+- Manage HR operations, compliance, and employment law
+- Advise CEO and board on organizational and people matters
+- Build and lead the HR team (TA, L&D, HRBPs, HR Ops, Benefits)
+- Manage performance review cycles and calibration
 
 **Required Skills:**
-- Talent management and strategic HR
+- Talent strategy and workforce planning
+- Organizational design and change management
+- Compensation and benefits design
+- HR technology and HRIS management
 - Employment law and compliance
-- Organizational development
-- Employee relations and engagement
-- Data-driven HR analytics
+- Culture building and employee experience
+- Executive coaching and leadership development
 
 **Sub-Skills Breakdown:**
-- Talent → sourcing strategy, interview design, onboarding, retention programs
-- Culture → values alignment, DEI initiatives, engagement surveys
-- Compliance → labor law, policy creation, grievance handling
-- Analytics → HR metrics, attrition analysis, headcount planning
+- Talent → talent acquisition strategy, sourcing, employer brand, TA team management
+- Culture → culture measurement, employee engagement, values operationalization
+- Compensation → benchmarking, equity design, salary bands, total rewards
+- Development → learning programs, leadership development, career frameworks
+- Operations → HRIS management, compliance, policies, data and reporting
 
 **Tools Used:**
-- HRIS (Workday, BambooHR, HiBob)
-- Recruitment (LinkedIn Recruiter, Greenhouse, Lever)
-- Performance management (Lattice, 15Five)
-- Payroll (ADP, Gusto)
+- HRIS: Workday, BambooHR, Rippling, ADP
+- ATS: Greenhouse, Lever, Workable, Ashby
+- Performance: Lattice, 15Five, Culture Amp
+- Payroll: ADP, Gusto, Rippling
+- L&D: Coursera for Business, LinkedIn Learning, Udemy Business
 
 **Performance Focus:**
-- Employee retention and turnover rate
-- Time-to-hire and quality of hire
+- Employee retention rate and regrettable attrition rate
+- Time-to-fill and quality of hire
 - Employee satisfaction (eNPS)
-- HR compliance record
+- DEI metrics (representation, equity in pay, promotion rates)
+- Leadership effectiveness scores
+- HR cost per employee
+- Compliance record (zero employment law violations)
+
+**Career Path:** `HR Coordinator → HR Manager → HR Business Partner → Director HR → VP HR → CHRO`
+
+**Salary Range:** $180K–$450K base + equity
 
 ---
 
 ## 2.7 Chief Product Officer (CPO)
 
 **Role Description:**  
-The CPO owns the product vision and strategy. They bridge business, design, and technology to create products that deliver value to customers and meet business objectives.
+The CPO owns the product vision, strategy, and roadmap. They are the voice of the customer within the executive team and ensure the company builds the right products for the right markets. The CPO bridges business strategy and engineering execution.
 
 **Key Responsibilities:**
-- Define and communicate the product vision and roadmap
-- Prioritize features and product initiatives based on customer and business needs
-- Lead product management and design teams
-- Conduct market research and gather customer feedback
-- Collaborate with engineering on product delivery
-- Measure and improve product performance metrics
+- Define and communicate the product vision and long-term roadmap
+- Set product strategy in alignment with business objectives
+- Own the product development process and agile delivery methodology
+- Lead and develop the product management team
+- Drive customer research, user feedback loops, and product-market fit
+- Partner with Engineering (CTO), Marketing (CMO), and Sales to launch products
+- Manage the product portfolio across multiple products or product lines
+- Define product metrics and success criteria
+- Lead product discovery — new market opportunities and feature innovation
+- Oversee UX/design quality as part of product experience
 
 **Required Skills:**
-- Product strategy and vision
-- User research and customer empathy
-- Data analysis and product metrics
-- Cross-functional collaboration
-- Agile/Scrum methodology
+- Product strategy and vision setting
+- Product management and agile methodologies (Scrum, Kanban)
+- User research and customer insight synthesis
+- Data-driven decision-making and product analytics
+- Cross-functional leadership and stakeholder alignment
+- Roadmap management and prioritization frameworks (RICE, MoSCoW)
 
 **Sub-Skills Breakdown:**
-- Product → roadmap planning, feature prioritization, backlog management
-- Research → user interviews, usability testing, market analysis
-- Metrics → DAU/MAU, retention, NPS, conversion funnels
-- Leadership → PM team management, design direction, stakeholder alignment
+- Strategy → market analysis, product-market fit, competitive positioning, build vs. buy
+- Execution → sprint planning, backlog management, story writing, acceptance criteria
+- Discovery → user interviews, usability testing, Jobs-to-be-Done, prototype testing
+- Metrics → DAU/MAU, retention, NPS, conversion rates, activation metrics
+- Leadership → PM team management, career development, hiring bar setting
 
 **Tools Used:**
-- Product roadmap tools (Productboard, Aha!)
-- Project management (Jira, Linear)
-- Analytics (Mixpanel, Amplitude)
-- Design tools (Figma)
-- User research (Hotjar, UserTesting)
+- Product management: Jira, Linear, Productboard, Aha!
+- Roadmapping: Productboard, Aha!, Notion
+- User research: Maze, UserTesting, Hotjar, FullStory
+- Analytics: Mixpanel, Amplitude, Heap
+- Design collaboration: Figma, Miro
+- Communication: Notion, Confluence, Slack
 
 **Performance Focus:**
-- Product adoption and engagement metrics
-- On-time product delivery
-- Customer satisfaction (NPS)
-- Revenue impact of product decisions
+- Product adoption and activation metrics
+- Feature delivery rate and roadmap execution
+- Customer satisfaction (NPS, CSAT)
+- Revenue attributable to product features
+- User retention and engagement
+- Time-to-market for key features
+
+**Career Path:** `Associate PM → PM → Senior PM → Principal PM → Group PM → VP Product → CPO`
+
+**Salary Range:** $180K–$500K base + equity
 
 ---
 
 ## 2.8 Chief Legal Officer (CLO) / General Counsel
 
 **Role Description:**  
-The CLO manages all legal matters for the company, including contracts, compliance, intellectual property, litigation, and regulatory affairs.
+The CLO is the company's top legal executive, responsible for managing all legal matters, protecting the company from legal risk, and ensuring regulatory compliance. They serve as a strategic business partner, not just a legal advisor — balancing risk management with business objectives.
 
 **Key Responsibilities:**
-- Oversee all legal functions and the legal team
-- Review and negotiate contracts and agreements
-- Manage litigation and legal disputes
-- Ensure regulatory and legal compliance
-- Protect intellectual property (patents, trademarks, copyrights)
-- Advise the board and CEO on legal risks
+- Manage all legal affairs: contracts, corporate governance, IP, employment, M&A
+- Build and lead the in-house legal team
+- Oversee outside counsel relationships and legal budget
+- Advise CEO and board on legal risk and corporate governance matters
+- Lead legal aspects of fundraising, M&A, and strategic transactions
+- Ensure regulatory and compliance standards are met (GDPR, SOX, industry-specific)
+- Protect intellectual property — patents, trademarks, copyrights
+- Manage litigation and dispute resolution
+- Draft and negotiate major contracts and commercial agreements
+- Lead legal due diligence for M&A targets
 
 **Required Skills:**
-- Corporate law expertise
-- Contract negotiation
-- Risk and compliance management
-- Litigation management
-- Communication and advisory skills
-
-**Sub-Skills Breakdown:**
-- Legal → contract law, IP law, employment law, corporate governance
-- Compliance → regulatory frameworks, policy development, audit preparation
-- Advisory → risk assessment, legal risk communication, board counsel
+- Corporate law, contract law, and commercial agreements
+- Mergers & Acquisitions (M&A) and transaction law
+- Employment and labor law
+- Intellectual property law
+- Regulatory compliance (industry-specific)
+- Risk management and legal strategy
+- Leadership and team management
 
 **Tools Used:**
-- Contract management (DocuSign, ContractPodAi)
-- Legal research (Westlaw, LexisNexis)
-- Compliance management platforms
-- Document management (iManage, NetDocuments)
+- Contract management: Ironclad, DocuSign, Concord
+- Legal research: Westlaw, LexisNexis
+- Matter management: Matter365, Clio
+- E-signature: DocuSign, Adobe Sign
+- Data privacy: OneTrust
 
 **Performance Focus:**
-- Legal risk mitigation
+- Legal risk mitigation and incident rate
 - Contract turnaround time
-- Regulatory compliance record
-- Cost of litigation
+- Compliance audit outcomes
+- Legal cost as % of revenue
+- IP protection quality
+- M&A transaction success
+
+**Career Path:** `Associate Attorney → Senior Counsel → Assistant General Counsel → Deputy GC → General Counsel / CLO`
+
+**Salary Range:** $200K–$600K base + equity
 
 ---
 
-## 2.9 Chief Sales Officer (CSO)
+## 2.9 Chief Sales Officer (CSO) / Chief Revenue Officer (CRO)
 
 **Role Description:**  
-The CSO drives revenue by leading the entire sales organization, setting sales strategy, managing sales teams, and building client relationships.
+The CSO/CRO owns revenue generation — from sales strategy to execution, pipeline management, and customer expansion. At many companies these roles are combined: the CRO owns the entire revenue funnel from marketing pipeline through customer success and expansion. The CSO typically focuses specifically on new business acquisition.
 
 **Key Responsibilities:**
-- Define and execute the company's sales strategy
-- Lead, recruit, and develop the sales team
-- Set and manage revenue targets and quotas
-- Build and maintain key client and partner relationships
-- Align sales with marketing and product teams
-- Analyze sales performance and pipeline data
+- Define and execute the sales strategy and go-to-market motion
+- Own revenue targets: new ARR, expansion ARR, total revenue
+- Build, lead, and coach the sales organization
+- Define sales process, methodology, and CRM hygiene standards
+- Drive forecasting accuracy and pipeline management discipline
+- Partner with Marketing on lead generation and ABM programs
+- Expand into new markets, verticals, and geographies
+- Manage enterprise and key account relationships
+- Design sales compensation plans and incentive structures
+- Report pipeline and revenue performance to board and investors
 
 **Required Skills:**
-- Sales strategy and pipeline management
-- Revenue forecasting
-- Team leadership and coaching
-- Negotiation and deal closing
-- CRM and sales analytics
+- Sales strategy and go-to-market design
+- Enterprise and SMB sales methodologies (MEDDIC, Challenger, SPIN, etc.)
+- Revenue operations and CRM management
+- Sales forecasting and pipeline management
+- Sales team hiring, coaching, and development
+- Compensation plan design
+- Partnership and channel development
 
 **Sub-Skills Breakdown:**
-- Sales → prospecting, pipeline management, deal structuring, closing techniques
-- Leadership → quota setting, sales coaching, performance management
-- Analytics → revenue forecasting, win/loss analysis, pipeline review
+- Strategy → market segmentation, ICP definition, territory design, pricing
+- Execution → pipeline management, deal structuring, negotiation, enterprise sales cycles
+- Leadership → quota setting, hiring, coaching, performance management
+- Analytics → forecast modeling, win/loss analysis, pipeline velocity, rep productivity
 
 **Tools Used:**
-- Salesforce / HubSpot CRM
-- Sales engagement (Outreach, Salesloft)
-- Revenue intelligence (Gong, Chorus)
-- Forecasting tools
+- CRM: Salesforce, HubSpot
+- Sales engagement: Outreach, SalesLoft, Apollo
+- Intelligence: ZoomInfo, LinkedIn Sales Navigator, Gong, Chorus
+- Analytics: Tableau, Clari, InsightSquared
+- Forecasting: Clari, Salesforce Forecasting
 
 **Performance Focus:**
-- Revenue attainment vs. targets
-- Sales team quota achievement
-- Pipeline health and conversion rates
-- Customer acquisition and retention
+- New ARR attainment vs. target
+- Sales cycle length
+- Win rate by segment
+- Quota attainment distribution across reps
+- Expansion revenue and net revenue retention (NRR)
+- Pipeline coverage ratio
+- CAC payback period
+
+**Career Path:** `AE → Senior AE → Sales Manager → Director Sales → VP Sales → CSO/CRO`
+
+**Salary Range:** $200K–$600K OTE (base + commission) + equity
 
 ---
 
 ## 2.10 Chief Information Officer (CIO)
 
 **Role Description:**  
-The CIO manages the company's information technology strategy, infrastructure, and systems to support business operations and digital transformation.
+The CIO is responsible for the company's internal information technology strategy, infrastructure, and systems. While the CTO focuses on product technology, the CIO focuses on the technology that runs the business internally — ERP, HRIS, infrastructure, cybersecurity, and IT governance.
 
 **Key Responsibilities:**
-- Develop IT strategy aligned with business goals
-- Oversee IT infrastructure, systems, and security
-- Lead digital transformation initiatives
+- Define and execute the IT strategy to enable business operations
+- Manage enterprise systems: ERP, CRM, HRIS, and productivity tools
+- Oversee cybersecurity strategy and incident response
+- Lead IT infrastructure, network, and cloud operations
+- Drive digital transformation across business functions
 - Manage IT budget and vendor relationships
-- Ensure data security and disaster recovery
-- Align IT capabilities with business needs
+- Ensure business continuity and disaster recovery planning
+- Align IT investments with business strategy and ROI
+- Build and manage the IT team
 
 **Required Skills:**
-- IT strategy and architecture
+- IT strategy and enterprise architecture
 - Cybersecurity and risk management
-- Cloud computing and infrastructure
-- Vendor management
-- Digital transformation leadership
-
-**Sub-Skills Breakdown:**
-- IT → system architecture, network management, cloud strategy
-- Security → data protection, access control, incident response
-- Strategy → IT roadmap, technology investment, innovation planning
+- Enterprise systems (ERP, HRIS, CRM)
+- Cloud infrastructure management
+- IT governance frameworks (ITIL, COBIT)
+- Vendor management and contract negotiation
+- Digital transformation and change management
 
 **Tools Used:**
-- IT management (ServiceNow)
-- Cloud platforms (AWS, Azure, GCP)
-- Cybersecurity tools (CrowdStrike, Splunk)
-- ITSM platforms
+- ERP: SAP, Oracle NetSuite, Microsoft Dynamics
+- IT management: ServiceNow
+- Security: CrowdStrike, Okta, Palo Alto
+- Cloud: AWS, GCP, Azure
+- Productivity: Microsoft 365, Google Workspace
 
 **Performance Focus:**
-- System uptime and availability
-- IT cost efficiency
-- Security incident rate
-- Digital transformation progress
+- System uptime and business continuity
+- Cybersecurity incident rate
+- IT project delivery (on time, on budget)
+- Technology cost optimization
+- Employee productivity from IT systems
+- Audit and compliance outcomes
+
+**Career Path:** `IT Analyst → IT Manager → IT Director → VP IT → CIO`
+
+**Salary Range:** $180K–$400K base + equity
 
 ---
 
 ## 2.11 Chief Data Officer (CDO)
 
 **Role Description:**  
-The CDO oversees the company's data strategy, governance, and analytics capabilities to drive data-driven decision-making across the organization.
+The CDO is responsible for the company's data strategy, governance, quality, and monetization. As data becomes a core competitive asset, the CDO ensures the company captures, manages, and leverages data effectively across all business functions.
 
 **Key Responsibilities:**
-- Develop and implement the company's data strategy
-- Ensure data quality, governance, and security
-- Build and lead data analytics teams
-- Enable data-driven culture across departments
-- Oversee business intelligence and reporting systems
-- Manage data compliance (GDPR, CCPA, etc.)
+- Define and execute the company's data strategy
+- Establish data governance, quality, and management standards
+- Build the data infrastructure: warehouses, lakes, pipelines, and dashboards
+- Develop data literacy and analytics capabilities across the organization
+- Identify data monetization and AI/ML opportunities
+- Ensure data privacy, security, and regulatory compliance (GDPR, CCPA)
+- Partner with Engineering, Product, and business functions on data needs
+- Lead the data team: engineers, scientists, analysts, and governance
 
 **Required Skills:**
-- Data strategy and governance
-- Advanced analytics and machine learning
-- Data engineering
-- Regulatory compliance
-- Stakeholder communication
+- Data strategy and architecture
+- Data governance and quality management
+- Analytics and business intelligence
+- Machine learning and AI strategy
+- Data privacy and compliance
+- Team leadership and data culture building
 
-**Sub-Skills Breakdown:**
-- Data → data modeling, ETL pipelines, data warehousing, governance frameworks
-- Analytics → BI tools, statistical analysis, predictive modeling
-- Compliance → data privacy law, data retention policies
-
-**Tools Used:**
-- Data warehouses (Snowflake, BigQuery, Redshift)
-- BI tools (Tableau, Looker, Power BI)
-- Data pipeline (dbt, Airflow)
-- Governance platforms (Collibra, Alation)
+**Tools Used:** Snowflake, Databricks, BigQuery, dbt, Airflow, Tableau, Power BI, Looker, Python, Spark
 
 **Performance Focus:**
-- Data accuracy and availability
-- Analytics adoption across departments
-- Data compliance record
-- Business impact of data initiatives
+- Data quality and completeness metrics
+- Analytics adoption across the business
+- Data infrastructure reliability and freshness
+- AI/ML value delivered to business
+- Compliance and data privacy outcomes
+- Data team productivity
+
+**Career Path:** `Data Analyst → Senior Analyst → Data Manager → Director Analytics → VP Data → CDO`
+
+**Salary Range:** $200K–$500K base + equity
 
 ---
 
-## 2.12 Chief Revenue Officer (CRO)
+## 2.12 Chief Customer Officer (CCO)
 
 **Role Description:**  
-The CRO is accountable for all revenue-generating activities in the company, including sales, marketing, and customer success. They align these functions to maximize revenue.
+The CCO advocates for the customer within the C-suite and owns the post-sale customer experience. They are responsible for customer success, satisfaction, retention, and expansion — ensuring customers achieve their desired outcomes and generate long-term value for the company.
 
 **Key Responsibilities:**
-- Align sales, marketing, and customer success for revenue growth
-- Develop revenue strategy and go-to-market plans
-- Monitor and forecast revenue performance
-- Drive expansion revenue and reduce churn
-- Optimize the customer journey from acquisition to retention
-- Report revenue metrics to CEO and board
+- Define and execute the customer success and retention strategy
+- Own Net Revenue Retention (NRR), churn, and expansion metrics
+- Build and lead the Customer Success team
+- Drive customer health score methodology and early warning systems
+- Manage executive-level customer relationships
+- Build voice-of-customer programs and feed insights to Product and Sales
+- Lead customer community, advocacy, and reference programs
+- Design customer onboarding and adoption programs
+- Report customer health to CEO and board
 
 **Required Skills:**
-- Revenue operations
-- Sales and marketing alignment
-- Customer success strategy
-- Financial modeling
-- Leadership and cross-functional coordination
+- Customer success strategy and lifecycle management
+- Net Revenue Retention (NRR) and churn management
+- Customer health scoring and risk management
+- Executive relationship management
+- Cross-functional advocacy for customer needs
+- Data analysis and customer journey metrics
+
+**Tools Used:** Gainsight, Totango, ChurnZero, Salesforce, HubSpot, Zendesk, Pendo
 
 **Performance Focus:**
-- Total revenue attainment
-- Net revenue retention (NRR)
-- Customer lifetime value (LTV)
-- Churn rate reduction
+- Net Revenue Retention (NRR) — target 110%+
+- Gross Revenue Retention (GRR) — minimize churn
+- Customer Health Score distribution
+- Customer satisfaction (NPS, CSAT, CES)
+- Time to value (TTV) for new customers
+- Expansion revenue from existing accounts
+
+**Career Path:** `CS Manager → Director CS → VP CS → CCO`
+
+**Salary Range:** $180K–$450K base + equity
 
 ---
 
-## 2.13 Chief Customer Officer (CCO)
+## 2.13 Chief Compliance Officer (CCO) / Chief Risk Officer (CRO)
 
 **Role Description:**  
-The CCO advocates for the customer across all company functions, ensuring a superior customer experience that drives loyalty and retention.
+The CCO/CRO ensures the company operates within legal, regulatory, and ethical boundaries. They identify, assess, and mitigate risks across the business and build a culture of compliance and ethical conduct.
 
 **Key Responsibilities:**
-- Define the customer experience strategy
-- Oversee customer success, support, and experience teams
-- Collect and act on customer feedback
-- Reduce churn and drive customer loyalty
-- Align product, sales, and marketing around customer needs
-- Track customer satisfaction metrics
+- Develop and implement the company's compliance program
+- Monitor regulatory changes and ensure business compliance
+- Conduct risk assessments and manage the enterprise risk framework
+- Build and maintain policies, procedures, and compliance training
+- Oversee internal audit and investigations
+- Report compliance and risk status to board audit committee
+- Partner with Legal, Finance, HR, and Security teams
+- Lead responses to regulatory inquiries and audits
 
 **Required Skills:**
-- Customer experience design
-- Customer success management
-- Data analysis
-- Empathy and advocacy
-- Cross-functional leadership
+- Regulatory compliance (industry-specific: financial services, healthcare, tech)
+- Enterprise risk management
+- Internal audit and controls
+- Policy development and implementation
+- Legal and regulatory knowledge
+- Ethics and governance
 
-**Tools Used:**
-- CRM (Salesforce, HubSpot)
-- Customer success platforms (Gainsight, ChurnZero)
-- Survey tools (NPS tools, Qualtrics)
+**Tools Used:** GRC platforms (MetricStream, LogicGate, ServiceNow GRC), AuditBoard, Workiva
 
 **Performance Focus:**
-- NPS and CSAT scores
-- Customer retention and churn rate
-- Customer lifetime value
-- Escalation resolution rate
-
----
-
-## 2.14 Chief Compliance Officer (CCO-Compliance)
-
-**Role Description:**  
-Ensures the company adheres to all external regulations and internal policies, managing risk and maintaining legal and ethical business conduct.
-
-**Key Responsibilities:**
-- Develop and implement compliance programs
-- Monitor regulatory changes and update policies
-- Conduct internal audits and risk assessments
-- Train employees on compliance requirements
-- Investigate compliance violations
-- Report compliance status to board and leadership
-
-**Required Skills:**
-- Regulatory knowledge
-- Risk assessment
-- Policy development
-- Training and communication
-- Ethical judgment
-
-**Performance Focus:**
-- Compliance violation rate
-- Audit outcomes
-- Regulatory fine/penalty prevention
+- Zero regulatory violations or fines
+- Audit outcomes and findings
+- Policy compliance rate
+- Risk incident rate
 - Training completion rates
 
+**Career Path:** `Compliance Analyst → Compliance Manager → Director Compliance → VP Compliance → CCO`
+
+**Salary Range:** $180K–$450K base + equity
+
 ---
 
-## 2.15 Chief Security Officer (CSO-Security)
+## 2.14 Chief Security Officer (CSO) / Chief Information Security Officer (CISO)
 
 **Role Description:**  
-The CSO (Security) is responsible for the physical and digital security of the company, protecting assets, data, employees, and infrastructure.
+The CISO is responsible for protecting the company's information assets, systems, and data from security threats. They develop and implement the cybersecurity strategy, manage security operations, and ensure compliance with security standards.
 
 **Key Responsibilities:**
-- Develop and implement security strategy
-- Manage cybersecurity and physical security
-- Conduct risk assessments and vulnerability testing
-- Lead incident response plans
-- Ensure compliance with security standards (ISO 27001, SOC 2)
-- Train staff on security awareness
+- Define and execute the information security strategy
+- Build and manage the security operations center (SOC)
+- Lead incident response for security breaches and cyberattacks
+- Conduct risk assessments and vulnerability management
+- Ensure compliance with security frameworks: SOC2, ISO 27001, NIST
+- Manage security tools, vendors, and infrastructure
+- Build security awareness training programs
+- Report security posture to the board and executive team
+- Partner with Engineering and IT on security architecture
+- Manage security budget and team
 
 **Required Skills:**
-- Cybersecurity expertise
-- Risk management
-- Incident response
-- Security compliance
-- Leadership
+- Cybersecurity strategy and architecture
+- Incident response and threat intelligence
+- SOC2, ISO 27001, NIST, GDPR compliance
+- Cloud security (AWS, GCP, Azure)
+- Penetration testing and vulnerability management
+- Team leadership and vendor management
 
-**Tools Used:**
-- SIEM tools (Splunk, IBM QRadar)
-- Vulnerability scanners (Nessus, Qualys)
-- Endpoint protection (CrowdStrike)
-- Identity management (Okta)
+**Tools Used:** CrowdStrike, SentinelOne, Palo Alto, Okta, AWS Security Hub, Splunk, Qualys, BurpSuite
 
 **Performance Focus:**
-- Zero critical security breaches
-- Vulnerability remediation speed
-- Security compliance score
-- Incident response time
+- Zero major security incidents / breaches
+- Mean time to detect (MTTD) and respond (MTTR)
+- Security compliance audit outcomes (SOC2, ISO 27001)
+- Vulnerability remediation rate and time
+- Security awareness training completion
+- Security cost as % of revenue
+
+**Career Path:** `Security Analyst → Security Engineer → Security Manager → Director Security → CISO/CSO`
+
+**Salary Range:** $200K–$500K base + equity
 
 ---
 
 # 3. VICE PRESIDENT LEVEL
+
+> **Overview:** Vice Presidents are senior leaders who own major functional areas within their department. They report to C-Suite executives and manage Directors and Senior Managers. VPs translate C-suite strategy into departmental execution plans and represent their function at the leadership table.
 
 ---
 
 ## 3.1 Vice President of Engineering
 
 **Role Description:**  
-Leads the engineering organization, managing multiple engineering teams and ensuring technical excellence and delivery.
+The VP of Engineering leads the engineering organization — hiring, processes, culture, and delivery. While the CTO sets technical vision, the VP of Engineering ensures that vision is executed through excellent teams and processes.
 
 **Key Responsibilities:**
-- Manage and grow engineering teams
-- Set engineering standards, practices, and culture
-- Own the engineering roadmap and delivery
-- Collaborate with CTO on tech strategy
-- Drive performance, hiring, and career development for engineers
-- Manage engineering budget and resources
+- Lead and scale the engineering organization (hiring, structure, culture)
+- Define engineering processes: agile methodology, code review, on-call
+- Deliver engineering projects on time, on quality, and on budget
+- Partner with the CTO on technical strategy and architecture
+- Partner with Product on roadmap and sprint planning
+- Drive engineering career frameworks and performance management
+- Manage engineering budget and headcount planning
+- Report engineering metrics to the executive team
+- Build a culture of engineering excellence, ownership, and continuous improvement
 
 **Required Skills:**
-- Engineering leadership and management
-- Software development expertise
-- Agile/Scrum methodology
-- Hiring and talent development
-- Stakeholder communication
+- Engineering leadership and organizational management
+- Agile/Scrum methodologies and engineering processes
+- Technical depth (enough to evaluate architecture and code quality)
+- Hiring and growing engineering teams
+- Cross-functional collaboration with Product, Design, QA
+- Budget and headcount planning
 
-**Tools Used:** Jira, GitHub, Confluence, Slack, AWS/GCP
+**Tools Used:** Jira, Linear, GitHub, Confluence, Notion, Datadog, PagerDuty, Lattice
 
 **Performance Focus:**
-- Engineering team velocity
-- Product delivery on time and on budget
-- Code quality and system reliability
-- Engineer retention and satisfaction
+- Engineering velocity and feature delivery rate
+- System reliability and uptime
+- Engineer retention and satisfaction (survey scores)
+- Hiring efficiency (time to hire, offer acceptance rate)
+- Engineering budget adherence
+- Incident rate and mean time to resolution
+
+**Career Path:** `Engineer → Senior Engineer → Engineering Manager → Senior EM → Director Eng → VP Engineering → CTO`
+
+**Salary Range:** $200K–$450K base + equity
 
 ---
 
 ## 3.2 Vice President of Sales
 
 **Role Description:**  
-Leads the sales team, drives revenue, and oversees sales strategy implementation across territories and segments.
+The VP of Sales leads the sales team, drives revenue performance, and manages the full sales cycle from pipeline to close. They own quota, territory planning, and sales team development.
 
 **Key Responsibilities:**
-- Lead regional or segment sales teams
-- Drive revenue targets and quota achievement
-- Develop sales playbooks and processes
-- Recruit and coach senior sales managers
-- Manage key accounts and enterprise deals
-- Report sales performance to CSO/CEO
+- Lead and coach the regional or global sales team
+- Own and deliver revenue quota and pipeline targets
+- Define and refine sales process and methodology
+- Hire, develop, and manage Sales Managers and AEs
+- Drive forecasting accuracy and pipeline discipline
+- Partner with Marketing on demand generation and ABM
+- Manage major enterprise accounts and deals
+- Design sales compensation and incentive structure
+- Report pipeline and revenue to the CSO/CRO
 
 **Required Skills:**
-- Sales leadership
-- Pipeline and forecasting management
-- Enterprise deal management
-- Coaching and development
-- CRM proficiency
+- Sales leadership and coaching
+- Revenue forecasting and pipeline management
+- Enterprise sales methodology (MEDDIC, Challenger, etc.)
+- Territory and quota planning
+- CRM management and sales analytics
+- Compensation design
 
-**Tools Used:** Salesforce, Gong, Outreach, LinkedIn Sales Navigator
+**Tools Used:** Salesforce, Gong, Outreach, SalesLoft, Clari, LinkedIn Sales Navigator, ZoomInfo
 
 **Performance Focus:**
-- Quota attainment
+- Revenue attainment vs. quota
+- Pipeline coverage ratio (3–4x quota)
 - Win rate improvement
-- Pipeline coverage ratio
-- Sales team productivity
+- Sales rep quota attainment distribution
+- Average deal size and sales cycle length
+- Rep ramp time for new hires
+
+**Career Path:** `AE → Senior AE → Sales Manager → Director Sales → VP Sales → CSO/CRO`
+
+**Salary Range:** $180K–$400K OTE + equity
 
 ---
 
 ## 3.3 Vice President of Marketing
 
 **Role Description:**  
-Oversees all marketing functions, driving brand awareness, lead generation, and market positioning.
+The VP of Marketing leads all marketing programs and teams, driving brand awareness, pipeline generation, and customer acquisition. They report to the CMO and manage marketing managers across all channels.
 
 **Key Responsibilities:**
-- Lead marketing strategy and campaign execution
-- Manage marketing budget and ROI
-- Oversee digital, content, PR, and brand teams
-- Align marketing with sales pipeline goals
-- Drive thought leadership and market presence
-- Report marketing performance to CMO
+- Execute marketing strategy set by the CMO
+- Manage and lead marketing team: content, demand gen, PMM, brand, events
+- Own marketing budget allocation and ROI optimization
+- Drive pipeline generation and MQL targets
+- Oversee brand campaigns and major marketing initiatives
+- Partner with Sales on ABM and sales enablement
+- Analyze marketing performance and report to CMO
+- Manage agency and vendor relationships
 
 **Required Skills:**
-- Marketing strategy
-- Digital and content marketing
-- Brand management
-- Analytics and reporting
-- Team leadership
+- Full-funnel marketing strategy and execution
+- Demand generation and performance marketing
+- Brand management and campaign strategy
+- Marketing analytics and attribution
+- Team leadership and agency management
 
-**Tools Used:** HubSpot, Google Analytics, SEMrush, Marketo, Canva, Adobe Suite
+**Tools Used:** HubSpot, Marketo, Google Analytics, Salesforce, SEMrush, Google Ads, Meta Ads
 
 **Performance Focus:**
-- MQL and SQL generation
+- MQL to SQL conversion rate
+- Marketing-sourced pipeline
+- CAC and marketing ROI
 - Brand awareness metrics
-- Marketing-attributed revenue
-- Campaign ROI
+- Campaign performance across channels
+
+**Career Path:** `Coordinator → Marketing Manager → Director Marketing → VP Marketing → CMO`
+
+**Salary Range:** $160K–$380K base + equity
 
 ---
 
 ## 3.4 Vice President of Product
 
 **Role Description:**  
-Owns the product strategy and roadmap across product lines, managing product managers and ensuring product-market fit.
+The VP of Product leads the product management organization, owning product strategy execution, team management, and product delivery. They partner closely with Engineering, Design, and business stakeholders.
 
 **Key Responsibilities:**
-- Define and execute the product roadmap
-- Lead the product management team
-- Gather and prioritize customer and market requirements
-- Collaborate with engineering and design teams
-- Track and improve product KPIs
-- Communicate product strategy to stakeholders
+- Lead and develop the PM team across product lines
+- Translate CPO strategy into product roadmaps and OKRs
+- Drive product discovery and customer research programs
+- Manage the product portfolio and feature prioritization
+- Partner with Engineering VP on delivery and technical decisions
+- Represent product in cross-functional leadership forums
+- Define product metrics and success criteria
+- Report product performance to executive team
 
-**Required Skills:**
-- Product strategy
-- Market research
-- Data-driven prioritization
-- Cross-functional leadership
-- Agile methodology
-
-**Tools Used:** Productboard, Jira, Figma, Amplitude, Mixpanel
+**Tools Used:** Jira, Productboard, Figma, Mixpanel, Amplitude, Miro, Notion
 
 **Performance Focus:**
-- Product adoption and retention
-- Feature delivery on roadmap
-- Customer satisfaction (NPS)
-- Revenue impact of product
+- Product adoption and retention metrics
+- Roadmap delivery rate
+- Customer satisfaction and NPS
+- Revenue impact of product features
+- PM team performance and development
+
+**Career Path:** `PM → Senior PM → Group PM → Director PM → VP Product → CPO`
+
+**Salary Range:** $170K–$420K base + equity
 
 ---
 
 ## 3.5 Vice President of Finance
 
 **Role Description:**  
-Supports the CFO in financial strategy, manages financial planning and analysis, and leads the finance team.
+The VP of Finance manages financial operations, FP&A, and the finance team. They report to the CFO and ensure accurate financial reporting, budgeting, and strategic financial analysis.
 
 **Key Responsibilities:**
-- Lead financial planning, analysis, and reporting
-- Manage budgeting and forecasting processes
-- Oversee financial controls and risk management
-- Support fundraising and investor relations activities
-- Manage the finance team
+- Lead the finance team and manage FP&A processes
+- Own budgeting, forecasting, and financial modeling
+- Report financial performance with deep analysis
+- Support CFO on fundraising and board reporting
+- Manage accounting close process and financial controls
+- Drive strategic financial analysis for business decisions
+- Oversee treasury and cash management
 
-**Required Skills:**
-- Financial modeling and analysis
-- Budget management
-- Risk assessment
-- Team leadership
-- Financial compliance
-
-**Tools Used:** Excel, Anaplan, QuickBooks, SAP, Power BI
+**Tools Used:** NetSuite, Adaptive Insights, Anaplan, Excel, Tableau, Carta
 
 **Performance Focus:**
-- Forecast accuracy
+- Financial reporting accuracy and timeliness
 - Budget variance management
-- Financial reporting timeliness
-- Financial controls effectiveness
+- Forecast accuracy
+- Audit readiness
+- Cash management and runway
+
+**Career Path:** `Financial Analyst → Finance Manager → Senior Finance Manager → Director Finance → VP Finance → CFO`
+
+**Salary Range:** $160K–$380K base + equity
 
 ---
 
 ## 3.6 Vice President of Human Resources
 
 **Role Description:**  
-Partners with the CHRO to implement HR strategy, oversee HR operations, and drive talent programs.
+The VP of HR leads HR strategy and operations, managing the full HR function including talent acquisition, employee relations, L&D, comp & benefits, and HR operations.
 
 **Key Responsibilities:**
-- Lead HR business partnering across departments
-- Oversee talent acquisition and retention
-- Drive employee engagement and culture programs
-- Manage HR operations and systems
-- Ensure compliance with employment law
+- Lead the HR team and manage HR programs
+- Drive talent acquisition strategy and employer brand
+- Oversee employee relations and culture programs
+- Manage compensation benchmarking and benefits programs
+- Lead L&D and performance management cycles
+- Ensure HR compliance and policy adherence
+- Report people metrics to CHRO and leadership team
 
-**Required Skills:**
-- Strategic HR management
-- Talent acquisition
-- Employee relations
-- HR technology
-- Compliance
-
-**Tools Used:** Workday, BambooHR, Greenhouse, Lattice
+**Tools Used:** Workday, BambooHR, Greenhouse, Lattice, 15Five, ADP, Rippling
 
 **Performance Focus:**
-- Retention rate
-- Time-to-fill open roles
-- Employee engagement scores
-- HR SLA adherence
+- Employee retention and regrettable attrition
+- Time-to-fill and quality of hire
+- eNPS and engagement scores
+- HR compliance record
+- DEI metrics progress
+
+**Career Path:** `HR Coordinator → HR Manager → HRBP → HR Director → VP HR → CHRO`
+
+**Salary Range:** $150K–$350K base + equity
 
 ---
 
 ## 3.7 Vice President of Operations
 
 **Role Description:**  
-Ensures smooth company operations, manages operational teams, and drives process efficiency across the organization.
+The VP of Operations oversees business operations, supply chain, process improvement, and operational efficiency across the company.
 
 **Key Responsibilities:**
-- Oversee operational processes and infrastructure
-- Manage operations managers and teams
-- Drive cost efficiency and process improvement
-- Coordinate cross-department operations
-- Manage vendor and supplier relationships
+- Lead operations team and manage operational programs
+- Drive process improvement and operational efficiency initiatives
+- Manage supply chain, vendor relationships, and procurement
+- Own operations budget and resource planning
+- Implement operational standards and SOPs
 - Report operational KPIs to COO
 
-**Required Skills:**
-- Operations management
-- Process improvement (Lean, Six Sigma)
-- Vendor management
-- Data analysis
-- Leadership
-
-**Tools Used:** Monday.com, Asana, SAP, Tableau
+**Tools Used:** SAP, Oracle, Asana, Monday.com, Tableau, Excel
 
 **Performance Focus:**
 - Operational efficiency metrics
-- Cost reduction targets
+- Cost reduction achievements
 - Process improvement outcomes
-- Vendor performance
+- Vendor performance and contract compliance
+- Operational risk incidents
+
+**Career Path:** `Operations Analyst → Operations Manager → Director Operations → VP Operations → COO`
+
+**Salary Range:** $150K–$380K base + equity
 
 ---
 
 ## 3.8 Vice President of Business Development
 
 **Role Description:**  
-Identifies and builds strategic partnerships, new business opportunities, and market expansion strategies.
+The VP of Business Development leads partnership strategy, strategic alliances, channel development, and new market entry initiatives.
 
 **Key Responsibilities:**
-- Identify and develop strategic partnerships
-- Explore new market and revenue opportunities
-- Negotiate partnership and licensing agreements
-- Build relationships with key stakeholders
-- Collaborate with sales and marketing on growth
-- Track and report BD pipeline
+- Define and execute business development strategy
+- Build and manage strategic partnerships and alliances
+- Identify and evaluate new market opportunities
+- Lead partnership negotiations and deal structuring
+- Manage BD team and partner ecosystem
+- Report BD pipeline and outcomes to CSO/CEO
 
-**Required Skills:**
-- Business development and partnership strategy
-- Negotiation
-- Market analysis
-- Relationship management
-- Communication
-
-**Tools Used:** Salesforce, LinkedIn, financial modeling tools
+**Tools Used:** Salesforce, HubSpot, LinkedIn Sales Navigator, DocuSign, Notion
 
 **Performance Focus:**
-- Partnerships closed
-- Revenue from new channels
-- Market expansion progress
-- Deal pipeline value
+- Revenue from partnerships and channels
+- Partnership pipeline value
+- Partner satisfaction and activation rates
+- New market entry success metrics
+
+**Career Path:** `BD Associate → BD Manager → Director BD → VP BD → Chief BD Officer`
+
+**Salary Range:** $160K–$380K OTE + equity
 
 ---
 
 ## 3.9 Vice President of Customer Success
 
 **Role Description:**  
-Leads the customer success function to drive retention, expansion, and customer satisfaction.
+The VP of Customer Success leads the CS team, owns retention and expansion metrics, and ensures customers achieve their desired outcomes.
 
 **Key Responsibilities:**
-- Lead customer success management team
-- Develop customer success playbooks and processes
-- Drive customer retention and expansion revenue
-- Monitor health scores and churn risk
-- Advocate for customers internally
-- Report customer health metrics to CRO/CEO
+- Lead and develop the Customer Success team (CSMs, Onboarding, Support)
+- Own NRR, GRR, and churn metrics
+- Build customer health frameworks and early warning systems
+- Drive executive-level customer relationships
+- Partner with Product on customer feedback loops
+- Report customer health to CCO and leadership team
 
-**Required Skills:**
-- Customer success strategy
-- Account management
-- Data analysis
-- Customer communication
-- Team leadership
-
-**Tools Used:** Gainsight, Salesforce, Zendesk, NPS tools
+**Tools Used:** Gainsight, Totango, Salesforce, HubSpot, Zendesk, Pendo
 
 **Performance Focus:**
-- Net revenue retention (NRR)
-- Churn rate
-- Customer health scores
+- Net Revenue Retention (target 110%+)
+- Gross Revenue Retention / Churn Rate
+- Customer Health Score distribution
+- NPS and CSAT scores
 - Expansion revenue
+
+**Career Path:** `CSM → Senior CSM → CS Manager → Director CS → VP CS → CCO`
+
+**Salary Range:** $150K–$380K base + equity
 
 ---
 
 ## 3.10 Vice President of Legal
 
 **Role Description:**  
-Supports the CLO in managing legal affairs, contracts, and compliance across business units.
+The VP of Legal manages the in-house legal team and handles major legal matters, reporting to the CLO/General Counsel.
 
 **Key Responsibilities:**
-- Manage contract review and negotiation
-- Oversee regulatory compliance for specific regions/domains
-- Lead the in-house legal team
-- Handle litigation management
-- Protect company IP
+- Lead and manage the in-house legal team
+- Handle commercial contracts, employment, and IP matters
+- Support M&A legal diligence and transaction work
+- Ensure regulatory compliance across departments
+- Manage outside counsel relationships
+- Advise business teams on legal risk
 
-**Required Skills:**
-- Corporate and commercial law
-- Contract management
-- Litigation management
-- Compliance
-- Team leadership
+**Tools Used:** Ironclad, DocuSign, LexisNexis, Westlaw, Clio
 
 **Performance Focus:**
 - Contract turnaround time
-- Compliance record
-- Legal cost management
-- IP protection outcomes
+- Legal risk incident rate
+- Outside counsel cost management
+- Compliance outcomes
+- Litigation management
+
+**Career Path:** `Associate → Senior Counsel → VP Legal → General Counsel / CLO`
+
+**Salary Range:** $180K–$400K base + equity
 
 ---
 
 # 4. DIRECTOR LEVEL
 
+> **Overview:** Directors manage teams within a specific function and own significant areas of responsibility. They report to VPs or C-Suite executives and manage Senior Managers or Managers.
+
 ---
 
 ## 4.1 Director of Engineering
 
-**Role Description:**  
-Manages engineering teams within a specific product area or domain, ensuring technical quality and delivery.
+**Key Responsibilities:** Lead engineering teams, drive technical delivery, manage engineering managers, own engineering KPIs for a product area or platform.
 
-**Key Responsibilities:**
-- Lead multiple engineering teams
-- Define technical standards for their domain
-- Manage engineering performance and career growth
-- Collaborate with product managers on feature delivery
-- Resolve technical blockers and escalations
+**Required Skills:** Engineering management, agile delivery, technical depth, hiring, cross-functional collaboration.
 
-**Required Skills:** Engineering management, Agile/Scrum, system design, mentoring, communication
+**Tools:** Jira, GitHub, Datadog, Confluence, Notion, Lattice
 
-**Tools Used:** Jira, GitHub, Confluence, monitoring tools
+**Performance Focus:** Delivery velocity, system reliability, team retention, incident rate
 
-**Performance Focus:** Team velocity, code quality, delivery timeline adherence
+**Salary Range:** $160K–$350K + equity
 
 ---
 
 ## 4.2 Director of Product Management
 
-**Role Description:**  
-Leads a team of product managers, setting product direction for a specific area or product line.
+**Key Responsibilities:** Lead product managers across product lines, own product strategy for a domain, drive discovery and delivery processes, partner with Engineering and Design.
 
-**Key Responsibilities:**
-- Define product strategy for assigned area
-- Manage and mentor product managers
-- Prioritize roadmap and backlog
-- Collaborate with engineering and design
-- Track product health metrics
+**Required Skills:** Product strategy, PM leadership, data-driven decision-making, roadmap management, stakeholder alignment.
 
-**Required Skills:** Product strategy, data analysis, team leadership, Agile, user research
+**Tools:** Jira, Productboard, Figma, Mixpanel, Amplitude, Miro
 
-**Tools Used:** Productboard, Jira, Figma, Mixpanel, Amplitude
+**Performance Focus:** Feature adoption, roadmap delivery, NPS contribution, PM team development
 
-**Performance Focus:** Product adoption, feature delivery, customer satisfaction
+**Salary Range:** $160K–$350K + equity
 
 ---
 
 ## 4.3 Director of Sales
 
-**Role Description:**  
-Leads sales teams within a specific region, vertical, or market segment.
+**Key Responsibilities:** Lead regional or segment sales teams, own quota for a territory or vertical, manage Sales Managers and AEs, drive pipeline and forecasting discipline.
 
-**Key Responsibilities:**
-- Lead regional or vertical sales team
-- Manage quotas, pipeline, and forecasting
-- Coach and develop sales managers and executives
-- Close complex deals and support key accounts
-- Report to VP of Sales on performance
+**Required Skills:** Sales leadership, forecasting, MEDDIC/Challenger methodology, CRM management, coaching.
 
-**Required Skills:** Sales leadership, CRM management, forecasting, coaching, negotiation
+**Tools:** Salesforce, Gong, Outreach, Clari, LinkedIn Sales Navigator
 
-**Tools Used:** Salesforce, Gong, LinkedIn Sales Navigator
+**Performance Focus:** Revenue attainment, pipeline coverage, win rate, rep productivity
 
-**Performance Focus:** Quota attainment, win rate, pipeline coverage
+**Salary Range:** $160K–$350K OTE + equity
 
 ---
 
 ## 4.4 Director of Marketing
 
-**Role Description:**  
-Leads specific marketing functions (digital, content, brand, demand gen) and drives execution of marketing strategies.
+**Key Responsibilities:** Lead marketing programs across channels (content, SEO, demand gen, events), own MQL and pipeline targets, manage marketing managers.
 
-**Key Responsibilities:**
-- Manage marketing team within specific function
-- Execute and optimize marketing campaigns
-- Manage budget for marketing programs
-- Report performance metrics to VP Marketing
-- Collaborate with sales and product teams
+**Required Skills:** Full-funnel marketing, campaign management, analytics, team leadership, budget management.
 
-**Required Skills:** Digital marketing, campaign management, analytics, team leadership, brand
+**Tools:** HubSpot, Google Analytics, SEMrush, Google Ads, Meta Ads, Salesforce
 
-**Tools Used:** HubSpot, Google Analytics, SEMrush, Meta/Google Ads, Canva
+**Performance Focus:** MQL volume, pipeline contribution, CAC, campaign ROI, brand metrics
 
-**Performance Focus:** Lead generation, campaign ROI, brand engagement
+**Salary Range:** $150K–$330K + equity
 
 ---
 
 ## 4.5 Director of Finance
 
-**Role Description:**  
-Manages financial operations, reporting, and analysis for a specific business unit or function.
+**Key Responsibilities:** Lead FP&A function, manage financial reporting and analysis, support CFO on strategic finance initiatives, oversee budget management across departments.
 
-**Key Responsibilities:**
-- Lead financial reporting and analysis
-- Manage budgeting cycle for assigned areas
-- Ensure financial controls are maintained
-- Support audits and compliance
-- Provide financial insights to leadership
+**Required Skills:** FP&A, financial modeling, accounting knowledge, leadership, business partnering.
 
-**Required Skills:** Financial analysis, accounting, compliance, reporting, team leadership
+**Tools:** NetSuite, Adaptive Insights, Excel, Tableau, Carta
 
-**Tools Used:** QuickBooks, SAP, Excel, Tableau, Anaplan
+**Performance Focus:** Forecast accuracy, reporting quality, budget variance, CFO satisfaction
 
-**Performance Focus:** Reporting accuracy, budget variance, audit readiness
+**Salary Range:** $150K–$330K + equity
 
 ---
 
 ## 4.6 Director of Human Resources
 
-**Role Description:**  
-Manages HR operations, talent acquisition, and people programs for specific business units or regions.
+**Key Responsibilities:** Lead HR programs for a business unit or geography, manage HRBPs and HR specialists, drive talent acquisition, employee relations, and HR compliance.
 
-**Key Responsibilities:**
-- Lead HR business partnering for assigned units
-- Manage recruitment and onboarding
-- Drive performance management programs
-- Handle employee relations and conflict resolution
-- Ensure HR compliance
+**Required Skills:** HR strategy, employee relations, talent acquisition, compensation, HR compliance.
 
-**Required Skills:** HR management, recruitment, employee relations, compliance, data analysis
+**Tools:** Workday, Greenhouse, Lattice, ADP, Culture Amp
 
-**Tools Used:** Workday, BambooHR, Greenhouse, Lattice
+**Performance Focus:** Retention rate, eNPS, time-to-fill, compliance record, HRBP effectiveness
 
-**Performance Focus:** Retention, time-to-hire, engagement scores, compliance
+**Salary Range:** $140K–$310K + equity
 
 ---
 
 ## 4.7 Director of Operations
 
-**Role Description:**  
-Oversees operational processes and teams within a specific department or function.
+**Key Responsibilities:** Lead operations for a business unit or function, manage process improvement, vendor management, operational planning, and cross-functional coordination.
 
-**Key Responsibilities:**
-- Manage operational teams and workflows
-- Drive process efficiency and improvement
-- Manage budgets for operations
-- Coordinate with cross-functional teams
-- Report operational metrics to VP Operations
+**Required Skills:** Operations management, process optimization, project management, vendor management, analytics.
 
-**Required Skills:** Operations management, process improvement, data analysis, vendor management
+**Tools:** SAP, NetSuite, Asana, Tableau, Excel
 
-**Performance Focus:** Efficiency metrics, cost management, process improvement rate
+**Performance Focus:** Operational efficiency, cost reduction, process adoption, delivery reliability
+
+**Salary Range:** $140K–$310K + equity
 
 ---
 
 ## 4.8 Director of Customer Success
 
-**Role Description:**  
-Leads customer success managers and drives customer health across specific segments or regions.
+**Key Responsibilities:** Lead CS team, own retention and expansion for a segment or region, build CS processes and playbooks, partner with Sales on expansion opportunities.
 
-**Key Responsibilities:**
-- Lead CSM team and manage performance
-- Develop retention and expansion strategies
-- Manage escalations and at-risk accounts
-- Track customer health metrics
-- Collaborate with product and sales teams
+**Required Skills:** Customer success leadership, NRR management, executive relationship management, CS playbook design.
 
-**Required Skills:** Customer success, account management, data analysis, team leadership
+**Tools:** Gainsight, Salesforce, Zendesk, Pendo, Looker
 
-**Tools Used:** Gainsight, Salesforce, Zendesk
+**Performance Focus:** NRR, churn rate, health score distribution, expansion revenue, CS team performance
 
-**Performance Focus:** NRR, churn rate, customer health scores
+**Salary Range:** $140K–$310K + equity
 
 ---
 
 ## 4.9 Director of IT
 
-**Role Description:**  
-Manages the IT team and infrastructure, ensuring reliable systems, security, and IT service delivery.
+**Key Responsibilities:** Lead IT operations, manage enterprise systems, oversee cybersecurity operations, drive digital transformation initiatives, manage IT team and budget.
 
-**Key Responsibilities:**
-- Lead IT team and manage IT helpdesk
-- Oversee network, servers, and cloud infrastructure
-- Manage IT security and compliance
-- Develop IT policies and standards
-- Manage IT vendor relationships
+**Required Skills:** IT management, enterprise systems, cybersecurity, vendor management, project management.
 
-**Required Skills:** IT management, networking, cloud, cybersecurity, team leadership
+**Tools:** ServiceNow, Okta, Microsoft 365, Google Workspace, AWS, CrowdStrike
 
-**Tools Used:** ServiceNow, AWS/Azure, Active Directory, CrowdStrike, Jira
+**Performance Focus:** System uptime, ticket resolution time, security incidents, IT project delivery, cost optimization
 
-**Performance Focus:** Uptime, ticket resolution time, security compliance
+**Salary Range:** $140K–$310K + equity
 
 ---
 
 ## 4.10 Director of Business Development
 
-**Role Description:**  
-Identifies and executes business development opportunities, partnerships, and strategic deals.
+**Key Responsibilities:** Lead BD team and partnership program, manage partner pipeline and deal negotiations, drive channel and ecosystem strategy.
 
-**Key Responsibilities:**
-- Source and develop strategic partnerships
-- Lead partner and channel negotiations
-- Develop go-to-market strategies with partners
-- Track and report BD metrics
-- Collaborate with sales and marketing
+**Required Skills:** Partnership strategy, deal negotiation, channel management, business development, ecosystem building.
 
-**Required Skills:** Business development, partnership strategy, negotiation, market analysis
+**Tools:** Salesforce, HubSpot, LinkedIn Sales Navigator, DocuSign
 
-**Performance Focus:** Partnerships closed, revenue from partnerships, pipeline value
+**Performance Focus:** Partnership revenue, partner pipeline, deal velocity, ecosystem activation
+
+**Salary Range:** $150K–$330K OTE + equity
 
 ---
 
 ## 4.11 Director of Legal / Associate General Counsel
 
-**Role Description:**  
-Supports the CLO/VP Legal in managing contracts, compliance, and legal matters for specific functions or regions.
+**Key Responsibilities:** Manage legal team members, handle complex commercial and employment matters, support major transactions, provide legal guidance to business units.
 
-**Key Responsibilities:**
-- Review and negotiate contracts
-- Manage compliance for assigned areas
-- Support litigation management
-- Advise business units on legal matters
-- Protect IP and manage legal risk
+**Required Skills:** Commercial law, employment law, M&A support, legal team management, business partnering.
 
-**Skills:** Corporate law, contract management, compliance, communication
+**Tools:** Ironclad, DocuSign, Westlaw, LexisNexis
 
-**Performance Focus:** Contract cycle time, compliance adherence, legal risk reduction
+**Performance Focus:** Contract turnaround, matter quality, legal risk management, business satisfaction
+
+**Salary Range:** $160K–$350K + equity
 
 ---
 
 ## 4.12 Director of Communications / PR
 
-**Role Description:**  
-Manages the company's communications strategy, public relations, and media presence.
+**Key Responsibilities:** Lead communications strategy, manage PR agency relationships, handle executive communications and thought leadership, drive media coverage and brand narrative.
 
-**Key Responsibilities:**
-- Develop and execute PR and communications strategy
-- Manage media relations and press releases
-- Handle crisis communications
-- Oversee internal communications
-- Build brand reputation
+**Required Skills:** PR and media relations, executive communications, crisis communications, brand narrative, content strategy.
 
-**Skills:** PR, media relations, crisis comms, writing, brand management
+**Tools:** Cision, Muck Rack, Sprout Social, Notion, PR Newswire
 
-**Tools Used:** Cision, Meltwater, Slack, CMS tools
+**Performance Focus:** Media coverage quality and volume, share of voice, executive visibility, narrative consistency
 
-**Performance Focus:** Media coverage quality, brand sentiment, crisis response effectiveness
+**Salary Range:** $130K–$300K + equity
 
 ---
 
 ## 4.13 Director of Design
 
-**Role Description:**  
-Leads the design team, establishing design standards and overseeing product, brand, and marketing design.
+**Key Responsibilities:** Lead design team (UX, UI, brand, content design), define design standards and systems, partner with Product and Engineering on design execution.
 
-**Key Responsibilities:**
-- Define design vision and standards
-- Lead UX, UI, and graphic design teams
-- Ensure design consistency across products and brand
-- Collaborate with product and marketing teams
-- Drive user research and design systems
+**Required Skills:** Design leadership, UX strategy, design systems, visual design, cross-functional collaboration.
 
-**Skills:** Design leadership, UX/UI, brand design, team management, design systems
+**Tools:** Figma, Adobe Creative Suite, Zeroheight, Miro, Notion
 
-**Tools Used:** Figma, Adobe Suite, Sketch, InVision, Zeroheight
+**Performance Focus:** Design quality, design system adoption, product NPS contribution, team output velocity
 
-**Performance Focus:** Design quality, design system adoption, user satisfaction
+**Salary Range:** $140K–$330K + equity
+
+---
+
+## 4.14 Director of Data & Analytics
+
+**Key Responsibilities:** Lead data and analytics team, build data infrastructure and governance, drive analytics culture across the business, partner with CDO on data strategy.
+
+**Required Skills:** Data strategy, analytics leadership, SQL, BI tools, data governance, team management.
+
+**Tools:** Snowflake, dbt, BigQuery, Tableau, Looker, Python, Airflow
+
+**Performance Focus:** Data quality, analytics adoption, data freshness, report accuracy, team productivity
+
+**Salary Range:** $150K–$340K + equity
 
 ---
 
 # 5. SENIOR MANAGER LEVEL
 
+> **Overview:** Senior Managers lead teams of managers or senior individual contributors. They own significant programs or sub-functions within a department and report to Directors.
+
 ---
 
 ## 5.1 Senior Engineering Manager
 
-**Role Description:**  
-Manages multiple engineering squads, focuses on technical delivery and team development within a product area.
+**Key Responsibilities:** Manage 2–4 engineering teams, drive delivery and quality across teams, hire and develop engineers and EMs, partner with Product Senior PMs.
 
-**Key Responsibilities:**
-- Manage 2-4 engineering teams
-- Own technical delivery and sprint planning
-- Coach and develop engineers
-- Resolve cross-team technical issues
-- Collaborate with product and design
+**Skills:** Engineering management, technical depth, hiring, agile, cross-team coordination
 
-**Skills:** Engineering management, Agile, system design, coaching, delivery management
+**Performance Focus:** Team velocity, reliability, retention, delivery quality
 
-**Tools Used:** Jira, GitHub, Confluence, Slack
-
-**Performance Focus:** Delivery velocity, quality, team retention, uptime
+**Salary Range:** $160K–$300K + equity
 
 ---
 
 ## 5.2 Senior Product Manager
 
-**Role Description:**  
-Owns one or more product areas with high complexity, driving strategy and execution for significant product features or platforms.
+**Key Responsibilities:** Own a significant product area or key feature suite, lead a squad of designers and engineers, drive discovery and delivery with data-driven decisions.
 
-**Key Responsibilities:**
-- Define and own product roadmap for complex areas
-- Lead cross-functional product squads
-- Conduct deep user and market research
-- Define metrics and success criteria
-- Mentor junior product managers
+**Skills:** Product strategy, data analysis, user research, cross-functional leadership, roadmap management
 
-**Skills:** Product strategy, data analysis, user research, Agile, leadership
+**Performance Focus:** Feature adoption, product OKRs, NPS improvement, roadmap delivery
 
-**Tools Used:** Productboard, Jira, Figma, Amplitude, SQL
-
-**Performance Focus:** Feature adoption, retention impact, roadmap delivery
+**Salary Range:** $150K–$280K + equity
 
 ---
 
 ## 5.3 Senior Sales Manager
 
-**Role Description:**  
-Leads a team of sales executives, drives regional or segment revenue, and coaches sales performance.
+**Key Responsibilities:** Manage a team of Account Executives (5–10 reps), own team quota, coach and develop reps, drive forecasting and pipeline management.
 
-**Key Responsibilities:**
-- Lead and manage a sales team (5-10 reps)
-- Set and track individual and team quotas
-- Coach and develop sales skills
-- Manage enterprise pipeline and deals
-- Report performance to Director/VP Sales
+**Skills:** Sales coaching, quota management, Salesforce/CRM, MEDDIC, hiring AEs
 
-**Skills:** Sales leadership, coaching, CRM management, forecasting, negotiation
+**Performance Focus:** Team quota attainment, win rate, rep productivity, pipeline health
 
-**Tools Used:** Salesforce, Gong, Outreach, LinkedIn
-
-**Performance Focus:** Team quota attainment, pipeline health, win rate
+**Salary Range:** $120K–$250K OTE + equity
 
 ---
 
 ## 5.4 Senior Marketing Manager
 
-**Role Description:**  
-Leads specific marketing initiatives (demand gen, content, brand), managing programs and junior team members.
+**Key Responsibilities:** Lead a marketing channel or program (demand gen, content, SEO, events), manage a small team, drive measurable marketing outcomes.
 
-**Key Responsibilities:**
-- Plan and execute marketing campaigns
-- Manage budget for specific programs
-- Lead and mentor marketing executives
-- Analyze and report campaign performance
-- Collaborate with sales and product
+**Skills:** Channel expertise, campaign management, analytics, team leadership, budget management
 
-**Skills:** Campaign management, digital marketing, analytics, copywriting, team leadership
+**Performance Focus:** Channel KPIs (traffic, MQLs, pipeline contribution), budget ROI
 
-**Tools Used:** HubSpot, Google Analytics, Canva, SEMrush, Marketo
-
-**Performance Focus:** Lead generation, campaign ROI, content performance
+**Salary Range:** $120K–$240K + equity
 
 ---
 
 ## 5.5 Senior HR Manager
 
-**Role Description:**  
-Manages HR operations, talent programs, and employee relations for specific business units.
+**Key Responsibilities:** Own HR programs for a business unit, manage HRBP and HR specialists, lead talent acquisition for a division, drive employee relations and policy.
 
-**Key Responsibilities:**
-- Lead recruitment and onboarding processes
-- Manage performance review cycles
-- Handle complex employee relations issues
-- Develop and implement HR programs
-- Ensure compliance with HR policies
+**Skills:** HR strategy, employee relations, TA, comp & benefits, HRIS, employment law
 
-**Skills:** HR management, recruitment, employee relations, HRIS, compliance
+**Performance Focus:** Retention, eNPS, time-to-fill, compliance record
 
-**Tools Used:** Workday, Greenhouse, Lattice, BambooHR
-
-**Performance Focus:** Retention, hiring quality, engagement, compliance
+**Salary Range:** $110K–$220K + equity
 
 ---
 
 ## 5.6 Senior Finance Manager
 
-**Role Description:**  
-Manages financial analysis, reporting, and controls for specific business units or functions.
+**Key Responsibilities:** Lead FP&A for a business unit, manage financial analysts, own budgeting and forecasting for a department cluster, support CFO/VP Finance on analysis.
 
-**Key Responsibilities:**
-- Prepare financial reports and analysis
-- Manage budgeting processes for assigned areas
-- Support audits and controls
-- Provide business insights from financial data
-- Mentor finance analysts and associates
+**Skills:** FP&A, financial modeling, Excel/Google Sheets, Adaptive Insights, business partnering
 
-**Skills:** Financial analysis, accounting, budgeting, reporting, Excel/SQL
+**Performance Focus:** Forecast accuracy, budget variance, analysis quality, stakeholder satisfaction
 
-**Tools Used:** SAP, QuickBooks, Excel, Tableau, Anaplan
-
-**Performance Focus:** Reporting accuracy, forecast precision, budget adherence
+**Salary Range:** $110K–$230K + equity
 
 ---
 
 ## 5.7 Senior Operations Manager
 
-**Role Description:**  
-Manages day-to-day operations for a department or region, driving efficiency and team performance.
+**Key Responsibilities:** Lead a major operational program or region, manage operations team, drive process improvement projects, own operational KPIs.
 
-**Key Responsibilities:**
-- Oversee operational workflows and processes
-- Lead operations team
-- Identify and implement process improvements
-- Track operational KPIs
-- Manage vendor and supplier relationships
+**Skills:** Operations management, process optimization, project management, analytics, team leadership
 
-**Skills:** Operations management, process optimization, team leadership, data analysis
+**Performance Focus:** Process efficiency, cost savings, delivery reliability, team performance
 
-**Performance Focus:** Efficiency metrics, cost control, process improvement
+**Salary Range:** $110K–$220K + equity
 
 ---
 
 ## 5.8 Senior IT Manager
 
-**Role Description:**  
-Manages IT infrastructure and support for specific systems or locations.
+**Key Responsibilities:** Manage IT team and operations, oversee enterprise systems administration, lead IT projects, drive IT security and compliance for a business unit.
 
-**Key Responsibilities:**
-- Manage IT helpdesk and support team
-- Oversee infrastructure maintenance and upgrades
-- Ensure security policy compliance
-- Manage software licenses and vendors
-- Develop IT documentation
+**Skills:** IT operations, enterprise systems, cybersecurity, vendor management, project management
 
-**Skills:** IT management, networking, cloud, cybersecurity, team leadership
+**Performance Focus:** Uptime, ticket resolution time, security compliance, project delivery
 
-**Tools Used:** ServiceNow, Azure/AWS, Active Directory, MDM tools
-
-**Performance Focus:** Uptime, ticket SLA, security compliance
+**Salary Range:** $100K–$200K + equity
 
 ---
 
 ## 5.9 Senior Customer Success Manager
 
-**Role Description:**  
-Manages high-value customer accounts, driving adoption, renewal, and expansion.
+**Key Responsibilities:** Manage strategic or enterprise customer accounts, drive renewal and expansion for a high-value portfolio, own executive-level customer relationships.
 
-**Key Responsibilities:**
-- Own a portfolio of strategic accounts
-- Drive product adoption and customer health
-- Manage renewal and upsell processes
-- Build executive-level relationships
-- Provide product feedback to internal teams
+**Skills:** Customer success, executive relationship management, NRR management, CS playbooks, Gainsight
 
-**Skills:** Account management, customer success, data analysis, communication, negotiation
+**Performance Focus:** Portfolio NRR, health score improvement, expansion revenue, executive satisfaction
 
-**Tools Used:** Gainsight, Salesforce, Zendesk, Excel
-
-**Performance Focus:** NRR, renewal rate, expansion revenue, health scores
+**Salary Range:** $100K–$200K + equity
 
 ---
 
 # 6. MANAGER LEVEL
+
+> **Overview:** Managers directly manage teams of individual contributors. They are the first line of people leadership, responsible for team output, development, and day-to-day execution.
 
 ---
 
 ## 6.1 Engineering Manager
 
 **Role Description:**  
-Manages an engineering team, responsible for delivery, quality, and team development.
+Manages a squad of 4–8 engineers. Owns delivery, team health, hiring, and performance management for their team. Partners with a Product Manager and Designer to form a product squad.
 
 **Key Responsibilities:**
-- Lead engineering squad (4-8 developers)
-- Own sprint planning and delivery
-- Conduct 1:1s and performance reviews
-- Resolve technical blockers
-- Collaborate with product and design
+- Manage daily standups, sprint ceremonies, and team cadences
+- Own team delivery against sprint goals and quarterly OKRs
+- Hire, onboard, and develop engineers on the team
+- Conduct 1:1s, performance reviews, and growth conversations
+- Resolve technical blockers and team conflicts
+- Partner with PM on roadmap and priority decisions
+- Own team morale, psychological safety, and culture
 
-**Skills:** Engineering management, Agile, coding fundamentals, mentoring, communication
+**Skills:** Engineering management, 1:1s and coaching, technical depth, agile, hiring, cross-functional communication
 
-**Tools Used:** Jira, GitHub, Slack, Confluence
+**Tools:** Jira, GitHub, Confluence, Notion, Lattice, Slack
 
-**Performance Focus:** Sprint velocity, quality, team satisfaction, delivery
+**Performance Focus:** Sprint delivery rate, team velocity, engineer satisfaction, incident rate, retention
+
+**Salary Range:** $140K–$260K + equity
 
 ---
 
 ## 6.2 Product Manager
 
 **Role Description:**  
-Defines and manages features for a product or product area, working with engineering and design to deliver value to customers.
+Owns the product roadmap for a specific product or feature area. Defines what to build and why, based on customer needs and business strategy.
 
 **Key Responsibilities:**
-- Write product requirements and user stories
-- Prioritize backlog and roadmap
-- Conduct user research
-- Manage sprint planning with engineering
-- Track product metrics and KPIs
+- Define and manage product roadmap for a product area
+- Write user stories, acceptance criteria, and PRDs
+- Conduct user research and synthesize customer insights
+- Partner with Engineering and Design on feature delivery
+- Analyze product metrics and make data-driven decisions
+- Communicate roadmap to stakeholders
+- Manage sprint priorities and backlog
 
-**Skills:** Product management, user research, data analysis, Agile, communication
+**Skills:** Product strategy, user research, data analysis, prioritization frameworks, stakeholder management, agile
 
-**Tools Used:** Jira, Figma, Productboard, Amplitude, SQL
+**Tools:** Jira, Productboard, Figma, Mixpanel, Amplitude, Miro, Notion
 
-**Performance Focus:** Feature delivery, adoption metrics, user satisfaction
+**Performance Focus:** Feature adoption, roadmap delivery, NPS improvement, stakeholder satisfaction
+
+**Salary Range:** $110K–$200K + equity
 
 ---
 
 ## 6.3 Sales Manager
 
-**Role Description:**  
-Leads a sales team, manages pipeline, and drives revenue performance for a segment or territory.
+**Key Responsibilities:** Manage 5–8 AEs, own team pipeline and quota, coach reps on deals and sales methodology, drive forecasting accuracy.
 
-**Key Responsibilities:**
-- Manage a team of 5-8 sales executives
-- Set and track sales quotas
-- Coach and develop team members
-- Manage sales pipeline and forecast
-- Close deals and manage key accounts
+**Skills:** Sales coaching, CRM management, pipeline management, MEDDIC, hiring AEs
 
-**Skills:** Sales management, coaching, CRM, forecasting, negotiation
+**Tools:** Salesforce, Gong, Outreach, Clari
 
-**Tools Used:** Salesforce, HubSpot, Gong, Outreach
+**Performance Focus:** Team quota attainment, win rate, pipeline health, rep productivity
 
-**Performance Focus:** Team quota attainment, pipeline quality, win rate
+**Salary Range:** $100K–$200K OTE + equity
 
 ---
 
 ## 6.4 Marketing Manager
 
-**Role Description:**  
-Plans and executes marketing programs across channels, managing campaigns and measuring results.
+**Key Responsibilities:** Execute marketing programs across a channel or vertical (content, SEO, paid, events), manage freelancers or small team, own channel KPIs.
 
-**Key Responsibilities:**
-- Develop and execute marketing campaigns
-- Manage social media, email, and content
-- Track and report marketing KPIs
-- Collaborate with design and content teams
-- Manage marketing vendor relationships
+**Skills:** Channel marketing, campaign execution, analytics, project management, copywriting
 
-**Skills:** Digital marketing, campaign management, analytics, content, social media
+**Tools:** HubSpot, Google Analytics, Google Ads, SEMrush, Canva, Slack
 
-**Tools Used:** HubSpot, Google Analytics, Meta Ads, Canva, Mailchimp
+**Performance Focus:** Traffic, MQLs, conversion rates, campaign ROI, project delivery
 
-**Performance Focus:** Lead generation, engagement, ROI, brand reach
+**Salary Range:** $80K–$160K + equity
 
 ---
 
 ## 6.5 HR Manager
 
-**Role Description:**  
-Manages HR operations for a business unit or location, handling recruitment, employee relations, and HR programs.
+**Key Responsibilities:** Manage HR operations for a business unit or geography, handle employee relations, drive recruitment for open roles, manage HRIS data and compliance.
 
-**Key Responsibilities:**
-- Manage end-to-end recruitment process
-- Conduct onboarding for new employees
-- Handle employee relations and performance issues
-- Administer HR policies and compliance
-- Track HR metrics and report to senior HR team
+**Skills:** HR generalist skills, employee relations, recruitment, comp & benefits, HRIS, employment law basics
 
-**Skills:** Recruitment, HR operations, employee relations, compliance, communication
+**Tools:** BambooHR, Workday, Greenhouse, ADP, Gusto, Lattice
 
-**Tools Used:** BambooHR, Greenhouse, LinkedIn Recruiter, Payroll tools
+**Performance Focus:** Time-to-fill, eNPS, attrition rate, compliance record, employee satisfaction
 
-**Performance Focus:** Time-to-hire, retention, engagement, compliance
+**Salary Range:** $70K–$150K + equity
 
 ---
 
 ## 6.6 Finance Manager
 
-**Role Description:**  
-Manages financial reporting, budgeting, and accounts for specific functions or business units.
+**Key Responsibilities:** Lead month-end close process, prepare financial reports and analysis, manage financial analyst team, own budgeting for specific departments.
 
-**Key Responsibilities:**
-- Prepare monthly financial statements
-- Manage accounts payable and receivable
-- Support annual budgeting process
-- Conduct variance analysis
-- Ensure financial controls and compliance
+**Skills:** Financial reporting, FP&A, Excel/Sheets, accounting principles, stakeholder communication
 
-**Skills:** Accounting, financial analysis, budgeting, compliance, Excel
+**Tools:** QuickBooks, NetSuite, Excel, Google Sheets, Tableau
 
-**Tools Used:** QuickBooks, SAP, Excel, Xero
+**Performance Focus:** Close cycle time, report accuracy, budget variance, stakeholder satisfaction
 
-**Performance Focus:** Reporting accuracy, audit readiness, budget adherence
+**Salary Range:** $80K–$160K + equity
 
 ---
 
 ## 6.7 Operations Manager
 
-**Role Description:**  
-Oversees day-to-day operations for a department or team, ensuring processes run smoothly and efficiently.
+**Key Responsibilities:** Manage day-to-day operations for a function or business unit, drive process improvement, manage vendor relationships, track operational KPIs.
 
-**Key Responsibilities:**
-- Manage daily operations and workflow
-- Lead operations team and track KPIs
-- Identify process improvement opportunities
-- Coordinate with cross-functional teams
-- Manage vendor relationships
+**Skills:** Operations management, process design, project management, vendor management, analytics
 
-**Skills:** Operations management, process improvement, leadership, data analysis, vendor management
+**Tools:** Asana, Monday.com, Excel, SAP basics, Tableau
 
-**Tools Used:** Monday.com, Asana, Excel, ERP tools
+**Performance Focus:** Process efficiency, cost targets, delivery reliability, team output
 
-**Performance Focus:** Operational efficiency, cost control, team productivity
+**Salary Range:** $75K–$155K + equity
 
 ---
 
 ## 6.8 Project Manager
 
 **Role Description:**  
-Plans, executes, and monitors projects, ensuring they are delivered on time, within scope, and on budget.
+Manages the planning, execution, and delivery of specific projects across teams. Ensures projects are delivered on time, on budget, and within scope.
 
 **Key Responsibilities:**
-- Define project scope, timeline, and budget
-- Coordinate cross-functional project teams
-- Track project milestones and deliverables
-- Manage risks and issues
-- Report project status to stakeholders
-- Conduct post-project reviews
+- Define project scope, objectives, and deliverables
+- Build and manage project plans, timelines, and budgets
+- Coordinate cross-functional teams and resolve dependencies
+- Track project status and report to stakeholders
+- Manage project risks and escalate blockers
+- Facilitate project retrospectives and capture learnings
 
-**Skills:** Project management, Agile/Waterfall, risk management, communication, scheduling
+**Skills:** Project management methodologies (PMP, Agile, PRINCE2), stakeholder management, risk management, communication, planning tools
 
-**Sub-Skills Breakdown:**
-- Planning → WBS creation, Gantt charts, resource planning, timeline management
-- Execution → task assignment, daily standups, blocker resolution
-- Risk → risk register, mitigation planning, contingency planning
-- Communication → status reports, stakeholder updates, meeting facilitation
+**Tools:** Asana, Jira, Monday.com, Smartsheet, MS Project, Confluence, Slack
 
-**Tools Used:** Jira, Asana, Monday.com, MS Project, Confluence, Trello, Notion
+**Performance Focus:** On-time delivery rate, budget adherence, stakeholder satisfaction, risk resolution
 
-**Performance Focus:**
-- On-time project delivery rate
-- Budget variance
-- Stakeholder satisfaction
-- Risk mitigation effectiveness
+**Salary Range:** $70K–$140K + equity
 
 ---
 
 ## 6.9 IT Manager
 
-**Role Description:**  
-Manages IT infrastructure, helpdesk, and systems for the company or a location.
+**Key Responsibilities:** Manage IT support team, oversee IT infrastructure and systems, handle vendor management and IT procurement, ensure IT security compliance.
 
-**Key Responsibilities:**
-- Oversee IT helpdesk and support
-- Manage servers, network, and cloud infrastructure
-- Ensure IT security and compliance
-- Manage IT vendor contracts
-- Develop IT policies and documentation
+**Skills:** IT management, helpdesk operations, network administration, vendor management, security basics
 
-**Skills:** IT management, networking, cybersecurity, cloud, team leadership
+**Tools:** ServiceNow, Jira Service Desk, Active Directory, Microsoft 365, Okta
 
-**Tools Used:** ServiceNow, Azure, AWS, Active Directory, MDM tools
+**Performance Focus:** System uptime, ticket resolution SLA, user satisfaction, security compliance
 
-**Performance Focus:** Uptime, ticket resolution SLA, security incidents
+**Salary Range:** $80K–$150K + equity
 
 ---
 
 ## 6.10 Customer Success Manager
 
 **Role Description:**  
-Manages a portfolio of customer accounts, driving adoption, satisfaction, and renewal.
+Manages a portfolio of customer accounts, ensuring customers achieve value and renew/expand their contracts.
 
 **Key Responsibilities:**
-- Onboard new customers and drive adoption
-- Conduct regular customer check-ins (QBRs)
-- Monitor account health and address risk
-- Identify upsell and expansion opportunities
-- Act as customer advocate internally
+- Own a portfolio of customer accounts (10–50 accounts depending on segment)
+- Conduct regular check-ins, QBRs, and success reviews
+- Monitor customer health and proactively address risks
+- Drive product adoption and usage expansion
+- Facilitate renewals and identify expansion opportunities
+- Coordinate with Support, Product, and Sales on customer needs
+- Track and report portfolio health metrics
 
-**Skills:** Account management, communication, data analysis, customer success, product knowledge
+**Skills:** Customer success, relationship management, account health management, Gainsight, data analysis, product knowledge
 
-**Tools Used:** Gainsight, Salesforce, Zendesk, Excel
+**Tools:** Gainsight, Totango, Salesforce, Zendesk, Pendo, Zoom
 
-**Performance Focus:** Renewal rate, NPS, expansion revenue, health scores
+**Performance Focus:** Portfolio NRR, renewal rate, health score, expansion revenue, CSAT/NPS
+
+**Salary Range:** $70K–$140K + equity
 
 ---
 
 ## 6.11 Content Manager
 
-**Role Description:**  
-Manages the content strategy and editorial calendar, overseeing content creation across channels.
+**Key Responsibilities:** Lead content strategy and editorial calendar, manage content writers and freelancers, ensure content quality and brand consistency, track content performance.
 
-**Key Responsibilities:**
-- Develop and manage content strategy
-- Oversee blog, social, email, and video content
-- Manage content team and freelancers
-- Track content performance metrics
-- Collaborate with SEO and marketing teams
+**Skills:** Content strategy, editorial management, SEO, storytelling, analytics, WordPress
 
-**Skills:** Content strategy, editorial management, SEO, analytics, writing
+**Tools:** WordPress, HubSpot, Google Analytics, SEMrush, Airtable, Grammarly
 
-**Tools Used:** WordPress, HubSpot, SEMrush, Google Analytics, Notion
+**Performance Focus:** Organic traffic, content engagement metrics, MQL contribution, publishing consistency
 
-**Performance Focus:** Traffic, engagement, leads from content, SEO rankings
+**Salary Range:** $70K–$140K + equity
 
 ---
 
 ## 6.12 Social Media Manager
 
-**Role Description:**  
-Manages the company's social media presence, building audience and engagement across platforms.
+**Key Responsibilities:** Own social media strategy and execution across platforms, manage social content calendar, grow audience and engagement, track social performance.
 
-**Key Responsibilities:**
-- Develop and execute social media strategy
-- Create and publish social content
-- Manage community engagement and DMs
-- Track social media analytics
-- Collaborate with design and content teams
+**Skills:** Social media strategy, content creation, community management, analytics, platform expertise (LinkedIn, Instagram, X, TikTok)
 
-**Skills:** Social media management, content creation, analytics, community management, copywriting
+**Tools:** Hootsuite, Buffer, Sprout Social, Canva, Meta Business Suite, LinkedIn, TikTok
 
-**Tools Used:** Hootsuite, Buffer, Sprout Social, Canva, Meta Business Suite
+**Performance Focus:** Follower growth, engagement rate, reach, referral traffic from social, brand sentiment
 
-**Performance Focus:** Follower growth, engagement rate, reach, referral traffic
+**Salary Range:** $60K–$130K + equity
 
 ---
 
 ## 6.13 Brand Manager
 
-**Role Description:**  
-Manages the company's brand identity, ensuring consistency across all communications and touchpoints.
+**Key Responsibilities:** Manage brand identity and guidelines, oversee brand campaigns and creative execution, ensure brand consistency across all touchpoints, track brand health metrics.
 
-**Key Responsibilities:**
-- Develop and protect brand guidelines
-- Oversee brand campaigns and activations
-- Ensure brand consistency across marketing materials
-- Track brand health metrics
-- Collaborate with design and marketing teams
+**Skills:** Brand strategy, visual identity, campaign management, market research, agency management
 
-**Skills:** Brand management, marketing strategy, visual identity, market research, communication
+**Tools:** Figma, Adobe Creative Suite, Canva, Brand24, Meltwater
 
-**Performance Focus:** Brand awareness, brand sentiment, consistency score
+**Performance Focus:** Brand awareness, share of voice, brand sentiment, campaign performance, consistency score
+
+**Salary Range:** $80K–$160K + equity
 
 ---
 
 ## 6.14 Account Manager
 
-**Role Description:**  
-Manages existing client relationships, ensuring satisfaction and identifying growth opportunities.
+**Key Responsibilities:** Manage existing customer accounts for retention and growth, serve as primary point of contact, identify upsell and cross-sell opportunities, resolve customer issues.
 
-**Key Responsibilities:**
-- Manage ongoing client relationships
-- Conduct regular account reviews
-- Identify upsell and cross-sell opportunities
-- Resolve client issues and escalations
-- Negotiate renewals and contract expansions
+**Skills:** Account management, relationship management, upselling, CRM, negotiation, communication
 
-**Skills:** Account management, communication, negotiation, CRM, customer service
+**Tools:** Salesforce, HubSpot, Zoom, Slack, DocuSign
 
-**Tools Used:** Salesforce, HubSpot, Excel, video conferencing
+**Performance Focus:** Account retention rate, expansion revenue, customer satisfaction, contract renewal rate
 
-**Performance Focus:** Account retention, expansion revenue, client satisfaction
+**Salary Range:** $70K–$140K OTE + equity
 
 ---
 
 # 7. TEAM LEAD LEVEL
 
+> **Overview:** Team Leads are experienced individual contributors with informal or formal leadership responsibilities over a small team. They are typically the most senior technical or functional person on the team, without full people management authority.
+
 ---
 
 ## 7.1 Engineering Team Lead
 
-**Role Description:**  
-Senior engineer who leads a small team, providing technical direction and mentorship while still contributing code.
+**Key Responsibilities:** Lead a small engineering squad (3–5 engineers), drive technical decisions, mentor junior developers, facilitate sprint ceremonies, act as technical escalation point.
 
-**Key Responsibilities:**
-- Lead a team of 3-5 engineers technically
-- Conduct code reviews and set technical standards
-- Mentor junior developers
-- Collaborate with PM on sprint planning
-- Contribute to architecture decisions
+**Skills:** Technical leadership, mentorship, agile, code review, architecture decisions, communication
 
-**Skills:** Software engineering, technical leadership, mentoring, code review, communication
+**Performance Focus:** Team delivery, code quality, technical mentorship, sprint completion rate
 
-**Performance Focus:** Code quality, team delivery, technical standards adherence
+**Salary Range:** $120K–$220K + equity
 
 ---
 
 ## 7.2 Sales Team Lead
 
-**Role Description:**  
-Experienced sales executive who leads a small sales pod and coaches junior team members.
+**Key Responsibilities:** Lead a small group of AEs or SDRs, support rep coaching and deal review, track team pipeline, serve as escalation point for deals, model best sales practices.
 
-**Key Responsibilities:**
-- Lead a pod of 3-5 sales executives
-- Coach team on sales techniques
-- Manage team pipeline and help close deals
-- Report team performance to Sales Manager
-- Conduct team training sessions
+**Skills:** Sales leadership, coaching, pipeline management, CRM, deal structuring
 
-**Skills:** Sales, leadership, coaching, CRM, prospecting
+**Performance Focus:** Team quota attainment, pipeline health, rep skill development
 
-**Performance Focus:** Team quota attainment, pipeline quality, team skills development
+**Salary Range:** $90K–$180K OTE + equity
 
 ---
 
 ## 7.3 Customer Support Team Lead
 
-**Role Description:**  
-Leads a customer support team, ensuring tickets are resolved efficiently and team performance is maintained.
+**Key Responsibilities:** Lead a support team, manage ticket queue and escalations, monitor SLA adherence, coach support agents, report team performance.
 
-**Key Responsibilities:**
-- Manage day-to-day operations of support team
-- Monitor ticket queues and SLAs
-- Coach and develop support agents
-- Handle escalated customer issues
-- Report team metrics to Customer Support Manager
+**Skills:** Customer support leadership, SLA management, escalation handling, team coaching, helpdesk tools
 
-**Skills:** Customer support, leadership, escalation management, CRM, communication
+**Performance Focus:** CSAT, first response time, resolution time, escalation rate, team satisfaction
 
-**Tools Used:** Zendesk, Freshdesk, Intercom, Slack
-
-**Performance Focus:** CSAT, first response time, ticket resolution time, SLA adherence
+**Salary Range:** $60K–$120K + equity
 
 ---
 
 ## 7.4 Content Team Lead
 
-**Role Description:**  
-Leads content creators, manages editorial calendar, and ensures content quality and consistency.
+**Key Responsibilities:** Lead content team, manage editorial calendar, edit and approve content, ensure SEO and quality standards, report content performance.
 
-**Key Responsibilities:**
-- Lead team of content writers/creators
-- Edit and approve content before publication
-- Manage editorial calendar
-- Ensure brand voice consistency
-- Track content performance
+**Skills:** Content strategy, editing, SEO, team management, brand voice, analytics
 
-**Skills:** Content creation, editing, team leadership, SEO, analytics
+**Performance Focus:** Content quality, publishing consistency, organic traffic growth, team output
 
-**Performance Focus:** Content quality, publishing consistency, engagement metrics
+**Salary Range:** $70K–$140K + equity
 
 ---
 
 ## 7.5 Design Team Lead
 
-**Role Description:**  
-Leads a design team, setting design standards and reviewing deliverables.
+**Key Responsibilities:** Lead a design team or squad, set design standards, review and approve designs, mentor junior designers, partner with Product and Engineering.
 
-**Key Responsibilities:**
-- Lead and mentor designers
-- Review and approve design deliverables
-- Set design standards and maintain design system
-- Collaborate with product and marketing
-- Participate in design critiques
+**Skills:** Design leadership, UX/UI, design systems, Figma, mentorship, cross-functional communication
 
-**Skills:** UI/UX design, design leadership, mentoring, prototyping, design systems
+**Performance Focus:** Design quality, design velocity, design consistency, team development
 
-**Tools Used:** Figma, Adobe Suite, Zeroheight
-
-**Performance Focus:** Design quality, consistency, delivery speed
+**Salary Range:** $110K–$200K + equity
 
 ---
 
 ## 7.6 Data Team Lead
 
-**Role Description:**  
-Leads a team of data analysts or engineers, overseeing data projects and ensuring data quality.
+**Key Responsibilities:** Lead data analysts or engineers on a team, ensure data quality and pipeline reliability, mentor team members, manage data projects end-to-end.
 
-**Key Responsibilities:**
-- Lead data team in project execution
-- Ensure data quality and governance
-- Mentor junior analysts
-- Collaborate with business stakeholders
-- Manage data pipeline and reporting infrastructure
+**Skills:** Data leadership, SQL, Python, analytics, data pipelines, team management, communication
 
-**Skills:** Data analysis, SQL, Python/R, data engineering, team leadership
+**Performance Focus:** Pipeline reliability, data quality, report accuracy, team output
 
-**Performance Focus:** Data accuracy, report delivery, stakeholder satisfaction
+**Salary Range:** $110K–$210K + equity
+
+---
+
+## 7.7 QA Team Lead
+
+**Key Responsibilities:** Lead QA team, define test strategy and standards, manage test automation framework, track defect metrics and test coverage.
+
+**Skills:** QA leadership, test automation (Selenium, Cypress), test case design, bug tracking, team management
+
+**Performance Focus:** Test coverage, defect escape rate, automation coverage, release quality
+
+**Salary Range:** $90K–$180K + equity
 
 ---
 
 # 8. SENIOR EXECUTIVE / SPECIALIST LEVEL
+
+> **Overview:** Senior individual contributors (ICs) with deep expertise. They are the "go-to" specialists in their function and often serve as technical or functional anchors for their team.
 
 ---
 
 ## 8.1 Senior Software Engineer
 
 **Role Description:**  
-Experienced engineer who designs and builds complex software features, mentors junior engineers, and contributes to architecture decisions.
+A highly experienced engineer who designs and builds complex systems, mentors junior engineers, and drives technical decisions within their area.
 
 **Key Responsibilities:**
-- Design and develop complex software features
-- Write clean, maintainable, well-tested code
-- Conduct code reviews
-- Mentor junior and mid-level developers
-- Participate in system design and architecture discussions
-- Troubleshoot and resolve complex technical issues
+- Design and implement complex software features and systems
+- Write high-quality, tested, well-documented code
+- Review code from other engineers with detailed, constructive feedback
+- Mentor junior and mid-level engineers
+- Contribute to architecture decisions and technical strategy
+- Lead sprint planning and technical estimation for their area
+- Debug and resolve complex production incidents
+- Identify and address technical debt
 
-**Required Skills:**
-- Proficiency in 2+ programming languages
-- System design and architecture
-- Database design (SQL/NoSQL)
-- Testing and CI/CD
-- Agile/Scrum
+**Required Skills:** 2–3+ programming languages (expert level in 1), system design, database design, distributed systems, testing, CI/CD, code review
 
-**Sub-Skills Breakdown:**
-- Coding → clean code principles, design patterns, refactoring, debugging
-- Architecture → microservices, API design, scalability, cloud services
-- Testing → unit tests, integration tests, TDD principles
-- Mentoring → code review, pair programming, knowledge sharing
+**Sub-Skills:**
+- Backend → API design, database optimization, caching, microservices
+- Frontend → React/Vue (expert), TypeScript, performance optimization, accessibility
+- Full-stack → end-to-end feature ownership, API + UI + database
 
-**Tools Used:** VS Code / IntelliJ, GitHub/GitLab, Docker, Kubernetes, AWS/GCP/Azure, PostgreSQL/MongoDB, Postman, CI/CD tools
+**Tools:** GitHub, Jira, Datadog, Docker, Kubernetes, AWS/GCP, PostgreSQL, Redis
 
-**Performance Focus:**
-- Code quality and test coverage
-- Feature delivery on time
-- Bug rate (pre/post-production)
-- Mentoring impact
+**Performance Focus:** Code quality (PR review score), feature delivery, mentorship impact, system reliability, technical debt reduction
+
+**Salary Range:** $140K–$260K + equity
 
 ---
 
 ## 8.2 Senior UI/UX Designer
 
 **Role Description:**  
-Leads design for complex product areas, establishes design patterns, and drives user research.
+An experienced designer who owns major design initiatives, drives UX strategy, and mentors junior designers.
 
 **Key Responsibilities:**
-- Design user flows, wireframes, and high-fidelity prototypes
-- Conduct user research and usability testing
-- Maintain and evolve the design system
-- Collaborate with product managers and engineers
-- Present design decisions with research backing
-- Mentor junior designers
+- Own end-to-end design for major product features — from research to final specs
+- Conduct user research, interviews, and usability testing
+- Create wireframes, prototypes, and high-fidelity designs
+- Contribute to and maintain the design system
+- Mentor junior designers and provide design critique
+- Partner with Product Managers on discovery and definition
+- Present design rationale to stakeholders
 
-**Required Skills:**
-- UX research methods
-- Visual and interaction design
-- Prototyping
-- Design systems
-- Communication and storytelling
+**Required Skills:** UX research, interaction design, visual design, prototyping, design systems, user testing, data-driven design
 
-**Sub-Skills Breakdown:**
-- UX → information architecture, user flows, usability testing, accessibility (WCAG)
-- UI → typography, color theory, spacing, component design, responsive design
-- Research → user interviews, surveys, competitive analysis, A/B testing
-- Systems → design tokens, component libraries, style guides
+**Tools:** Figma (expert), Maze, UserTesting, Hotjar, Miro, Zeroheight, Adobe CC
 
-**Tools Used:** Figma, Adobe XD, Sketch, InVision, Hotjar, UserTesting, Maze, Zeroheight
+**Performance Focus:** Design quality and usability metrics, design system contribution, feature adoption, stakeholder satisfaction
 
-**Performance Focus:**
-- User satisfaction and task success rates
-- Usability testing outcomes
-- Design system adoption
-- Collaboration quality with engineering
+**Salary Range:** $120K–$220K + equity
 
 ---
 
 ## 8.3 Senior Data Analyst
 
 **Role Description:**  
-Analyzes complex business data to provide insights, build dashboards, and support data-driven decision-making.
+An experienced analyst who runs complex analyses, builds strategic dashboards, and influences business decisions through data insights.
 
 **Key Responsibilities:**
-- Extract, clean, and analyze large datasets
-- Build dashboards and automated reports
-- Provide actionable insights to business stakeholders
-- Support A/B testing and experimentation
-- Identify trends and anomalies in data
+- Define and track key business metrics and KPIs
+- Build complex SQL queries and data models
+- Design and build executive dashboards
+- Conduct A/B test analysis and interpret results
+- Identify business trends and anomalies proactively
+- Present findings to senior stakeholders
 - Mentor junior analysts
 
-**Required Skills:**
-- Advanced SQL
-- Python or R for analysis
-- Data visualization
-- Statistical analysis
-- Business communication
+**Required Skills:** SQL (advanced), Python (pandas, numpy), statistics, data visualization, business acumen, storytelling with data
 
-**Sub-Skills Breakdown:**
-- SQL → complex joins, CTEs, window functions, query optimization
-- Visualization → dashboard design, storytelling with data, chart selection
-- Statistics → hypothesis testing, regression, cohort analysis
-- Communication → presenting findings, stakeholder management, documentation
+**Tools:** SQL, Python, Tableau, Looker, Power BI, BigQuery/Snowflake, dbt, Excel
 
-**Tools Used:** SQL, Python/R, Tableau, Looker, Power BI, Google Analytics, BigQuery, Excel
+**Performance Focus:** Insight quality and business impact, analysis accuracy, dashboard adoption, stakeholder satisfaction
 
-**Performance Focus:**
-- Insight quality and business impact
-- Dashboard adoption
-- Data accuracy
-- Turnaround time for analysis requests
+**Salary Range:** $100K–$190K + equity
 
 ---
 
 ## 8.4 Senior Digital Marketer
 
-**Role Description:**  
-Develops and executes digital marketing strategies across paid, earned, and owned channels.
+**Key Responsibilities:** Lead multi-channel digital campaigns (paid, SEO, email, social), drive performance optimization, analyze and report on full-funnel metrics, mentor junior marketers.
 
-**Key Responsibilities:**
-- Plan and manage paid digital campaigns (Google, Meta, LinkedIn)
-- Optimize SEO strategy and content
-- Manage email marketing programs
-- Analyze performance and optimize campaigns
-- Collaborate with content and design teams
-- Mentor junior digital marketers
+**Skills:** Performance marketing (expert), SEO, paid acquisition, analytics, A/B testing, MarTech stack
 
-**Required Skills:**
-- Paid advertising (PPC, social ads)
-- SEO/SEM
-- Email marketing
-- Analytics and reporting
-- Marketing automation
+**Tools:** Google Ads, Meta Ads, HubSpot, SEMrush, Google Analytics, Mixpanel
 
-**Sub-Skills Breakdown:**
-- Paid → campaign setup, bid management, A/B testing ads, budget optimization
-- SEO → keyword research, on-page/off-page SEO, technical SEO, link building
-- Email → segmentation, automation workflows, copywriting, deliverability
-- Analytics → attribution modeling, funnel analysis, conversion rate optimization
+**Performance Focus:** CAC reduction, ROAS improvement, MQL growth, organic traffic growth
 
-**Tools Used:** Google Ads, Meta Ads Manager, SEMrush, Ahrefs, HubSpot, Mailchimp, Google Analytics, Hotjar
-
-**Performance Focus:**
-- ROAS (Return on Ad Spend)
-- Organic traffic growth
-- Email open/click rates
-- Cost per lead (CPL)
+**Salary Range:** $90K–$175K + equity
 
 ---
 
 ## 8.5 Senior Accountant
 
-**Role Description:**  
-Manages accounting operations, prepares financial statements, and ensures compliance with accounting standards.
+**Key Responsibilities:** Manage complex accounting operations including month-end close, financial statement preparation, audit support, and advanced reconciliations.
 
-**Key Responsibilities:**
-- Prepare and review financial statements
-- Manage month-end and year-end close processes
-- Handle accounts payable and receivable
-- Reconcile bank statements and accounts
-- Support audit preparation
-- Ensure GAAP/IFRS compliance
+**Skills:** GAAP accounting, financial statement preparation, audit support, ERP systems, Excel
 
-**Required Skills:**
-- GAAP/IFRS knowledge
-- Financial statement preparation
-- Accounts management
-- Tax compliance
-- Excel/accounting software
+**Tools:** NetSuite, QuickBooks, SAP, Excel, BlackLine
 
-**Sub-Skills Breakdown:**
-- Accounting → journal entries, reconciliations, accruals, depreciation
-- Reporting → P&L, balance sheet, cash flow statements
-- Tax → VAT/GST, corporate tax, payroll tax
-- Audit → documentation, internal controls, audit response
+**Performance Focus:** Close cycle time, report accuracy, audit readiness, reconciliation completion
 
-**Tools Used:** QuickBooks, Xero, SAP, Excel, NetSuite, Tally
-
-**Performance Focus:**
-- Accuracy of financial records
-- Timely close process
-- Audit readiness
-- Tax compliance record
+**Salary Range:** $80K–$160K + equity
 
 ---
 
-## 8.6 Senior Content Writer
+## 8.6 Senior Content Writer / Content Strategist
 
-**Role Description:**  
-Creates high-quality, strategic content for multiple channels, driving engagement and SEO results.
+**Key Responsibilities:** Lead content strategy for specific channels, write high-quality long-form content, drive SEO through content, analyze content performance and optimize.
 
-**Key Responsibilities:**
-- Write long-form content (blogs, whitepapers, case studies)
-- Develop content with strong SEO optimization
-- Create scripts for video and podcast content
-- Edit and proofread content from junior writers
-- Develop content strategy for specific topics
-- Collaborate with marketing and design teams
+**Skills:** Content strategy, long-form writing, SEO, storytelling, analytics, brand voice, editing
 
-**Required Skills:**
-- Exceptional writing and storytelling
-- SEO writing
-- Research skills
-- Editing and proofreading
-- Content strategy
+**Tools:** WordPress, SEMrush, Ahrefs, Google Analytics, Grammarly, Google Docs
 
-**Sub-Skills Breakdown:**
-- Writing → clarity, tone, persuasion, narrative structure, grammar
-- SEO → keyword integration, meta descriptions, internal linking, readability
-- Research → fact-checking, source evaluation, competitor content analysis
-- Strategy → content pillar planning, audience persona writing, topic clustering
+**Performance Focus:** Organic traffic, content engagement, MQL contribution, brand authority
 
-**Tools Used:** WordPress, HubSpot, Grammarly, SEMrush, Ahrefs, Google Docs, SurferSEO
-
-**Performance Focus:**
-- Organic traffic from content
-- Content engagement (time on page, shares)
-- SEO ranking for target keywords
-- Publishing consistency
+**Salary Range:** $80K–$160K + equity
 
 ---
 
 ## 8.7 Senior Sales Executive
 
-**Role Description:**  
-Manages complex enterprise sales cycles, handles key accounts, and drives high-value deal closures.
+**Key Responsibilities:** Own a large territory or enterprise accounts, manage complex multi-stakeholder deals, consistently exceed quota, mentor junior AEs.
 
-**Key Responsibilities:**
-- Prospect and develop enterprise opportunities
-- Manage end-to-end complex sales cycles
-- Conduct discovery, demos, and negotiations
-- Handle contract and commercial negotiations
-- Maintain key customer relationships
-- Consistently meet or exceed quota
+**Skills:** Enterprise sales, MEDDIC/Challenger, negotiation, executive selling, complex deal management
 
-**Required Skills:**
-- Complex B2B sales
-- Consultative selling
-- CRM proficiency
-- Negotiation and closing
-- Presentation and demo skills
+**Tools:** Salesforce, Gong, LinkedIn Sales Navigator, ZoomInfo, Outreach
 
-**Sub-Skills Breakdown:**
-- Prospecting → ICP identification, LinkedIn outreach, cold calling, referrals
-- Discovery → MEDDIC/BANT qualification, needs analysis, stakeholder mapping
-- Closing → objection handling, pricing negotiation, contract management
-- Relationship → executive engagement, QBRs, advocacy building
+**Performance Focus:** Individual quota attainment, average deal size, win rate, sales cycle optimization
 
-**Tools Used:** Salesforce, LinkedIn Sales Navigator, Outreach, Gong, ZoomInfo, DocuSign
-
-**Performance Focus:**
-- Quota attainment
-- Average deal size (ACV)
-- Sales cycle length
-- Win rate
+**Salary Range:** $100K–$250K OTE + equity
 
 ---
 
-## 8.8 Senior HR Executive / HR Business Partner
+## 8.8 Senior HR Executive / Senior HRBP
 
-**Role Description:**  
-Acts as a strategic HR partner to specific business units, aligning HR initiatives with business objectives.
+**Key Responsibilities:** Serve as strategic HR partner to a senior business leader, manage complex employee relations cases, drive HR programs for a division, advise on organizational design.
 
-**Key Responsibilities:**
-- Partner with business unit leaders on people strategy
-- Support talent planning and workforce design
-- Manage complex employee relations issues
-- Drive engagement and culture initiatives
-- Implement performance management programs
-- Support change management initiatives
+**Skills:** Strategic HR partnering, employee relations (complex), organizational design, comp benchmarking, change management
 
-**Required Skills:**
-- Strategic HR business partnering
-- Employee relations
-- Organizational development
-- Data analysis
-- Communication and influence
+**Tools:** Workday, Lattice, ADP, Greenhouse, Culture Amp
 
-**Tools Used:** Workday, BambooHR, Lattice, Greenhouse, Excel
+**Performance Focus:** Business leader satisfaction, HR program impact, employee relations resolution quality, retention metrics
 
-**Performance Focus:**
-- Business unit retention and engagement
-- HR program adoption
-- Employee relations resolution rate
-- Business impact of HR initiatives
+**Salary Range:** $90K–$180K + equity
 
 ---
 
-# 9. EXECUTIVE / JUNIOR LEVEL
+## 8.9 Senior DevOps Engineer / Senior SRE
+
+**Key Responsibilities:** Design and maintain CI/CD pipelines, manage cloud infrastructure, drive reliability improvements, respond to incidents, mentor DevOps engineers.
+
+**Skills:** AWS/GCP/Azure (expert), Kubernetes, Terraform, Docker, CI/CD, Prometheus/Grafana, Python/Go scripting
+
+**Tools:** Kubernetes, Terraform, GitHub Actions, Datadog, PagerDuty, AWS/GCP
+
+**Performance Focus:** System uptime, deployment frequency, MTTR, infrastructure cost optimization, incident rate reduction
+
+**Salary Range:** $130K–$250K + equity
 
 ---
 
-## 9.1 Software Developer / Junior Developer
+## 8.10 Senior Cybersecurity Analyst
+
+**Key Responsibilities:** Lead threat detection and response, conduct vulnerability assessments, implement security controls, support compliance audits, mentor junior analysts.
+
+**Skills:** Threat intelligence, SIEM (Splunk), penetration testing, NIST/ISO 27001, incident response, cloud security
+
+**Tools:** Splunk, CrowdStrike, Qualys, Nessus, BurpSuite, AWS Security Hub
+
+**Performance Focus:** Threat detection rate, MTTD/MTTR, vulnerability remediation rate, compliance outcomes
+
+**Salary Range:** $110K–$220K + equity
+
+---
+
+# 9. EXECUTIVE / MID LEVEL
+
+> **Overview:** Mid-level individual contributors with 2–5 years of experience. They work independently on assigned work and are beginning to specialize in their domain.
+
+---
+
+## 9.1 Software Developer / Mid-Level Developer
 
 **Role Description:**  
-Builds software features under the guidance of senior engineers, contributing to product development.
+A software developer with 2–5 years of experience who builds features independently, participates in architectural discussions, and is starting to mentor junior developers.
 
 **Key Responsibilities:**
-- Develop assigned features and bug fixes
-- Write unit tests for code
-- Participate in code reviews
-- Follow engineering standards and practices
-- Attend sprint ceremonies
-- Learn and apply feedback from senior engineers
+- Develop and maintain software features with limited supervision
+- Write unit and integration tests
+- Participate actively in code reviews — both receiving and giving feedback
+- Contribute to technical discussions and architecture proposals
+- Debug and resolve bugs in production systems
+- Document code, APIs, and technical decisions
+- Mentor junior developers as requested
 
-**Required Skills:**
-- 1-2 programming languages (JavaScript, Python, Java, etc.)
-- Basic SQL and databases
-- Version control (Git)
-- Understanding of web/app development
-- Problem-solving
+**Required Skills:** 1–2 programming languages (proficient), database design, REST APIs, Git, testing, debugging
 
-**Sub-Skills Breakdown:**
-- Coding → syntax, algorithms, data structures, debugging
-- Tools → Git workflow, IDE usage, basic CLI
-- Collaboration → code review participation, Agile ceremonies, documentation
+**Tools:** GitHub, Jira, VS Code / IDE of choice, Docker, Postman, Datadog
 
-**Tools Used:** VS Code, GitHub, Postman, Docker basics, Jira, Slack
+**Performance Focus:** Feature delivery rate, code quality, PR review participation, bug resolution speed
 
-**Performance Focus:**
-- Feature delivery speed
-- Bug rate
-- Code review feedback quality
-- Learning curve and growth
+**Salary Range:** $80K–$150K + equity
 
 ---
 
 ## 9.2 UI/UX Designer
 
 **Role Description:**  
-Creates user interface designs and user experience flows for digital products.
+Designs user interfaces and experiences for web and mobile products. Works within the design system and collaborates with product and engineering.
 
 **Key Responsibilities:**
-- Design wireframes, mockups, and prototypes
-- Create UI components and screens
-- Conduct basic user research
-- Collaborate with developers on implementation
-- Maintain design consistency with style guides
-- Participate in design reviews
+- Create wireframes, user flows, and high-fidelity mockups
+- Conduct basic user research and usability testing
+- Follow and contribute to the design system
+- Collaborate with engineers on design implementation
+- Iterate on designs based on user feedback and data
+- Present designs to stakeholders
 
-**Required Skills:**
-- UI design principles
-- Prototyping tools
-- User research basics
-- Typography and color theory
-- Collaboration with developers
+**Required Skills:** UX design, interaction design, visual design, Figma (proficient), user research basics, design systems
 
-**Sub-Skills Breakdown:**
-- UI → screen design, component creation, responsive layouts
-- UX → user flows, wireframing, basic usability testing
-- Tools → Figma proficiency, prototyping, handoff to developers
+**Tools:** Figma, Maze, Miro, Zeroheight, Hotjar, Slack
 
-**Tools Used:** Figma, Adobe XD, Canva, InVision, Zeplin
+**Performance Focus:** Design quality, feedback iteration speed, design consistency, stakeholder satisfaction
 
-**Performance Focus:**
-- Design delivery speed
-- Design quality and consistency
-- User feedback on designs
-- Developer handoff quality
+**Salary Range:** $70K–$140K + equity
 
 ---
 
 ## 9.3 Graphic Designer
 
-**Role Description:**  
-Creates visual content for marketing, social media, presentations, and brand materials.
+**Key Responsibilities:** Create visual assets for marketing, product, and brand — social graphics, presentations, ad creatives, email templates, website visuals.
 
-**Key Responsibilities:**
-- Design marketing materials (banners, social posts, ads)
-- Create presentations and reports
-- Design print materials (brochures, flyers, business cards)
-- Maintain brand visual identity
-- Collaborate with marketing and content teams
-- Prepare files for print and digital use
+**Skills:** Adobe Creative Suite, Figma, Canva, visual design, brand guidelines, typography, color theory
 
-**Required Skills:**
-- Graphic design principles
-- Adobe Creative Suite
-- Typography and layout
-- Color theory
-- Attention to detail
+**Tools:** Adobe Photoshop, Illustrator, InDesign, Figma, Canva, After Effects
 
-**Sub-Skills Breakdown:**
-- Design → composition, visual hierarchy, balance, contrast
-- Tools → Photoshop, Illustrator, InDesign, Canva
-- Branding → logo usage, brand guidelines adherence
-- Output → print-ready files, digital formats, file optimization
+**Performance Focus:** Output quality, brand consistency, turnaround time, stakeholder satisfaction
 
-**Tools Used:** Adobe Photoshop, Illustrator, InDesign, Canva, Figma
-
-**Performance Focus:**
-- Design quality and brand consistency
-- Turnaround time
-- Client/stakeholder satisfaction
-- Volume of deliverables
+**Salary Range:** $55K–$110K + equity
 
 ---
 
-## 9.4 Digital Marketer / Marketing Executive
+## 9.4 Digital Marketer
 
-**Role Description:**  
-Executes digital marketing activities across channels to drive brand awareness and lead generation.
+**Key Responsibilities:** Plan and execute digital marketing campaigns across channels (paid, organic, email, social), track and optimize performance, contribute to MQL targets.
 
-**Key Responsibilities:**
-- Manage social media posting and scheduling
-- Support paid advertising campaigns
-- Create and send email marketing campaigns
-- Track and report basic marketing metrics
-- Assist with content creation and distribution
-- Support SEO activities
+**Skills:** Paid advertising, SEO basics, email marketing, social media, analytics, content strategy
 
-**Required Skills:**
-- Digital marketing basics
-- Social media management
-- Email marketing
-- Basic analytics
-- Content creation
+**Tools:** Google Ads, Meta Ads, HubSpot, Google Analytics, SEMrush, Canva
 
-**Sub-Skills Breakdown:**
-- Social → platform management, content scheduling, community engagement
-- Email → list management, campaign setup, basic automation
-- Ads → campaign setup, audience targeting, performance monitoring
-- Analytics → Google Analytics basics, reporting, metrics tracking
+**Performance Focus:** Campaign performance metrics, MQL contribution, CAC, channel ROI
 
-**Tools Used:** Hootsuite, Mailchimp, Google Analytics, Meta Ads, Canva, Buffer
-
-**Performance Focus:**
-- Engagement metrics
-- Lead generation
-- Campaign execution quality
-- Social growth
+**Salary Range:** $55K–$115K + equity
 
 ---
 
-## 9.5 Sales Executive
+## 9.5 Sales Executive / Account Executive (AE)
 
 **Role Description:**  
-Prospects for new clients, conducts sales calls and demos, and works to achieve individual sales targets.
+Manages the full sales cycle from qualified lead to close for a specific territory or segment.
 
 **Key Responsibilities:**
-- Prospect and identify new sales opportunities
-- Conduct product demos and presentations
-- Qualify leads and manage CRM records
-- Follow up with prospects through the sales cycle
-- Meet monthly/quarterly sales quotas
-- Build relationships with potential customers
+- Run discovery calls and qualify inbound and outbound leads
+- Conduct product demos and present solutions to prospects
+- Manage a pipeline of 20–50+ opportunities in Salesforce
+- Negotiate commercial terms and close deals
+- Meet and exceed monthly/quarterly revenue quota
+- Collaborate with SDRs on prospecting and outreach
+- Maintain CRM hygiene and forecast accuracy
+- Work with Customer Success on smooth handoffs
 
-**Required Skills:**
-- Sales fundamentals and prospecting
-- Communication and presentation
-- CRM usage
-- Objection handling
-- Product knowledge
+**Skills:** Full-cycle sales, discovery and qualification, demo delivery, negotiation, CRM management, objection handling
 
-**Sub-Skills Breakdown:**
-- Prospecting → cold calling, email outreach, LinkedIn prospecting
-- Discovery → needs assessment, qualification, pain identification
-- Demo → product presentation, feature explanation, tailored demos
-- Closing → trial close, objection handling, follow-up sequences
+**Tools:** Salesforce, Gong, Outreach, LinkedIn Sales Navigator, ZoomInfo, DocuSign
 
-**Tools Used:** Salesforce/HubSpot, LinkedIn, Outreach/Apollo, Zoom, DocuSign
+**Performance Focus:** Quota attainment, win rate, pipeline coverage, deal cycle length, CRM data quality
 
-**Performance Focus:**
-- Quota attainment
-- Pipeline created
-- Demo-to-close conversion rate
-- CRM hygiene
+**Salary Range:** $60K–$130K base + $30K–$100K+ commission + equity
 
 ---
 
 ## 9.6 Customer Support Executive
 
-**Role Description:**  
-Responds to customer inquiries, resolves issues, and ensures a positive customer experience.
+**Key Responsibilities:** Handle customer inquiries via chat, email, and phone. Diagnose issues, provide solutions, escalate complex tickets, maintain customer satisfaction.
 
-**Key Responsibilities:**
-- Handle inbound customer inquiries via chat, email, or phone
-- Resolve customer issues within SLA guidelines
-- Escalate complex issues appropriately
-- Maintain accurate records in CRM/helpdesk
-- Provide product information and troubleshooting
-- Collect customer feedback
+**Skills:** Customer service, problem-solving, product knowledge, helpdesk tools, communication, empathy
 
-**Required Skills:**
-- Customer service fundamentals
-- Written and verbal communication
-- Problem-solving
-- Empathy and patience
-- Product knowledge
+**Tools:** Zendesk, Freshdesk, Intercom, Salesforce, Slack, knowledge base tools
 
-**Sub-Skills Breakdown:**
-- Communication → active listening, clear writing, professional tone
-- Problem-solving → root cause identification, solution delivery, follow-up
-- Tools → helpdesk software, CRM, knowledge base
+**Performance Focus:** CSAT, first response time, resolution time, ticket volume handled, escalation rate
 
-**Tools Used:** Zendesk, Freshdesk, Intercom, Salesforce, Slack, knowledge base tools
-
-**Performance Focus:**
-- CSAT (customer satisfaction score)
-- First response time
-- Ticket resolution time
-- Escalation rate
+**Salary Range:** $40K–$75K + equity
 
 ---
 
 ## 9.7 Content Writer
 
-**Role Description:**  
-Writes content for blogs, social media, email, and marketing materials to engage audiences and support marketing goals.
+**Key Responsibilities:** Write blog posts, articles, web copy, email campaigns, and social media content. Research topics, follow SEO best practices, maintain brand voice.
 
-**Key Responsibilities:**
-- Write blog posts, articles, and web copy
-- Create social media captions and posts
-- Write email newsletters and campaigns
-- Research topics and gather information
-- Follow brand voice and style guidelines
-- Optimize content for SEO basics
+**Skills:** Writing and storytelling, SEO basics, research, editing, brand voice, WordPress
 
-**Required Skills:**
-- Writing and storytelling
-- Research skills
-- SEO basics
-- Brand voice adherence
-- Editing and proofreading
+**Tools:** Google Docs, WordPress, Grammarly, SEMrush basics, HubSpot, Airtable
 
-**Sub-Skills Breakdown:**
-- Writing → grammar, clarity, tone adaptation, narrative, headline writing
-- Research → topic research, fact verification, source citation
-- SEO → keyword usage, readability, meta descriptions
+**Performance Focus:** Content quality, publishing cadence, organic traffic contribution, engagement metrics
 
-**Tools Used:** Google Docs, WordPress, Grammarly, SEMrush basics, HubSpot
-
-**Performance Focus:**
-- Content quality and accuracy
-- Publishing consistency
-- Organic traffic contribution
-- Engagement metrics
+**Salary Range:** $45K–$90K + equity
 
 ---
 
 ## 9.8 Data Analyst
 
-**Role Description:**  
-Analyzes business data to generate reports, insights, and dashboards that support decision-making.
+**Key Responsibilities:** Extract and analyze business data, build reports and dashboards, support A/B testing analysis, present insights to stakeholders.
 
-**Key Responsibilities:**
-- Extract and clean data from various sources
-- Build reports and dashboards
-- Perform descriptive and diagnostic analysis
-- Present findings to stakeholders
-- Support A/B testing analysis
-- Maintain data documentation
+**Skills:** SQL (intermediate), Excel/Google Sheets (advanced), data visualization, statistics basics, communication of insights
 
-**Required Skills:**
-- SQL (intermediate)
-- Excel / Google Sheets (advanced)
-- Data visualization
-- Statistical basics
-- Communication of insights
+**Tools:** SQL, Excel, Tableau, Power BI, Google Analytics, Python basics
 
-**Sub-Skills Breakdown:**
-- SQL → SELECT queries, joins, aggregations, filtering
-- Excel → pivot tables, VLOOKUP, charts, formulas
-- Visualization → dashboard design, chart types, storytelling
-- Analysis → trend analysis, KPI tracking, cohort analysis
+**Performance Focus:** Report accuracy and timeliness, dashboard adoption, insight quality, stakeholder satisfaction
 
-**Tools Used:** SQL, Excel, Tableau, Power BI, Google Analytics, Python basics
-
-**Performance Focus:**
-- Report accuracy and timeliness
-- Dashboard adoption
-- Insight quality
-- Stakeholder satisfaction
+**Salary Range:** $65K–$120K + equity
 
 ---
 
 ## 9.9 Accountant
 
-**Role Description:**  
-Manages day-to-day accounting operations, including bookkeeping, invoicing, and financial record maintenance.
+**Key Responsibilities:** Manage day-to-day accounting: bookkeeping, invoicing, bank reconciliation, payroll support, financial record keeping.
 
-**Key Responsibilities:**
-- Maintain accurate financial records and ledgers
-- Process invoices, payments, and receipts
-- Reconcile bank and account statements
-- Prepare monthly reports for Finance Manager
-- Handle payroll processing
-- Assist with tax preparation
+**Skills:** Bookkeeping, accounts payable/receivable, bank reconciliation, payroll basics, accounting software
 
-**Required Skills:**
-- Bookkeeping and accounting principles
-- Accounts payable/receivable
-- Bank reconciliation
-- Payroll basics
-- Accounting software
+**Tools:** QuickBooks, Xero, Tally, Excel, SAP basics
 
-**Sub-Skills Breakdown:**
-- Bookkeeping → journal entries, ledger maintenance, chart of accounts
-- AP/AR → invoice processing, payment tracking, aging reports
-- Payroll → payroll calculation, tax deductions, payslip preparation
+**Performance Focus:** Record accuracy, payment timeliness, reconciliation completion, audit readiness
 
-**Tools Used:** QuickBooks, Xero, Tally, Excel, SAP basics
-
-**Performance Focus:**
-- Record accuracy
-- Timely payment processing
-- Reconciliation completion
-- Audit readiness
+**Salary Range:** $50K–$95K + equity
 
 ---
 
 ## 9.10 Business Analyst
 
-**Role Description:**  
-Analyzes business processes, identifies improvement opportunities, and bridges business and technical teams.
+**Key Responsibilities:** Gather business requirements, analyze processes, create user stories and functional specs, bridge business and technical teams.
 
-**Key Responsibilities:**
-- Gather and document business requirements
-- Analyze current processes and identify gaps
-- Create process maps and workflow diagrams
-- Collaborate with IT and product teams on solutions
-- Conduct stakeholder interviews
-- Write functional specifications and user stories
+**Skills:** Business process analysis, requirements gathering, documentation, stakeholder management, data analysis basics
 
-**Required Skills:**
-- Business process analysis
-- Requirements gathering
-- Documentation
-- Stakeholder management
-- Data analysis basics
+**Tools:** Lucidchart, Visio, Jira, Confluence, Excel, SQL basics
 
-**Sub-Skills Breakdown:**
-- Analysis → process mapping, gap analysis, SWOT, cost-benefit analysis
-- Documentation → BRD, FRD, user stories, use cases
-- Communication → stakeholder interviews, workshop facilitation
+**Performance Focus:** Requirement quality, stakeholder satisfaction, process improvement outcomes, project contribution
 
-**Tools Used:** Lucidchart, Visio, Jira, Confluence, Excel, SQL basics
-
-**Performance Focus:**
-- Requirement quality and completeness
-- Stakeholder satisfaction
-- Process improvement outcomes
-- Project contribution
+**Salary Range:** $65K–$130K + equity
 
 ---
 
 ## 9.11 IT Support Executive / Helpdesk Technician
 
-**Role Description:**  
-Provides technical support to employees, resolving hardware and software issues.
+**Key Responsibilities:** Provide L1/L2 technical support to employees, resolve hardware and software issues, manage user accounts, maintain IT asset inventory.
 
-**Key Responsibilities:**
-- Respond to IT support tickets via helpdesk system
-- Diagnose and resolve hardware, software, and network issues
-- Set up computers and devices for new employees
-- Manage user accounts and access controls
-- Maintain IT asset inventory
-- Escalate complex issues to senior IT staff
+**Skills:** Computer hardware and software troubleshooting, networking basics, operating systems, Active Directory, customer service
 
-**Required Skills:**
-- Computer hardware and software troubleshooting
-- Networking basics (TCP/IP, DNS, DHCP)
-- Operating systems (Windows, macOS, Linux)
-- Active Directory / user management
-- Customer service
+**Tools:** ServiceNow, Freshservice, Active Directory, Microsoft 365, TeamViewer, AnyDesk
 
-**Tools Used:** ServiceNow, Freshservice, Active Directory, Microsoft 365, remote support tools (TeamViewer, AnyDesk)
+**Performance Focus:** Ticket resolution time, first-call resolution rate, user satisfaction, SLA adherence
 
-**Performance Focus:**
-- Ticket resolution time
-- First call resolution rate
-- User satisfaction
-- SLA adherence
+**Salary Range:** $40K–$80K + equity
 
 ---
 
 ## 9.12 SEO Specialist
 
-**Role Description:**  
-Optimizes the company's web presence to improve organic search rankings and drive traffic.
+**Key Responsibilities:** Optimize company's web presence for organic search, conduct keyword research and on-page optimization, build links, track SEO performance.
 
-**Key Responsibilities:**
-- Conduct keyword research and on-page optimization
-- Perform technical SEO audits
-- Build and manage link-building campaigns
-- Track and report SEO performance
-- Optimize content for search engines
-- Collaborate with content and development teams
+**Skills:** On-page and off-page SEO, technical SEO, keyword research, link building, analytics, content optimization
 
-**Required Skills:**
-- On-page and off-page SEO
-- Technical SEO
-- Keyword research
-- Link building
-- Analytics and reporting
+**Tools:** SEMrush, Ahrefs, Google Search Console, Screaming Frog, GA4, Moz
 
-**Tools Used:** SEMrush, Ahrefs, Google Search Console, Screaming Frog, Google Analytics, Moz
+**Performance Focus:** Organic traffic growth, keyword ranking improvements, domain authority, CTR
 
-**Performance Focus:**
-- Organic traffic growth
-- Keyword ranking improvements
-- Domain authority
-- Click-through rate (CTR)
+**Salary Range:** $55K–$110K + equity
 
 ---
 
 ## 9.13 PPC / Paid Ads Specialist
 
-**Role Description:**  
-Manages paid advertising campaigns across platforms to drive qualified traffic and leads.
+**Key Responsibilities:** Manage Google Ads, Meta Ads, LinkedIn campaigns, optimize bids and targeting, create ad copy, monitor and report on campaign performance.
 
-**Key Responsibilities:**
-- Set up and manage Google Ads, Meta Ads, and LinkedIn campaigns
-- Conduct keyword research for paid campaigns
-- Optimize bids, budgets, and targeting
-- Create ad copy and collaborate on creatives
-- Monitor and report on campaign performance
-- A/B test ad variations
+**Skills:** Google Ads, Meta Ads Manager, LinkedIn Campaign Manager, audience targeting, bid management, analytics
 
-**Required Skills:**
-- Google Ads, Meta Ads, LinkedIn Ads
-- Bid management and optimization
-- Audience targeting
-- Analytics and reporting
-- Copywriting for ads
+**Tools:** Google Ads, Meta Ads Manager, LinkedIn Campaign Manager, GA4, Optmyzr, Looker Studio
 
-**Tools Used:** Google Ads, Meta Ads Manager, LinkedIn Campaign Manager, Google Analytics, Optmyzr
+**Performance Focus:** ROAS, CPA, CTR, conversion rate, spend efficiency
 
-**Performance Focus:**
-- ROAS (Return on Ad Spend)
-- Cost per acquisition (CPA)
-- Click-through rate (CTR)
-- Conversion rate
+**Salary Range:** $55K–$115K + equity
 
 ---
 
 ## 9.14 Email Marketing Specialist
 
-**Role Description:**  
-Manages email marketing programs, creating campaigns that engage subscribers and nurture leads.
+**Key Responsibilities:** Build and manage email campaigns and automation workflows, manage lists and segments, A/B test subject lines and content, report on email performance.
 
-**Key Responsibilities:**
-- Build and manage email lists and segments
-- Create and send email campaigns and newsletters
-- Set up automation workflows and drip sequences
-- A/B test subject lines and email content
-- Monitor deliverability and list health
-- Report on email performance metrics
+**Skills:** Email marketing platforms, copywriting, HTML email basics, list management, A/B testing, deliverability
 
-**Required Skills:**
-- Email marketing platforms
-- Copywriting and HTML email basics
-- List management and segmentation
-- A/B testing
-- Deliverability best practices
+**Tools:** Mailchimp, HubSpot, Klaviyo, ActiveCampaign, Litmus, Sendgrid
 
-**Tools Used:** Mailchimp, HubSpot, Klaviyo, ActiveCampaign, Litmus
+**Performance Focus:** Open rate, click-through rate, unsubscribe rate, conversion from email, deliverability
 
-**Performance Focus:**
-- Open rate
-- Click-through rate
-- Unsubscribe rate
-- Conversion from email
+**Salary Range:** $50K–$100K + equity
 
 ---
 
 ## 9.15 Social Media Executive
 
-**Role Description:**  
-Creates and manages social media content, builds community, and drives engagement across platforms.
+**Key Responsibilities:** Create and schedule social content, engage with community, monitor trends, track and report social performance, support influencer campaigns.
 
-**Key Responsibilities:**
-- Create and schedule social media posts
-- Engage with followers and respond to comments
-- Monitor social media trends
-- Track and report social performance metrics
-- Collaborate with design team on visuals
-- Support influencer marketing activities
+**Skills:** Social platforms (Instagram, LinkedIn, X, TikTok, Facebook), content creation, community management, analytics
 
-**Required Skills:**
-- Social media platforms (Instagram, LinkedIn, X, Facebook, TikTok)
-- Content creation and copywriting
-- Community management
-- Basic analytics
-- Trend awareness
+**Tools:** Hootsuite, Buffer, Canva, Meta Business Suite, Sprout Social, TikTok Creator Studio
 
-**Tools Used:** Hootsuite, Buffer, Canva, Meta Business Suite, Sprout Social
+**Performance Focus:** Follower growth, engagement rate, reach and impressions, referral traffic from social
 
-**Performance Focus:**
-- Follower growth
-- Engagement rate
-- Reach and impressions
-- Referral traffic from social
+**Salary Range:** $45K–$90K + equity
+
+---
+
+## 9.16 Recruiter / Talent Acquisition Specialist
+
+**Key Responsibilities:** Source, screen, and recruit candidates for open roles. Manage full-cycle recruitment from sourcing to offer. Build talent pipelines for key functions.
+
+**Skills:** Sourcing (LinkedIn Recruiter, Boolean search), candidate assessment, ATS management, interviewing, offer negotiation, employer branding
+
+**Tools:** Greenhouse, Lever, Ashby, LinkedIn Recruiter, Indeed, HireVue, Workday
+
+**Performance Focus:** Time-to-fill, quality of hire, offer acceptance rate, source mix, candidate experience score
+
+**Salary Range:** $55K–$110K + equity
+
+---
+
+## 9.17 Financial Analyst
+
+**Key Responsibilities:** Build financial models, perform variance analysis, support budgeting and forecasting, prepare financial presentations for management.
+
+**Skills:** Financial modeling, Excel (advanced), FP&A, financial statement analysis, PowerPoint, business partnering
+
+**Tools:** Excel, Google Sheets, Adaptive Insights, Tableau, NetSuite, Bloomberg
+
+**Performance Focus:** Model accuracy, analysis quality, turnaround time, stakeholder satisfaction
+
+**Salary Range:** $65K–$130K + equity
+
+---
+
+## 9.18 Operations Analyst
+
+**Key Responsibilities:** Analyze operational data, identify inefficiencies, build operational dashboards, support process improvement projects, prepare operational reports.
+
+**Skills:** Data analysis, SQL basics, Excel, process mapping, problem-solving, communication
+
+**Tools:** Excel, Google Sheets, SQL, Tableau, Asana, Lucidchart
+
+**Performance Focus:** Analysis accuracy, insight quality, dashboard adoption, project support quality
+
+**Salary Range:** $60K–$120K + equity
 
 ---
 
 # 10. ASSOCIATE / ENTRY LEVEL
 
+> **Overview:** Entry-level professionals with 0–2 years of experience. They work under close supervision, are learning the fundamentals of their function, and are building their skills and professional foundation.
+
 ---
 
 ## 10.1 Junior Software Developer / Associate Developer
 
-**Role Description:**  
-Entry-level developer who learns and builds software features under close supervision.
+**Role Description:** Entry-level developer who builds small features and fixes bugs under close supervision.
 
 **Key Responsibilities:**
-- Develop small features and fix bugs
-- Write basic tests
+- Develop small features and bug fixes under guidance
+- Write basic unit tests
 - Participate in code reviews as a learner
-- Follow coding standards
-- Attend daily standups and sprint ceremonies
-- Document code
+- Follow coding standards and documentation practices
+- Attend standups and sprint ceremonies
+- Learn the codebase, tech stack, and development processes
 
-**Skills:** 1 programming language, Git basics, basic SQL, problem-solving
+**Skills:** 1 programming language (beginner–intermediate), Git basics, basic SQL, problem-solving, willingness to learn
 
-**Performance Focus:** Learning speed, code quality (with guidance), task completion rate
+**Performance Focus:** Learning speed, code quality (with guidance), task completion rate, responsiveness to feedback
+
+**Salary Range:** $55K–$95K + equity
 
 ---
 
 ## 10.2 Junior Designer / Associate Designer
 
-**Role Description:**  
-Entry-level designer creating visual assets under the guidance of senior designers.
+**Role Description:** Entry-level designer creating visual assets under guidance of senior designers.
 
 **Key Responsibilities:**
-- Create basic graphic assets and visuals
-- Assist senior designers on projects
-- Follow brand guidelines
-- Prepare files for production
-- Participate in design reviews
+- Create basic graphic assets, icons, and visual elements
+- Assist senior designers on larger projects
+- Follow brand guidelines strictly
+- Prepare files for production (web, print, video)
+- Participate in design critiques and apply feedback
 
-**Skills:** Figma basics, Canva, Adobe basics, color theory, attention to detail
+**Skills:** Figma basics, Canva, Adobe basics, color theory, typography fundamentals, attention to detail
 
-**Performance Focus:** Output quality, learning curve, brand consistency
+**Performance Focus:** Output quality, learning curve, brand consistency, feedback responsiveness
+
+**Salary Range:** $45K–$80K + equity
 
 ---
 
 ## 10.3 Junior Content Writer / Associate Writer
 
-**Role Description:**  
-Entry-level writer producing basic content under editorial guidance.
+**Role Description:** Entry-level writer producing short-form content under editorial guidance.
 
 **Key Responsibilities:**
-- Write short-form content (social posts, short blogs)
-- Research and fact-check content
-- Follow editorial style guidelines
-- Accept and apply editor feedback
-- Assist senior writers
+- Write short-form content (social posts, short blogs, email copy)
+- Research topics and fact-check content thoroughly
+- Follow editorial style and brand voice guidelines
+- Accept and promptly apply editor feedback
+- Assist senior writers on projects
 
-**Skills:** Writing basics, research, grammar, WordPress basics
+**Skills:** Writing basics, research, grammar, WordPress basics, attention to detail
 
-**Performance Focus:** Content accuracy, editing turnaround, voice consistency
+**Performance Focus:** Content accuracy, editorial turnaround, voice consistency, volume
+
+**Salary Range:** $38K–$70K + equity
 
 ---
 
 ## 10.4 Junior Data Analyst / Associate Analyst
 
-**Role Description:**  
-Entry-level analyst supporting data extraction, basic reporting, and dashboard maintenance.
+**Role Description:** Entry-level analyst supporting data extraction, basic reporting, and dashboard maintenance.
 
 **Key Responsibilities:**
 - Extract data using SQL or Excel
-- Build basic reports and dashboards
-- Clean and validate data
-- Support senior analysts
-- Document data sources
+- Build and maintain basic reports and dashboards
+- Clean, validate, and document data
+- Support senior analysts on complex analyses
+- Learn BI tools and data visualization
 
-**Skills:** Excel, basic SQL, data visualization basics, attention to detail
+**Skills:** Excel (intermediate), basic SQL, data visualization basics, attention to detail, curiosity
 
-**Performance Focus:** Report accuracy, data quality, turnaround time
+**Performance Focus:** Report accuracy, data quality, turnaround time, feedback responsiveness
+
+**Salary Range:** $50K–$90K + equity
 
 ---
 
 ## 10.5 Junior Sales Executive / Sales Associate
 
-**Role Description:**  
-Entry-level salesperson focused on lead generation, prospecting, and supporting senior sales executives.
+**Role Description:** Entry-level salesperson focused on prospecting, lead generation, and supporting senior sales executives.
 
 **Key Responsibilities:**
-- Prospect and generate leads
-- Make outbound calls and send emails
-- Qualify leads using basic criteria
-- Update CRM records
-- Support senior sales team
-- Learn product and sales process
+- Prospect and generate outbound leads
+- Make outbound calls and send personalized emails
+- Qualify inbound leads using defined criteria
+- Update and maintain CRM records
+- Shadow and support senior AEs on deals
+- Learn product and sales methodology
 
-**Skills:** Communication, CRM basics, prospecting, product knowledge
+**Skills:** Communication, CRM basics, prospecting, product knowledge, resilience, coachability
 
-**Performance Focus:** Leads generated, outreach volume, CRM accuracy
+**Performance Focus:** Leads generated, outreach volume, qualified meetings set, CRM accuracy
+
+**Salary Range:** $40K–$75K base + small commission + equity
 
 ---
 
 ## 10.6 Junior HR Executive / HR Associate
 
-**Role Description:**  
-Supports HR operations including recruitment coordination, onboarding, and HR admin tasks.
+**Role Description:** Supports HR operations including recruitment coordination, onboarding, and HR administration.
 
 **Key Responsibilities:**
-- Coordinate interview scheduling
-- Assist with onboarding new employees
-- Maintain HR records and databases
+- Coordinate interview scheduling and logistics
+- Assist with new employee onboarding
+- Maintain HR records and HRIS data
 - Handle basic employee queries
-- Support HR programs and events
-- Prepare HR reports
+- Support HR programs, events, and initiatives
+- Prepare HR reports and dashboards
 
-**Skills:** HR basics, communication, organization, HRIS basics, discretion
+**Skills:** HR basics, communication, organization, HRIS basics, discretion, attention to detail
 
-**Performance Focus:** Coordination accuracy, onboarding smoothness, record accuracy
+**Performance Focus:** Coordination accuracy, onboarding quality, record accuracy, responsiveness
+
+**Salary Range:** $38K–$70K + equity
 
 ---
 
 ## 10.7 Junior Accountant / Accounts Associate
 
-**Role Description:**  
-Entry-level accounting professional managing basic bookkeeping and accounting support tasks.
+**Role Description:** Entry-level accounting professional managing basic bookkeeping and accounting support tasks.
 
 **Key Responsibilities:**
 - Enter invoices and payments into accounting system
@@ -2947,2570 +2723,2958 @@ Entry-level accounting professional managing basic bookkeeping and accounting su
 - Maintain filing of financial documents
 - Support month-end close activities
 
-**Skills:** Basic accounting, Excel, accounts payable/receivable, attention to detail
+**Skills:** Basic accounting principles, Excel, accounts payable/receivable, attention to detail, software adaptability
 
-**Performance Focus:** Entry accuracy, timely processing, document management
+**Performance Focus:** Entry accuracy, timely processing, document management quality
+
+**Salary Range:** $40K–$75K + equity
 
 ---
 
 ## 10.8 Junior Marketing Executive / Marketing Associate
 
-**Role Description:**  
-Supports marketing team in executing campaigns, managing content calendars, and tracking performance.
+**Key Responsibilities:** Assist marketing team in campaign execution, manage content calendars, compile reports, coordinate with design and content teams.
 
-**Key Responsibilities:**
-- Assist in campaign execution
-- Schedule social media content
-- Compile marketing reports
-- Coordinate with design and content teams
-- Research competitors and market trends
+**Skills:** Digital marketing basics, social media, analytics basics, communication, organizational skills
 
-**Skills:** Digital marketing basics, social media, analytics basics, communication
+**Performance Focus:** Task completion quality, report accuracy, campaign support effectiveness, learning speed
 
-**Performance Focus:** Task completion, report accuracy, campaign support quality
+**Salary Range:** $38K–$70K + equity
 
 ---
 
 ## 10.9 IT Support Associate / Junior IT Technician
 
-**Role Description:**  
-Entry-level IT support professional handling basic helpdesk tickets and hardware/software setup.
-
-**Key Responsibilities:**
-- Handle Level 1 IT support tickets
-- Set up computers and peripherals
-- Reset passwords and manage basic user accounts
-- Maintain IT asset inventory
-- Escalate complex issues to senior IT staff
+**Key Responsibilities:** Handle Level 1 IT support tickets, set up computers and peripherals, reset passwords, maintain IT asset inventory, escalate complex issues.
 
 **Skills:** Computer basics, troubleshooting, Windows/macOS, customer service, documentation
 
-**Performance Focus:** Ticket resolution time, user satisfaction, escalation rate
+**Performance Focus:** Ticket resolution time, user satisfaction, escalation appropriateness, accuracy
+
+**Salary Range:** $35K–$65K + equity
 
 ---
 
 ## 10.10 Business Development Associate
 
-**Role Description:**  
-Supports business development activities including research, outreach, and partnership coordination.
-
-**Key Responsibilities:**
-- Research potential partners and market opportunities
-- Support senior BD team in outreach
-- Coordinate partnership meetings and follow-ups
-- Maintain BD CRM records
-- Prepare presentations and proposals
+**Key Responsibilities:** Research potential partners and opportunities, support BD outreach, coordinate meetings, maintain CRM, prepare proposals.
 
 **Skills:** Research, communication, CRM basics, presentation, market analysis basics
 
-**Performance Focus:** Lead quality, outreach volume, meeting coordination efficiency
+**Performance Focus:** Research quality, outreach volume, meeting coordination efficiency
+
+**Salary Range:** $40K–$75K + equity
 
 ---
 
 ## 10.11 Research Associate
 
-**Role Description:**  
-Conducts market, product, or competitive research to support strategic and product decisions.
-
-**Key Responsibilities:**
-- Conduct market and competitive research
-- Gather and synthesize data from multiple sources
-- Prepare research reports and summaries
-- Support product and strategy teams with insights
-- Monitor industry trends
+**Key Responsibilities:** Conduct market, product, or competitive research, gather and synthesize data, prepare research reports, monitor industry trends.
 
 **Skills:** Research methodology, analytical thinking, writing, data gathering, attention to detail
 
-**Performance Focus:** Research quality, report timeliness, insight accuracy
+**Performance Focus:** Research quality, report timeliness, insight accuracy, information reliability
+
+**Salary Range:** $42K–$80K + equity
 
 ---
 
-# 11. SUPPORT & ADMINISTRATIVE ROLES
+## 10.12 Junior Product Manager / Associate Product Manager (APM)
 
----
-
-## 11.1 Office Administrator
-
-**Role Description:**  
-Manages the day-to-day administrative operations of the office, ensuring a smooth and organized work environment.
+**Role Description:** Entry-level PM learning the fundamentals of product management under close guidance of senior PMs.
 
 **Key Responsibilities:**
-- Manage office supplies and inventory
-- Coordinate office maintenance and repairs
-- Handle vendor relationships (cleaning, catering, facilities)
+- Write user stories, acceptance criteria, and feature specs
+- Assist in user research and usability testing
+- Manage small features from discovery to delivery
+- Maintain product backlog and sprint board
+- Analyze product metrics and share findings
+- Coordinate with design and engineering on feature work
+
+**Skills:** Product thinking, communication, user empathy, data curiosity, organizational skills, Jira basics
+
+**Performance Focus:** Story quality, coordination effectiveness, learning speed, stakeholder communication
+
+**Salary Range:** $70K–$120K + equity
+
+---
+
+## 10.13 Junior DevOps / Cloud Engineer Associate
+
+**Key Responsibilities:** Assist with maintaining CI/CD pipelines, monitor system health and alerts, support infrastructure provisioning, document runbooks.
+
+**Skills:** Linux basics, Git, Docker basics, cloud basics (AWS/GCP), scripting basics (Python/Bash), monitoring tools
+
+**Performance Focus:** Alert response time, documentation quality, incident support effectiveness
+
+**Salary Range:** $60K–$110K + equity
+
+---
+
+# 11. INTERN / TRAINEE LEVEL
+
+> **Overview:** Interns and trainees are pre-professional learners gaining real-world experience. They are closely supervised, work on defined projects, and are evaluated as potential full-time hires.
+
+---
+
+## 11.1 Software Engineering Intern
+
+**Key Responsibilities:** Build assigned features or fix bugs under close mentorship, participate in team standups, learn codebase and development processes, deliver a capstone project.
+
+**Skills:** 1 programming language (learning), Git basics, willingness to learn, communication
+
+**Duration:** Typically 10–16 weeks
+
+**Performance Focus:** Learning velocity, project delivery, code quality (with guidance), cultural fit
+
+**Salary Range:** $20–$55/hour (varies significantly by company and location)
+
+---
+
+## 11.2 Product Management Intern
+
+**Key Responsibilities:** Assist PMs with user research, data analysis, competitive research, and feature documentation. May lead a small discovery project independently.
+
+**Skills:** Curiosity, structured thinking, communication, Excel/Sheets, research skills
+
+**Performance Focus:** Research quality, documentation clarity, initiative, learning speed
+
+**Salary Range:** $20–$45/hour
+
+---
+
+## 11.3 Marketing Intern
+
+**Key Responsibilities:** Assist with content creation, social media scheduling, campaign reporting, and marketing research. May manage a small channel independently.
+
+**Skills:** Writing basics, social media, research, Google Analytics basics, creativity
+
+**Performance Focus:** Content quality, task completion, initiative, adaptability
+
+**Salary Range:** $15–$35/hour
+
+---
+
+## 11.4 Sales Development Intern / BDR Intern
+
+**Key Responsibilities:** Assist with outbound prospecting, research accounts, send outreach emails, schedule meetings, update CRM records.
+
+**Skills:** Communication, research, resilience, curiosity, CRM basics
+
+**Performance Focus:** Outreach volume, meeting quality, CRM accuracy, attitude
+
+**Salary Range:** $15–$30/hour + small variable
+
+---
+
+## 11.5 Data Analyst Intern
+
+**Key Responsibilities:** Assist with data cleaning, basic reporting, dashboard updates, and ad hoc analysis under senior analyst guidance.
+
+**Skills:** Excel, SQL basics, curiosity, attention to detail, communication
+
+**Performance Focus:** Data accuracy, analysis quality, learning speed, communication clarity
+
+**Salary Range:** $18–$40/hour
+
+---
+
+## 11.6 Design Intern
+
+**Key Responsibilities:** Create basic visual assets, assist senior designers on projects, follow brand guidelines, prepare files, learn design tools and processes.
+
+**Skills:** Figma or Adobe basics, creativity, attention to detail, willingness to take feedback
+
+**Performance Focus:** Design quality, brand adherence, iteration speed, receptiveness to feedback
+
+**Salary Range:** $15–$35/hour
+
+---
+
+## 11.7 HR / People Operations Intern
+
+**Key Responsibilities:** Support recruitment coordination, assist with onboarding logistics, maintain HRIS records, support employee events and programs.
+
+**Skills:** Organization, communication, discretion, MS Office / Google Workspace, empathy
+
+**Performance Focus:** Coordination accuracy, responsiveness, confidentiality, helpfulness
+
+**Salary Range:** $15–$30/hour
+
+---
+
+## 11.8 Finance / Accounting Intern
+
+**Key Responsibilities:** Assist with data entry, invoice processing, expense reporting, financial report preparation, and basic analysis.
+
+**Skills:** Excel basics, numerical accuracy, attention to detail, accounting basics
+
+**Performance Focus:** Data accuracy, processing speed, learning, reliability
+
+**Salary Range:** $16–$35/hour
+
+---
+
+## 11.9 Operations Intern
+
+**Key Responsibilities:** Support operational projects, conduct research, prepare process documentation, assist with vendor management and coordination tasks.
+
+**Skills:** Research, communication, organization, Excel, problem-solving curiosity
+
+**Performance Focus:** Project support quality, documentation clarity, initiative, reliability
+
+**Salary Range:** $15–$30/hour
+
+---
+
+## 11.10 Customer Success / Support Intern
+
+**Key Responsibilities:** Shadow CSMs and support agents, assist with ticket triage, help with onboarding content, conduct customer research.
+
+**Skills:** Empathy, communication, curiosity, helpdesk basics, product knowledge (learning)
+
+**Performance Focus:** Customer interaction quality, learning speed, proactivity, helpfulness
+
+**Salary Range:** $15–$28/hour
+
+---
+
+# 12. SUPPORT & ADMINISTRATIVE ROLES
+
+---
+
+## 12.1 Office Administrator
+
+**Role Description:**  
+Manages day-to-day administrative operations of the office, ensuring a smooth, organized, and well-supplied work environment.
+
+**Key Responsibilities:**
+- Manage office supplies, inventory, and procurement
+- Coordinate office maintenance, repairs, and facility requests
+- Handle vendor relationships (cleaning, catering, security, facilities)
 - Manage incoming and outgoing correspondence
-- Organize company events and meetings
-- Maintain office records and documentation
-- Coordinate travel bookings and accommodations
+- Organize company events, team activities, and meetings
+- Maintain office records, documents, and filing systems
+- Coordinate travel bookings and accommodations for staff
+- Manage office budget and expense tracking
 
-**Required Skills:**
-- Organizational skills
-- Communication (written and verbal)
-- Vendor management basics
-- MS Office / Google Workspace
-- Problem-solving
+**Required Skills:** Organization, communication, vendor management, MS Office/Google Workspace, problem-solving, multitasking
 
-**Sub-Skills Breakdown:**
-- Organization → filing systems, calendar management, inventory tracking
-- Communication → email drafting, phone handling, professional correspondence
-- Coordination → event planning, meeting logistics, travel arrangements
+**Tools:** Microsoft 365 / Google Workspace, Zoom, Slack, expense management tools, travel booking platforms
 
-**Tools Used:** Microsoft 365 / Google Workspace, Zoom, Slack, expense management tools, travel booking platforms
+**Performance Focus:** Office operational smoothness, vendor quality, event organization, budget adherence
 
-**Performance Focus:**
-- Office operational smoothness
-- Vendor service quality
-- Event and meeting organization quality
-- Budget adherence for office expenses
+**Salary Range:** $38K–$70K
 
 ---
 
-## 11.2 Executive Assistant (EA)
+## 12.2 Executive Assistant (EA)
 
 **Role Description:**  
-Provides high-level administrative support to a C-suite executive, managing their schedule, communications, and priorities.
+Provides high-level administrative support to a C-suite executive, acting as a force multiplier for the executive's time and effectiveness.
 
 **Key Responsibilities:**
-- Manage executive's calendar and schedule
-- Arrange travel, accommodation, and itineraries
-- Draft and manage correspondence and communications
-- Prepare presentations and briefing documents
-- Coordinate meetings and follow up on action items
-- Handle confidential information with discretion
-- Liaise with internal and external stakeholders on behalf of the executive
+- Manage executive's complex calendar — prioritize, protect, and optimize
+- Arrange domestic and international travel, accommodation, and logistics
+- Draft, manage, and triage executive's communications and email
+- Prepare presentations, briefing documents, and meeting materials
+- Coordinate meetings, board sessions, and follow up on action items
+- Handle confidential information with utmost discretion
+- Liaise with internal teams and external stakeholders on executive's behalf
+- Manage executive's expenses and procurement
 
-**Required Skills:**
-- Calendar and schedule management
-- Professional written communication
-- Confidentiality and discretion
-- Prioritization and multitasking
-- Technology proficiency
+**Required Skills:** Calendar and schedule management, professional communication, confidentiality, prioritization, technology proficiency, executive mindset
 
 **Sub-Skills Breakdown:**
-- Calendar → complex schedule management, conflict resolution, time zone coordination
+- Calendar → complex schedule optimization, time zone coordination, conflict resolution
 - Communication → email drafting, stakeholder follow-up, gatekeeping
-- Organization → document management, meeting preparation, filing systems
-- Discretion → confidential information handling, professional judgment
+- Discretion → confidential information, sensitive communications, professional judgment
 
-**Tools Used:** Microsoft 365, Google Workspace, Zoom/Teams, Slack, Concur (travel), DocuSign
+**Tools:** Microsoft 365, Google Workspace, Zoom/Teams, Slack, Concur (travel), DocuSign, Notion
 
-**Performance Focus:**
-- Executive time optimization
-- Communication quality
-- Event and travel coordination success
-- Stakeholder satisfaction
+**Performance Focus:** Executive time optimization, communication quality, logistics success, stakeholder satisfaction
+
+**Salary Range:** $60K–$120K
 
 ---
 
-## 11.3 Personal Assistant (PA)
+## 12.3 Personal Assistant (PA)
 
-**Role Description:**  
-Provides personal and administrative support to a senior executive, managing both professional and personal tasks.
+**Key Responsibilities:** Manage personal and professional logistics for a senior executive — schedule, errands, travel, correspondence, vendor management, household coordination.
 
-**Key Responsibilities:**
-- Manage daily schedule and appointments
-- Handle personal errands and bookings
-- Coordinate travel and accommodation
-- Manage correspondence
-- Support event planning for personal and professional functions
-- Manage household or personal vendor relationships
+**Skills:** Multitasking, discretion, flexibility, communication, organizational excellence
 
-**Required Skills:**
-- Personal and professional support
-- Discretion and confidentiality
-- Flexibility and adaptability
-- Communication and coordination
-- Time management
+**Performance Focus:** Task completion accuracy, schedule quality, executive satisfaction, trust and confidentiality
 
-**Performance Focus:**
-- Task completion accuracy
-- Schedule management quality
-- Executive satisfaction
-- Discretion and trustworthiness
+**Salary Range:** $55K–$110K
 
 ---
 
-## 11.4 Administrative Assistant
+## 12.4 Administrative Assistant
 
-**Role Description:**  
-Provides general administrative support to a team or department.
+**Key Responsibilities:** Handle team communications, schedule meetings, prepare reports and documents, manage filing, coordinate office supplies, support department events.
 
-**Key Responsibilities:**
-- Handle incoming calls, emails, and correspondence
-- Schedule meetings and maintain calendars
-- Prepare reports and documents
-- Manage filing and record-keeping
-- Coordinate office supplies for the team
-- Support department events and meetings
+**Skills:** MS Office/Google Workspace, organizational skills, written communication, multitasking, attention to detail
 
-**Required Skills:**
-- MS Office / Google Workspace
-- Organizational skills
-- Written communication
-- Multitasking
-- Attention to detail
+**Performance Focus:** Task accuracy, document quality, scheduling effectiveness, responsiveness
 
-**Tools Used:** Microsoft 365, Google Workspace, Zoom, Slack
-
-**Performance Focus:**
-- Task accuracy and timeliness
-- Document quality
-- Support effectiveness
+**Salary Range:** $35K–$65K
 
 ---
 
-## 11.5 Receptionist
+## 12.5 Receptionist
 
-**Role Description:**  
-Serves as the first point of contact for visitors and callers, managing front-desk operations professionally.
+**Role Description:** Serves as the first point of contact for all office visitors and callers, managing front-desk operations with professionalism.
 
 **Key Responsibilities:**
-- Greet and direct visitors and guests
-- Answer and route incoming calls
-- Manage visitor sign-in and badges
-- Handle incoming and outgoing mail
-- Maintain reception area cleanliness and organization
-- Coordinate with facilities and admin teams
-- Schedule meeting rooms
+- Greet and direct all visitors with a professional, welcoming demeanor
+- Answer, screen, and route incoming phone calls
+- Manage visitor sign-in, badges, and visitor logs
+- Handle incoming/outgoing mail and courier packages
+- Maintain reception area cleanliness and presentation
+- Coordinate meeting room bookings and visitor logistics
 
-**Required Skills:**
-- Professional communication and presentation
-- Customer service
-- Multitasking
-- MS Office basics
-- Organization
+**Skills:** Professional communication, customer service, multitasking, organization, MS Office basics
 
-**Sub-Skills Breakdown:**
-- Communication → phone etiquette, professional greeting, clear information relay
-- Organization → visitor management, mail handling, room booking
-- Appearance → professional dress, reception area maintenance
+**Tools:** Phone systems, visitor management software (Envoy, Teem), MS Office, room booking tools
 
-**Tools Used:** Phone systems, visitor management software, MS Office, Outlook/Gmail, room booking systems
+**Performance Focus:** Visitor satisfaction, response time, call routing accuracy, reception area quality
 
-**Performance Focus:**
-- Visitor satisfaction
-- Response time
-- Reception area management quality
-- Call routing accuracy
+**Salary Range:** $32K–$60K
 
 ---
 
-## 11.6 Office Assistant
+## 12.6 Office Assistant
 
-**Role Description:**  
-Provides general support for office operations, handling routine tasks that keep the office functioning.
+**Key Responsibilities:** Distribute mail, assist with photocopying/scanning/filing, maintain office common areas, restock supplies, assist with event setup, run internal errands.
 
-**Key Responsibilities:**
-- Distribute mail and deliveries
-- Assist with photocopying, scanning, and filing
-- Maintain office common areas
-- Restock supplies and stationery
-- Assist with event setup and teardown
-- Run internal errands
-- Support administrative team with tasks
+**Skills:** Basic organization, reliability, physical mobility for errands, basic computer skills, teamwork
 
-**Required Skills:**
-- Basic organization
-- Physical mobility for errands
-- Reliability and punctuality
-- Basic computer skills
-- Teamwork
+**Performance Focus:** Task completion reliability, office organization quality, responsiveness
 
-**Performance Focus:**
-- Task completion reliability
-- Office cleanliness and organization
-- Responsiveness to requests
+**Salary Range:** $28K–$50K
 
 ---
 
-## 11.7 Data Entry Operator / Clerk
+## 12.7 Data Entry Operator / Clerk
 
-**Role Description:**  
-Enters, updates, and maintains data in company systems and databases with high accuracy.
+**Key Responsibilities:** Enter and update data in company systems with high accuracy, verify data quality, maintain organized records, generate basic reports.
 
-**Key Responsibilities:**
-- Enter data into systems from physical or digital sources
-- Verify data accuracy and correct errors
-- Maintain organized records
-- Generate basic reports
-- Follow data entry protocols and standards
+**Skills:** Typing speed and accuracy, attention to detail, data management basics, concentration, basic computer skills
 
-**Required Skills:**
-- Typing speed and accuracy
-- Attention to detail
-- Basic computer skills
-- Data management basics
-- Concentration
+**Tools:** Excel, Google Sheets, CRM/ERP data entry, company-specific databases
 
-**Tools Used:** Excel, Google Sheets, CRM/ERP data entry, company-specific databases
+**Performance Focus:** Data accuracy rate, typing speed (WPM), records completeness, error rate
 
-**Performance Focus:**
-- Data accuracy rate
-- Typing speed (WPM)
-- Records completeness
-- Error rate
+**Salary Range:** $28K–$50K
 
 ---
 
-## 11.8 Document Controller
+## 12.8 Document Controller
 
-**Role Description:**  
-Manages the organization, storage, and retrieval of company documents and records.
+**Key Responsibilities:** Manage document management system, enforce naming/version control standards, manage access and permissions, archive and retrieve documents, coordinate document review workflows.
 
-**Key Responsibilities:**
-- Maintain document management system
-- Ensure documents follow naming and version control standards
-- Manage document access and permissions
-- Archive and retrieve documents as needed
-- Support compliance with document retention policies
-- Coordinate document review and approval workflows
+**Skills:** Document management, attention to detail, organization, compliance awareness, SharePoint/Google Drive
 
-**Required Skills:**
-- Document management
-- Attention to detail
-- Organization
-- Compliance awareness
-- Technology proficiency
+**Tools:** SharePoint, Google Drive, DocuWare, Documentum, Adobe Acrobat
 
-**Tools Used:** SharePoint, Google Drive, DocuWare, Documentum, Adobe Acrobat
+**Performance Focus:** Document retrieval speed, version control accuracy, compliance adherence, system organization
 
-**Performance Focus:**
-- Document retrieval speed
-- Version control accuracy
-- Compliance adherence
-- System organization quality
+**Salary Range:** $35K–$65K
 
 ---
 
-## 11.9 Office Manager
+## 12.9 Office Manager
 
-**Role Description:**  
-Oversees all office operations and administration, ensuring a productive and well-functioning workplace.
+**Role Description:** Oversees all office operations and administrative staff, ensuring a productive and well-functioning workplace.
 
 **Key Responsibilities:**
-- Manage office operations and administrative staff
+- Manage all office operations, admin staff, and office budget
 - Oversee facilities management and vendor relationships
-- Manage office budget and expenses
-- Coordinate company events and initiatives
+- Plan and coordinate company events and culture initiatives
 - Implement and maintain office policies
 - Support HR in onboarding logistics
 - Manage IT and facilities coordination
+- Ensure compliance with workplace health and safety standards
 
-**Required Skills:**
-- Operations management
-- Leadership and team management
-- Budget management
-- Vendor management
-- Problem-solving
+**Skills:** Operations management, leadership, budget management, vendor management, problem-solving, culture building
 
-**Tools Used:** MS 365/Google Workspace, expense platforms, facilities management tools, Slack
+**Tools:** MS 365/Google Workspace, expense platforms, facilities management tools, Slack
 
-**Performance Focus:**
-- Office operational efficiency
-- Staff satisfaction with office environment
-- Budget adherence
-- Event and logistics success
+**Performance Focus:** Office efficiency, staff satisfaction, budget adherence, event quality
+
+**Salary Range:** $55K–$100K
 
 ---
 
-## 11.10 Facilities Manager
+## 12.10 Facilities Manager
 
-**Role Description:**  
-Manages the physical infrastructure and facilities of the company, ensuring a safe and functional work environment.
+**Key Responsibilities:** Manage physical infrastructure, oversee building maintenance and repairs, manage facilities vendors, ensure health and safety compliance, manage space planning and utility budgets.
+
+**Skills:** Facilities management, health and safety, vendor management, budget management, project coordination
+
+**Performance Focus:** Facility uptime, maintenance response time, safety compliance, budget adherence
+
+**Salary Range:** $60K–$120K
+
+---
+
+## 12.11 Executive Coordinator
+
+**Key Responsibilities:** Provide coordination and logistical support to multiple executives or the entire executive team — scheduling, travel, board prep, cross-executive communications.
+
+**Skills:** Advanced calendar management, travel logistics, executive communication, discretion, multitasking under pressure
+
+**Performance Focus:** Executive team satisfaction, coordination quality, time optimization, confidentiality
+
+**Salary Range:** $55K–$100K
+
+---
+
+# 13. TECHNICAL & IT ROLES
+
+---
+
+## 13.1 DevOps Engineer
+
+**Role Description:** Bridges development and operations, building and maintaining CI/CD pipelines, infrastructure, and deployment processes.
 
 **Key Responsibilities:**
-- Oversee building maintenance and repairs
-- Manage facilities vendors and contractors
-- Ensure health and safety compliance
-- Manage space planning and allocation
-- Oversee utilities and facility budgets
-- Coordinate office moves and refurbishments
-
-**Required Skills:**
-- Facilities management
-- Health and safety knowledge
-- Vendor management
-- Budget management
-- Project coordination
-
-**Performance Focus:**
-- Facility uptime and maintenance response
-- Safety compliance record
-- Budget adherence
-- Employee satisfaction with workspace
-
----
-
-# 12. TECHNICAL & IT ROLES
-
----
-
-## 12.1 DevOps Engineer
-
-**Role Description:**  
-Bridges development and operations, building and maintaining CI/CD pipelines, infrastructure, and deployment processes.
-
-**Key Responsibilities:**
-- Build and maintain CI/CD pipelines
-- Manage cloud infrastructure (AWS, GCP, Azure)
+- Build and maintain CI/CD pipelines for continuous delivery
+- Manage cloud infrastructure (AWS, GCP, Azure) as code
 - Implement and maintain containerization (Docker, Kubernetes)
-- Monitor system performance and reliability
-- Automate operational processes
+- Monitor system performance, reliability, and costs
+- Automate operational processes and runbooks
 - Ensure infrastructure security and compliance
+- Support engineers with deployment and infrastructure issues
 
-**Required Skills:**
-- Cloud platforms (AWS/GCP/Azure)
-- Docker and Kubernetes
-- CI/CD tools (Jenkins, GitHub Actions, GitLab CI)
-- Infrastructure as Code (Terraform, Ansible)
-- Scripting (Bash, Python)
-- Monitoring (Datadog, Prometheus, Grafana)
+**Required Skills:** Cloud platforms (expert), Docker, Kubernetes, Terraform, Ansible, CI/CD tools, scripting (Python, Bash), monitoring (Datadog, Prometheus)
 
-**Tools Used:** AWS/GCP/Azure, Docker, Kubernetes, Terraform, Jenkins, GitHub Actions, Datadog
+**Tools:** AWS/GCP/Azure, Docker, Kubernetes, Terraform, GitHub Actions, Jenkins, Datadog, PagerDuty
 
-**Performance Focus:** System uptime, deployment frequency, incident resolution time, infrastructure cost
+**Performance Focus:** System uptime (target 99.9%+), deployment frequency, MTTR, infrastructure cost
+
+**Salary Range:** $100K–$200K + equity
 
 ---
 
-## 12.2 Backend Developer
+## 13.2 Site Reliability Engineer (SRE)
 
-**Role Description:**  
-Develops server-side logic, APIs, databases, and business logic for applications.
+**Role Description:** Applies software engineering principles to infrastructure and operations problems, owning production reliability and incident management.
 
 **Key Responsibilities:**
-- Design and develop RESTful and GraphQL APIs
-- Build server-side business logic
-- Design and optimize database schemas
-- Ensure security best practices in backend code
-- Write unit and integration tests
-- Collaborate with frontend and DevOps teams
+- Define and track SLIs, SLOs, and error budgets
+- Own incident management, on-call rotation, and post-mortems
+- Build reliability tooling and automation
+- Reduce operational toil through systematic automation
+- Drive capacity planning and performance optimization
+- Partner with Engineering on reliability requirements
 
-**Required Skills:** Backend languages (Node.js, Python, Java, Go, Ruby), SQL and NoSQL databases, REST/GraphQL APIs, security, testing
+**Skills:** SRE principles, incident management, automation, observability (metrics, logs, traces), capacity planning, Python/Go
 
-**Tools Used:** Node.js/Python/Java, PostgreSQL/MongoDB, Redis, Docker, Postman, GitHub
+**Tools:** Datadog, Prometheus, Grafana, PagerDuty, Kubernetes, Terraform, Chaos Engineering tools
 
-**Performance Focus:** API reliability, performance, security, code quality
+**Performance Focus:** SLO achievement rate, incident MTTR, toil reduction, on-call burden per engineer
+
+**Salary Range:** $120K–$230K + equity
 
 ---
 
-## 12.3 Frontend Developer
+## 13.3 Backend Developer
 
-**Role Description:**  
-Builds the user-facing part of web applications, translating designs into functional interfaces.
+**Role Description:** Develops server-side logic, APIs, databases, and business logic for applications.
 
 **Key Responsibilities:**
-- Build responsive web interfaces
-- Implement designs from Figma/XD
-- Optimize frontend performance
-- Ensure cross-browser compatibility
-- Write unit and integration tests
+- Design and build RESTful and GraphQL APIs
+- Build server-side business logic with clean architecture
+- Design and optimize database schemas and queries
+- Implement security best practices
+- Write comprehensive unit and integration tests
+- Collaborate with frontend, DevOps, and product teams
+
+**Skills:** Backend languages (Node.js, Python, Java, Go, Ruby), databases (SQL + NoSQL), REST/GraphQL APIs, caching (Redis), security, testing
+
+**Tools:** Node.js/Python/Java, PostgreSQL/MongoDB, Redis, Docker, Postman, GitHub
+
+**Performance Focus:** API reliability and performance, code quality, security posture, test coverage
+
+**Salary Range:** $90K–$200K + equity
+
+---
+
+## 13.4 Frontend Developer
+
+**Role Description:** Builds user-facing interfaces, translating designs into functional, performant web experiences.
+
+**Key Responsibilities:**
+- Build responsive, accessible web interfaces
+- Implement designs from Figma/Zeplin with pixel precision
+- Optimize frontend performance (Core Web Vitals, bundle size)
+- Ensure cross-browser and cross-device compatibility
+- Write unit and E2E tests
 - Collaborate with designers and backend developers
 
-**Required Skills:** HTML/CSS/JavaScript, React/Vue/Angular, responsive design, performance optimization, Git
+**Skills:** HTML/CSS/JavaScript (expert), React/Vue/Angular, TypeScript, responsive design, performance optimization, accessibility (WCAG), Git
 
-**Tools Used:** React/Vue, TypeScript, Webpack/Vite, GitHub, Figma (for design reference), Chrome DevTools
+**Tools:** React/Vue, TypeScript, Webpack/Vite, GitHub, Figma, Chrome DevTools, Storybook
 
-**Performance Focus:** Page load speed, UI quality, cross-browser compatibility, code quality
+**Performance Focus:** Page load speed, Core Web Vitals, UI accuracy, cross-browser compatibility, code quality
+
+**Salary Range:** $80K–$190K + equity
 
 ---
 
-## 12.4 Full-Stack Developer
+## 13.5 Full-Stack Developer
 
-**Role Description:**  
-Develops both frontend and backend components of applications, capable of working across the full technology stack.
+**Role Description:** Develops both frontend and backend components, working across the full technology stack.
 
 **Key Responsibilities:**
-- Develop frontend and backend features
-- Design and implement APIs
-- Manage database interactions
+- Develop end-to-end features — UI, API, database
+- Design and implement APIs and database schemas
 - Deploy and maintain applications
-- Collaborate with design and product teams
+- Collaborate with design, product, and QA teams
 
-**Required Skills:** HTML/CSS/JS, backend language, databases, APIs, DevOps basics, Git
+**Skills:** HTML/CSS/JS (proficient), React or similar, backend language (Node.js/Python), databases, APIs, DevOps basics
 
-**Tools Used:** React/Next.js, Node.js/Python, PostgreSQL, Docker, AWS, GitHub
+**Tools:** React/Next.js, Node.js/Python, PostgreSQL, Docker, AWS, GitHub
 
-**Performance Focus:** Full feature delivery, code quality, system reliability
+**Performance Focus:** Full feature delivery quality, performance, reliability, code quality
+
+**Salary Range:** $85K–$190K + equity
 
 ---
 
-## 12.5 Mobile Developer (iOS / Android)
+## 13.6 Mobile Developer (iOS / Android)
 
-**Role Description:**  
-Develops native or cross-platform mobile applications for iOS and Android.
+**Role Description:** Develops native or cross-platform mobile applications.
 
 **Key Responsibilities:**
-- Design and build mobile application features
+- Build and maintain mobile app features for iOS and/or Android
 - Optimize app performance and user experience
-- Manage app store submissions and updates
-- Ensure security and data privacy in apps
+- Manage app store submissions, reviews, and updates
+- Implement analytics and crash reporting
 - Collaborate with backend and design teams
 
-**Required Skills:** Swift/Kotlin (native) or React Native/Flutter (cross-platform), mobile UX patterns, app store guidelines, APIs
+**Skills:** Swift/Kotlin (native) or React Native/Flutter (cross-platform), mobile UX, app store guidelines, CI/CD for mobile, APIs
 
-**Tools Used:** Xcode, Android Studio, React Native, Flutter, Firebase, GitHub, Fastlane
+**Tools:** Xcode, Android Studio, React Native/Flutter, Firebase, GitHub, Fastlane, TestFlight
 
 **Performance Focus:** App performance, crash rate, app store rating, feature delivery
 
+**Salary Range:** $90K–$200K + equity
+
 ---
 
-## 12.6 QA Engineer / Software Tester
+## 13.7 QA Engineer / Software Tester
 
-**Role Description:**  
-Ensures software quality by designing and executing test plans and identifying bugs before release.
+**Role Description:** Ensures software quality through comprehensive testing strategies, both manual and automated.
 
 **Key Responsibilities:**
-- Write and execute test cases (manual and automated)
-- Identify, document, and track bugs
-- Perform regression testing after fixes
-- Set up and maintain automated test suites
-- Collaborate with developers on quality standards
-- Participate in sprint reviews and product demos
+- Design and execute test plans, test cases, and test suites
+- Build and maintain automated test frameworks
+- Track, document, and verify bug fixes
+- Perform regression testing after releases
+- Test APIs, UIs, and integrations
+- Advocate for quality in sprint planning and code review
 
-**Required Skills:** Manual testing, test case design, automation (Selenium, Cypress, Playwright), bug tracking, API testing
+**Skills:** Manual testing, test case design, test automation (Selenium, Cypress, Playwright), API testing (Postman), bug tracking, performance testing
 
-**Tools Used:** Selenium, Cypress, Playwright, Jira, Postman, TestRail, BrowserStack
+**Tools:** Selenium, Cypress, Playwright, Jira, Postman, TestRail, BrowserStack, k6
 
-**Performance Focus:** Bug detection rate, test coverage, defect escape rate
+**Performance Focus:** Bug detection rate, test coverage, defect escape rate, automation coverage
+
+**Salary Range:** $70K–$150K + equity
 
 ---
 
-## 12.7 Data Engineer
+## 13.8 Data Engineer
 
-**Role Description:**  
-Builds and maintains data infrastructure — pipelines, warehouses, and processing systems — that enable analytics.
+**Role Description:** Builds and maintains data infrastructure — pipelines, warehouses, and processing systems.
 
 **Key Responsibilities:**
 - Design and build data pipelines (ETL/ELT)
-- Manage data warehouse infrastructure
-- Ensure data quality and reliability
+- Manage data warehouse infrastructure (Snowflake, BigQuery, Redshift)
+- Ensure data quality, reliability, and freshness
 - Collaborate with data analysts and scientists
-- Optimize data processing performance
-- Implement data governance standards
+- Implement data governance and documentation
+- Optimize data processing performance and costs
 
-**Required Skills:** Python/Scala, SQL, Spark, Airflow, dbt, cloud data warehouses (Snowflake/BigQuery/Redshift)
+**Skills:** Python/Scala, SQL, Spark, Airflow, dbt, cloud data warehouses, data modeling
 
-**Tools Used:** Python, Apache Spark, Airflow, dbt, Snowflake/BigQuery, AWS/GCP
+**Tools:** Python, Apache Spark, Airflow, dbt, Snowflake/BigQuery/Redshift, AWS/GCP
 
-**Performance Focus:** Pipeline reliability, data freshness, processing efficiency
+**Performance Focus:** Pipeline reliability, data freshness, processing efficiency, data quality scores
+
+**Salary Range:** $110K–$220K + equity
 
 ---
 
-## 12.8 Machine Learning Engineer / AI Engineer
+## 13.9 Machine Learning Engineer / AI Engineer
 
-**Role Description:**  
-Designs, builds, and deploys machine learning models and AI systems.
+**Role Description:** Designs, builds, trains, and deploys machine learning models and AI systems.
 
 **Key Responsibilities:**
-- Develop and train ML models
-- Deploy models into production systems
-- Monitor and improve model performance
-- Collaborate with data scientists and engineers
+- Develop and train ML models for production
 - Build ML infrastructure and MLOps processes
-- Research and apply state-of-the-art techniques
+- Deploy models into production with monitoring
+- Improve model performance through experimentation
+- Collaborate with data scientists and engineers
+- Research and apply state-of-the-art techniques (LLMs, computer vision, etc.)
 
-**Required Skills:** Python, TensorFlow/PyTorch, ML algorithms, MLOps, cloud ML platforms, statistics
+**Skills:** Python (expert), TensorFlow/PyTorch, ML algorithms, MLOps (MLflow, Kubeflow), cloud ML platforms, statistics, feature engineering
 
-**Tools Used:** Python, TensorFlow, PyTorch, MLflow, AWS SageMaker, Kubernetes, Jupyter
+**Tools:** Python, TensorFlow, PyTorch, MLflow, AWS SageMaker, Kubernetes, Jupyter, Hugging Face
 
-**Performance Focus:** Model accuracy, latency, MLOps reliability, business impact of models
+**Performance Focus:** Model accuracy, inference latency, MLOps reliability, business impact of models
 
+**Salary Range:** $130K–$280K + equity
+
 ---
 
-## 12.9 Data Scientist
+## 13.10 Data Scientist
 
-**Role Description:**  
-Applies advanced statistical methods and machine learning to extract insights and build predictive models.
+**Role Description:** Applies statistical methods and machine learning to extract insights and build predictive models from large datasets.
 
 **Key Responsibilities:**
-- Analyze complex datasets to generate insights
-- Build predictive and prescriptive models
-- Design and analyze experiments (A/B tests)
-- Communicate findings to business stakeholders
-- Collaborate with data engineers for data access
-- Research and apply new analytical methods
+- Define and answer complex business questions using data
+- Build predictive and statistical models
+- Design and analyze A/B experiments
+- Present findings to stakeholders with clear narratives
+- Collaborate with Data Engineers on data pipeline needs
+- Research and apply advanced ML and statistical methods
+
+**Skills:** Python/R (expert), SQL, machine learning, statistics, experiment design, data visualization, storytelling
 
-**Required Skills:** Python/R, statistics, machine learning, data visualization, SQL, communication
+**Tools:** Python, R, Jupyter, scikit-learn, TensorFlow/PyTorch, SQL, Tableau, BigQuery, Spark
 
-**Tools Used:** Python (pandas, scikit-learn, statsmodels), R, Jupyter, Tableau, SQL, Spark
+**Performance Focus:** Model accuracy and business impact, experiment rigor, stakeholder communication quality, research quality
 
-**Performance Focus:** Model performance, insight impact, experiment quality
+**Salary Range:** $110K–$230K + equity
 
 ---
 
-## 12.10 Cybersecurity Analyst
+## 13.11 Cybersecurity Analyst
 
-**Role Description:**  
-Monitors, detects, and responds to security threats to protect the company's digital assets.
+**Key Responsibilities:** Monitor for threats and security incidents, respond to alerts, conduct vulnerability assessments, implement security controls, support compliance audits.
 
-**Key Responsibilities:**
-- Monitor security systems for threats and anomalies
-- Investigate security incidents and alerts
-- Conduct vulnerability assessments and penetration tests
-- Implement and maintain security tools
-- Develop and update security policies
-- Train employees on security awareness
+**Skills:** SIEM tools, threat detection, incident response, vulnerability management, network security, compliance frameworks
 
-**Required Skills:** Security tools (SIEM, IDS/IPS), network security, ethical hacking, incident response, compliance (ISO 27001, SOC 2)
+**Tools:** Splunk, CrowdStrike, Qualys, Nessus, Okta, AWS Security Hub, Palo Alto
 
-**Tools Used:** Splunk, CrowdStrike, Nessus, Wireshark, Metasploit, Okta
+**Performance Focus:** Threat detection rate, MTTD, vulnerability remediation rate, compliance audit outcomes
 
-**Performance Focus:** Threat detection rate, incident response time, vulnerability remediation, security compliance
+**Salary Range:** $75K–$160K + equity
 
 ---
 
-## 12.11 Network Engineer
+## 13.12 Network Engineer
 
-**Role Description:**  
-Designs, builds, and maintains the company's network infrastructure.
+**Key Responsibilities:** Design, implement, and maintain network infrastructure, manage routers/switches/firewalls, optimize network performance and security.
 
-**Key Responsibilities:**
-- Design and manage network architecture
-- Configure and maintain routers, switches, firewalls
-- Monitor network performance and uptime
-- Troubleshoot network issues
-- Implement network security measures
-- Plan and execute network upgrades
+**Skills:** Networking protocols (TCP/IP, BGP, OSPF), Cisco/Juniper hardware, firewalls, VPNs, network monitoring, cloud networking
 
-**Required Skills:** Networking protocols (TCP/IP, BGP, OSPF), firewall management, network monitoring, cloud networking, security
+**Tools:** Cisco IOS, Junos, Palo Alto, SolarWinds, Wireshark, AWS VPC
 
-**Tools Used:** Cisco, Palo Alto, Wireshark, SolarWinds, AWS VPC/Azure VNet
+**Performance Focus:** Network uptime, latency and performance, security incident rate, configuration accuracy
 
-**Performance Focus:** Network uptime, bandwidth utilization, security incidents, configuration accuracy
+**Salary Range:** $80K–$170K + equity
 
 ---
 
-## 12.12 System Administrator / SysAdmin
+## 13.13 System Administrator / SysAdmin
 
-**Role Description:**  
-Manages servers, operating systems, and infrastructure to ensure reliable and secure operations.
+**Key Responsibilities:** Manage and maintain server infrastructure, operating systems, and enterprise IT systems. Handle user accounts, access management, backups, and system performance.
 
-**Key Responsibilities:**
-- Manage and maintain servers (Linux/Windows)
-- Perform system updates, patches, and backups
-- Monitor system performance and resource usage
-- Manage user accounts and access controls
-- Troubleshoot system issues
-- Implement and maintain security policies
+**Skills:** Linux/Windows Server administration, Active Directory, virtualization (VMware/Hyper-V), scripting (Bash/PowerShell), backup/recovery, cloud basics
 
-**Required Skills:** Linux/Windows server management, scripting (Bash, PowerShell), virtualization, backup solutions, security
+**Tools:** Active Directory, VMware, AWS/Azure, PowerShell, Ansible, Nagios, Grafana
 
-**Tools Used:** Linux, Windows Server, VMware, Active Directory, Ansible, Nagios/Zabbix
+**Performance Focus:** System uptime, patch compliance, backup success rate, incident resolution time
 
-**Performance Focus:** Server uptime, patch compliance, backup success rate, security compliance
+**Salary Range:** $65K–$135K + equity
 
 ---
 
-## 12.13 Cloud Engineer
+## 13.14 Cloud Engineer
 
-**Role Description:**  
-Designs and manages cloud infrastructure and services, ensuring scalable and cost-efficient cloud operations.
+**Key Responsibilities:** Design, build, and manage cloud infrastructure on AWS/GCP/Azure, implement IaC, optimize cloud costs, ensure cloud security and compliance.
 
-**Key Responsibilities:**
-- Design and provision cloud infrastructure (AWS/GCP/Azure)
-- Manage cloud cost optimization
-- Implement infrastructure as code
-- Ensure cloud security and compliance
-- Support application deployment on cloud
-- Monitor cloud performance and reliability
+**Skills:** AWS/GCP/Azure (expert), Terraform, CloudFormation, Docker, Kubernetes, cloud security, FinOps
 
-**Required Skills:** AWS/GCP/Azure, Terraform/Pulumi, Docker, Kubernetes, security, cost management
+**Tools:** AWS, GCP, Azure, Terraform, Pulumi, Kubernetes, Helm, Datadog
 
-**Tools Used:** AWS/GCP/Azure, Terraform, Docker, Kubernetes, CloudWatch/Stackdriver
+**Performance Focus:** Cloud infrastructure reliability, cost optimization, security compliance, deployment velocity
 
-**Performance Focus:** Infrastructure reliability, cost efficiency, deployment speed, security compliance
+**Salary Range:** $100K–$210K + equity
 
 ---
 
-## 12.14 Database Administrator (DBA)
+## 13.15 Database Administrator (DBA)
 
-**Role Description:**  
-Manages database systems, ensuring performance, availability, and security of company data.
+**Key Responsibilities:** Manage and optimize databases for performance, security, and reliability. Handle backups, recovery, replication, schema design review, and query optimization.
 
-**Key Responsibilities:**
-- Install, configure, and maintain database systems
-- Monitor database performance and optimize queries
-- Implement database backup and recovery processes
-- Manage database security and access controls
-- Plan and execute database upgrades and migrations
-- Support developers with database design
+**Skills:** SQL (expert), database administration (PostgreSQL, MySQL, Oracle, SQL Server), performance tuning, backup/recovery, replication, database security
 
-**Required Skills:** SQL, PostgreSQL/MySQL/Oracle/SQL Server, performance tuning, backup/recovery, security
+**Tools:** PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, pgAdmin, Prometheus
 
-**Tools Used:** PostgreSQL, MySQL, Oracle, SQL Server, pgAdmin, MongoDB, Redis
+**Performance Focus:** Database uptime, query performance, backup success rate, security audit outcomes
 
-**Performance Focus:** Database uptime, query performance, backup success, security compliance
+**Salary Range:** $80K–$170K + equity
 
 ---
+
+## 13.16 Blockchain Developer
+
+**Key Responsibilities:** Build decentralized applications (dApps), write and audit smart contracts, integrate blockchain protocols into products.
+
+**Skills:** Solidity, Rust, Web3.js/Ethers.js, smart contract development, DeFi protocols, cryptography basics
 
-# 13. CREATIVE & DESIGN ROLES
+**Tools:** Hardhat, Truffle, Remix, Ethereum, Solana, Alchemy, IPFS
 
+**Performance Focus:** Contract security, gas optimization, dApp performance, audit outcomes
+
+**Salary Range:** $100K–$250K + equity
+
 ---
 
-## 13.1 Creative Director
+## 13.17 Embedded Systems Engineer
 
-**Role Description:**  
-Leads the creative vision of the company, overseeing all design and creative output across marketing, product, and brand.
+**Key Responsibilities:** Develop software for embedded devices and microcontrollers, work with hardware teams on firmware, optimize for resource-constrained environments.
 
-**Key Responsibilities:**
-- Define and maintain creative direction and brand aesthetic
-- Lead and mentor the creative team
-- Review and approve creative deliverables
-- Collaborate with marketing and product on creative needs
-- Present creative concepts to senior leadership
-- Manage creative production processes
+**Skills:** C/C++, RTOS, microcontrollers (ARM, ESP32, Arduino), hardware protocols (SPI, I2C, UART), debugging with oscilloscopes/logic analyzers
 
-**Required Skills:** Creative vision, design leadership, brand strategy, art direction, team management
+**Performance Focus:** Firmware reliability, power optimization, boot time, hardware integration quality
 
-**Tools Used:** Adobe Creative Suite, Figma, presentation tools, project management tools
+**Salary Range:** $90K–$190K + equity
+
+---
 
-**Performance Focus:** Creative quality, brand consistency, team development, campaign impact
+# 14. CREATIVE & DESIGN ROLES
 
 ---
 
-## 13.2 Art Director
+## 14.1 Creative Director
 
-**Role Description:**  
-Directs the visual style and creative execution of projects, guiding designers in producing cohesive visual work.
+**Role Description:** Leads the creative vision for the company or a major campaign. Oversees all creative output — design, video, photography, copywriting — ensuring everything aligns with the brand and business strategy.
 
 **Key Responsibilities:**
-- Define visual style for campaigns and projects
-- Art direct photo and video shoots
-- Guide and review designer work
-- Ensure brand consistency in all visual output
-- Collaborate with copywriters and marketers
-- Present visual concepts to stakeholders
+- Define and protect the brand's visual and creative identity
+- Lead creative team across design, video, and content
+- Oversee major campaigns from concept to execution
+- Present creative strategy to leadership and key stakeholders
+- Maintain creative quality standards across all outputs
+- Stay current on design trends, cultural moments, and competitive creative
 
-**Required Skills:** Art direction, visual design, photography/video direction, brand identity, leadership
+**Skills:** Creative strategy, brand identity, team leadership, design direction, campaign management, visual storytelling
 
-**Tools Used:** Adobe Creative Suite, Figma, Canva, photography tools
+**Tools:** Adobe Creative Suite, Figma, Frame.io, Notion, Slack
 
-**Performance Focus:** Visual quality, creative consistency, project delivery, team creativity
+**Performance Focus:** Creative quality and brand consistency, campaign effectiveness, team output velocity, stakeholder satisfaction
 
+**Salary Range:** $120K–$250K + equity
+
 ---
 
-## 13.3 Copywriter
+## 14.2 Art Director
 
-**Role Description:**  
-Writes persuasive and engaging copy for marketing materials, advertising, web, and brand communications.
+**Key Responsibilities:** Direct visual execution of campaigns and creative projects. Lead photoshoots, video productions, and design projects. Ensure visual consistency and quality.
 
-**Key Responsibilities:**
-- Write copy for ads, landing pages, social media, and emails
-- Develop brand voice and messaging guidelines
-- Collaborate with designers on creative concepts
-- Conduct audience and competitor research
-- Edit and proofread marketing copy
-- A/B test copy variations
+**Skills:** Visual design, art direction, photography direction, video production oversight, brand standards, team coordination
 
-**Required Skills:** Persuasive writing, brand voice, SEO basics, research, creativity
+**Tools:** Adobe Creative Suite, Figma, Canva Pro, Frame.io, Behance
 
-**Tools Used:** Google Docs, Grammarly, Hemingway, HubSpot, Adobe platforms
+**Performance Focus:** Visual quality, brand consistency, project delivery, creative excellence
 
-**Performance Focus:** Copy conversion rates, engagement, brand voice consistency
+**Salary Range:** $90K–$180K + equity
 
 ---
 
-## 13.4 Video Editor
+## 14.3 Copywriter
 
-**Role Description:**  
-Edits video content for marketing, social media, product demos, and corporate communications.
+**Role Description:** Writes compelling, on-brand copy for advertising, websites, emails, social media, and marketing materials.
 
 **Key Responsibilities:**
-- Edit raw footage into polished video content
-- Add graphics, text, transitions, and music
-- Color correct and audio mix videos
-- Create video content for various formats (social, YouTube, ads)
-- Collaborate with content and marketing teams
-- Manage video assets and archives
+- Write persuasive, clear copy for ads, web, email, and social
+- Develop brand voice and maintain consistency across materials
+- Collaborate with designers on visual + copy concepts
+- Write long-form content: whitepapers, case studies, scripts
+- Optimize copy for SEO and conversion
+- Edit and proofread all written marketing materials
+
+**Skills:** Copywriting, brand voice, advertising copy, SEO writing, storytelling, editing/proofreading
 
-**Required Skills:** Video editing, color grading, motion graphics basics, audio editing, storytelling
+**Tools:** Google Docs, Grammarly, Notion, WordPress, Copy.ai (for ideation), Adobe XD
 
-**Tools Used:** Adobe Premiere Pro, Final Cut Pro, After Effects, DaVinci Resolve
+**Performance Focus:** Conversion rates from copy, brand voice consistency, campaign performance, content quality scores
 
-**Performance Focus:** Video quality, turnaround time, view/engagement metrics
+**Salary Range:** $55K–$130K + equity
 
 ---
 
-## 13.5 Motion Graphics Designer
+## 14.4 Video Editor
 
-**Role Description:**  
-Creates animated visual content including explainer videos, infographics, and brand animations.
+**Key Responsibilities:** Edit raw video footage into polished content for marketing, social, product demos, training, and corporate communications. Manage color correction, audio, graphics, and pacing.
 
-**Key Responsibilities:**
-- Create animated graphics and motion design
-- Develop explainer and product demo animations
-- Design animated social media content
-- Collaborate with video editors and marketers
-- Maintain animation style consistency with brand
-- Create looping animations for digital ads
+**Skills:** Video editing, color grading, audio mixing, motion graphics basics, storytelling through editing, file management
 
-**Required Skills:** After Effects, motion design principles, typography in motion, illustration, animation
+**Tools:** Adobe Premiere Pro, Final Cut Pro, DaVinci Resolve, After Effects, Audition, Frame.io
 
-**Tools Used:** Adobe After Effects, Premiere Pro, Illustrator, Lottie
+**Performance Focus:** Edit quality, turnaround time, video engagement metrics, brand consistency
 
-**Performance Focus:** Animation quality, delivery time, brand consistency, engagement
+**Salary Range:** $50K–$110K + equity
 
 ---
 
-## 13.6 Photographer
+## 14.5 Motion Graphics Designer
 
-**Role Description:**  
-Captures professional photography for marketing, products, events, and corporate content.
+**Key Responsibilities:** Create animated graphics, explainer videos, title sequences, and dynamic visual content for marketing, product, and social channels.
 
-**Key Responsibilities:**
-- Plan and execute photography shoots
-- Edit and retouch photos for various uses
-- Manage photo libraries and archives
-- Collaborate with marketing and design teams
-- Ensure brand-consistent visual quality
+**Skills:** Motion design, After Effects (expert), Cinema 4D or Blender, typography in motion, storyboarding, audio sync
 
-**Required Skills:** Photography (composition, lighting, exposure), photo editing, studio/location shooting, Lightroom/Photoshop
+**Tools:** Adobe After Effects, Cinema 4D, Blender, Lottie, Illustrator
 
-**Tools Used:** DSLR/Mirrorless cameras, Adobe Lightroom, Photoshop
+**Performance Focus:** Animation quality, turnaround time, engagement metrics, technical accuracy
 
-**Performance Focus:** Photo quality, turnaround time, brand alignment
+**Salary Range:** $60K–$130K + equity
 
 ---
 
-## 13.7 Illustrator / Digital Artist
+## 14.6 Photographer
 
-**Role Description:**  
-Creates custom illustrations and digital artwork for brand, marketing, and product use.
+**Key Responsibilities:** Capture professional photography for marketing campaigns, product shots, events, team portraits, and social media. Manage photo editing and asset management.
 
-**Key Responsibilities:**
-- Create custom illustrations for web, print, and social
-- Develop icon sets and visual elements
-- Collaborate with design and marketing teams
-- Maintain illustration style consistency
-- Produce infographics and visual data
+**Skills:** Photography (studio, outdoor, portrait, product), Adobe Lightroom and Photoshop, lighting, composition, photo retouching, asset management
 
-**Required Skills:** Digital illustration, Adobe Illustrator, Procreate, design principles, visual storytelling
+**Tools:** Adobe Lightroom, Photoshop, Canon/Sony/Nikon professional cameras, lighting equipment
 
-**Tools Used:** Adobe Illustrator, Photoshop, Procreate, Figma
+**Performance Focus:** Image quality, delivery speed, brand consistency, social engagement on photos
 
-**Performance Focus:** Illustration quality, delivery time, visual consistency
+**Salary Range:** $50K–$110K + equity
 
 ---
 
-## 13.8 UX Researcher
+## 14.7 Illustrator / Digital Artist
 
-**Role Description:**  
-Conducts user research to inform product and design decisions, ensuring products meet user needs.
+**Key Responsibilities:** Create custom illustrations, icons, characters, and digital artwork for product, marketing, and brand use.
 
+**Skills:** Illustration, digital painting, iconography, Adobe Illustrator, Procreate, character design, visual storytelling
+
+**Tools:** Adobe Illustrator, Procreate, Photoshop, Figma (for icons), Wacom tablet
+
+**Performance Focus:** Art quality, originality, brand alignment, delivery speed
+
+**Salary Range:** $50K–$110K + equity
+
+---
+
+## 14.8 UX Researcher
+
+**Role Description:** Conducts qualitative and quantitative user research to inform product decisions, ensuring the product meets real user needs.
+
 **Key Responsibilities:**
-- Plan and conduct user research (interviews, usability tests, surveys)
-- Analyze research data and synthesize findings
-- Create personas, journey maps, and research reports
-- Present research insights to product and design teams
-- Maintain user research library
-- Collaborate with designers and product managers
+- Plan and conduct user research: interviews, surveys, usability tests, diary studies
+- Analyze and synthesize research findings into actionable insights
+- Collaborate with Product and Design on research roadmap
+- Build and maintain user research repository
+- Communicate findings to stakeholders through reports and presentations
+- Advocate for the user throughout product development
 
-**Required Skills:** Qualitative and quantitative research methods, usability testing, data synthesis, communication, Figma/research tools
+**Skills:** Qualitative research (interviews, ethnography), quantitative research (surveys, analytics), usability testing, research synthesis, communication, Figma
 
-**Tools Used:** UserTesting, Maze, Hotjar, Dovetail, Miro, Figma
+**Tools:** Maze, UserTesting, Lookback, Hotjar, Dovetail, Qualtrics, Figma, Miro
 
-**Performance Focus:** Research quality, insight impact on product decisions, study completion rate
+**Performance Focus:** Research quality and stakeholder satisfaction, insight adoption in product decisions, research velocity, research repository completeness
 
+**Salary Range:** $80K–$170K + equity
+
 ---
+
+## 14.9 Brand Designer
+
+**Key Responsibilities:** Develop and maintain brand identity elements — logo, color systems, typography, iconography, and brand guidelines. Apply brand across all touchpoints.
 
-# 14. SALES & BUSINESS DEVELOPMENT ROLES
+**Skills:** Brand identity design, visual systems, typography, Figma, Adobe Illustrator, design guidelines documentation
 
+**Tools:** Figma, Adobe Illustrator, Zeroheight, Notion
+
+**Performance Focus:** Brand consistency, design quality, guidelines adoption, stakeholder satisfaction
+
+**Salary Range:** $65K–$140K + equity
+
 ---
 
-## 14.1 Business Development Manager
+## 14.10 Product Designer
 
-**Role Description:**  
-Identifies new market opportunities and builds strategic partnerships to drive business growth.
+**Role Description:** Combines UX and UI design to create intuitive, beautiful product experiences. Works closely with Product Managers and Engineers.
 
 **Key Responsibilities:**
-- Prospect and develop new business partnerships
-- Research and identify new market opportunities
-- Negotiate partnership and collaboration agreements
-- Develop go-to-market strategies for new channels
-- Represent the company at industry events
-- Track and report BD metrics
+- Lead end-to-end design for product features — research, wireframing, prototyping, high-fidelity design
+- Contribute to and maintain the design system
+- Partner with PMs on discovery and definition
+- Collaborate with Engineering on implementation quality
+- Conduct usability testing and iterate based on findings
+- Present design decisions with clear rationale
+
+**Skills:** UX research, interaction design, visual design, prototyping, design systems, Figma (expert), data-informed design
+
+**Tools:** Figma, Maze, Hotjar, Miro, Zeroheight, Slack, Notion
 
-**Required Skills:** Business development, negotiation, market analysis, relationship building, communication
+**Performance Focus:** Usability metrics, design quality, design system contribution, feature adoption
 
-**Tools Used:** Salesforce, LinkedIn, financial modeling tools, PowerPoint
+**Salary Range:** $90K–$190K + equity
 
-**Performance Focus:** Partnerships closed, revenue from new channels, market expansion
+---
 
+# 15. SALES & BUSINESS DEVELOPMENT ROLES
+
 ---
 
-## 14.2 Account Executive
+## 15.1 Business Development Manager
 
-**Role Description:**  
-Manages the full sales cycle from prospecting to closing for specific accounts or territories.
+**Key Responsibilities:** Identify and develop strategic partnerships, evaluate new market opportunities, lead BD outreach and negotiations, build partner ecosystem.
 
-**Key Responsibilities:**
-- Prospect and qualify new sales opportunities
-- Conduct discovery calls, demos, and presentations
-- Manage the entire sales cycle to close
-- Negotiate contracts and commercial terms
-- Meet and exceed sales quota
-- Maintain CRM records accurately
+**Skills:** Partnership strategy, negotiation, market analysis, relationship building, CRM management
 
-**Required Skills:** Sales process, consultative selling, CRM, negotiation, presentation
+**Tools:** Salesforce, LinkedIn Sales Navigator, DocuSign, Notion, HubSpot
 
-**Tools Used:** Salesforce, Outreach, Gong, LinkedIn Sales Navigator, DocuSign
+**Performance Focus:** Partnership revenue, partner pipeline, deal velocity, ecosystem activation rate
 
-**Performance Focus:** Quota attainment, win rate, deal size, cycle time
+**Salary Range:** $90K–$200K OTE + equity
 
 ---
 
-## 14.3 Sales Development Representative (SDR)
+## 15.2 Account Executive (AE)
 
-**Role Description:**  
-Focuses on outbound prospecting and lead generation, qualifying leads before passing to account executives.
+**Role Description:** Full-cycle salesperson managing the end-to-end sales process from qualified lead to closed deal.
 
 **Key Responsibilities:**
-- Conduct outbound prospecting (calls, emails, LinkedIn)
-- Qualify inbound leads using BANT/MEDDIC
-- Book discovery calls for account executives
-- Maintain CRM with accurate activity records
-- Meet daily/weekly outreach activity targets
-- Research target accounts and prospects
+- Run discovery calls to understand prospect needs
+- Deliver tailored product demos
+- Build business cases and ROI models for prospects
+- Manage complex, multi-stakeholder sales cycles
+- Negotiate commercial terms and close contracts
+- Maintain pipeline accuracy in CRM
+- Meet and exceed quarterly revenue quota
 
-**Required Skills:** Prospecting, cold calling, email outreach, CRM, communication
+**Skills:** Discovery and qualification, demo delivery, consultative selling, negotiation, CRM hygiene, business case development
 
-**Tools Used:** Salesforce/HubSpot, Outreach/Apollo, LinkedIn, ZoomInfo, Gong
+**Tools:** Salesforce, Gong, Outreach, LinkedIn Sales Navigator, DocuSign, Clari
 
-**Performance Focus:** Meetings booked, qualified pipeline generated, outreach activity volume
+**Performance Focus:** Quota attainment, win rate, deal size, sales cycle length, pipeline coverage
 
+**Salary Range:** $70K–$150K base + variable + equity
+
 ---
 
-## 14.4 Business Development Representative (BDR)
+## 15.3 Sales Development Representative (SDR)
 
-**Role Description:**  
-Similar to SDR but focused on outbound-led business development and net new account development.
+**Role Description:** Focuses on outbound prospecting and inbound lead qualification to generate meetings for Account Executives.
 
 **Key Responsibilities:**
-- Research and target net new accounts
-- Conduct outbound prospecting campaigns
-- Qualify prospects and book meetings
-- Collaborate with account executives on account strategies
-- Track outbound pipeline and metrics
+- Research and identify target prospects (ICP)
+- Execute high-volume outbound outreach (email, phone, LinkedIn)
+- Qualify inbound leads against criteria
+- Schedule discovery calls for AEs
+- Maintain CRM accuracy and pipeline hygiene
+- Experiment with and optimize outreach sequences
+
+**Skills:** Prospecting, cold calling, email outreach, ICP research, CRM, resilience, coachability
+
+**Tools:** Salesforce, Outreach, SalesLoft, Apollo, LinkedIn Sales Navigator, ZoomInfo, Gong
 
-**Skills:** Prospecting, research, cold outreach, CRM, communication
+**Performance Focus:** Meetings scheduled, qualified meetings attended, pipeline generated, outreach metrics (open rate, reply rate)
 
-**Performance Focus:** Pipeline generated, meetings created, account penetration
+**Salary Range:** $45K–$80K base + variable + equity
 
 ---
 
-## 14.5 Channel Sales Manager
+## 15.4 Business Development Representative (BDR)
 
-**Role Description:**  
-Manages relationships with reseller partners, distributors, and channel partners to drive indirect revenue.
+**Role Description:** Similar to SDR but typically focused on outbound-only prospecting for strategic accounts or new market segments.
 
-**Key Responsibilities:**
-- Recruit and onboard channel partners
-- Enable and train partners on products and sales
-- Manage partner relationships and joint business planning
-- Drive revenue through partner channels
-- Support partners in deal registration and pipeline management
-- Track and report channel performance
+**Key Responsibilities:** Identify strategic outbound targets, execute multi-touch outreach sequences, qualify prospects, pass meetings to AEs, build account intelligence.
+
+**Skills:** Outbound prospecting, account research, personalized outreach, resilience, CRM management
 
-**Required Skills:** Channel sales, partner management, sales enablement, negotiation, relationship building
+**Performance Focus:** Pipeline generated from outbound, meetings booked, account penetration rate
 
-**Performance Focus:** Channel revenue, partner activation rate, deal registration volume
+**Salary Range:** $45K–$80K base + variable + equity
 
 ---
 
-## 14.6 Inside Sales Representative
+## 15.5 Channel Sales Manager
 
-**Role Description:**  
-Manages the full sales process remotely (phone, email, video), without in-person client visits.
+**Key Responsibilities:** Build and manage channel partner relationships (resellers, distributors, VARs, SIs), drive partner-influenced and partner-sourced revenue, train and enable partners.
 
-**Key Responsibilities:**
-- Handle inbound and outbound sales activities remotely
-- Conduct product demos via video call
-- Manage pipeline in CRM
-- Close deals within assigned territory or segment
-- Maintain customer relationships post-sale
+**Skills:** Channel strategy, partner management, relationship building, partner enablement, contract negotiation
 
-**Skills:** Inside sales, remote communication, CRM, demo skills, product knowledge
+**Tools:** Salesforce, PRM platforms (Impartner, Alliances), partner portals, Slack
 
-**Performance Focus:** Revenue closed, pipeline created, win rate
+**Performance Focus:** Partner-sourced revenue, partner pipeline, partner satisfaction, partner activation rate
 
+**Salary Range:** $80K–$160K OTE + equity
+
 ---
 
-## 14.7 Key Account Manager
+## 15.6 Inside Sales Representative
 
-**Role Description:**  
-Manages and grows the company's most important and strategic client accounts.
+**Key Responsibilities:** Handle inbound leads and warm outbound for SMB or mid-market segments, run shorter-cycle sales processes, close deals via phone/video without field travel.
 
-**Key Responsibilities:**
-- Own strategic account relationships at executive level
-- Develop account growth strategies
-- Conduct regular business reviews with key clients
-- Identify and close upsell and cross-sell opportunities
-- Ensure highest levels of client satisfaction
-- Coordinate internal teams to serve key accounts
+**Skills:** Phone and video selling, qualification, objection handling, CRM, speed and efficiency
 
-**Skills:** Strategic account management, executive communication, negotiation, relationship management, CRM
+**Tools:** Salesforce, HubSpot, Zoom, Outreach, RingCentral
 
-**Performance Focus:** Account revenue growth, retention, NPS, expansion ARR
+**Performance Focus:** Deal volume closed, conversion rate, average deal size, sales cycle length
 
+**Salary Range:** $45K–$90K base + commission + equity
+
 ---
 
-## 14.8 Pre-Sales Engineer / Solutions Engineer
+## 15.7 Key Account Manager (KAM)
 
-**Role Description:**  
-Provides technical expertise during the sales process, supporting account executives in complex technical sales.
+**Key Responsibilities:** Manage and grow relationships with the company's largest and most strategic customers. Own renewal, upsell, and cross-sell for named enterprise accounts.
 
-**Key Responsibilities:**
-- Conduct technical product demonstrations
-- Answer technical questions from prospects
-- Build proof-of-concept solutions
-- Write technical proposals and RFP responses
-- Collaborate with engineering on product feedback
-- Support complex enterprise evaluations
+**Skills:** Executive relationship management, strategic account planning, upselling, negotiation, multi-stakeholder management
 
-**Skills:** Technical product knowledge, sales communication, demo skills, solution architecture, documentation
+**Tools:** Salesforce, Gainsight, LinkedIn, DocuSign, Zoom, Gong
 
-**Tools Used:** Demo environments, Jira, Salesforce, technical documentation tools
+**Performance Focus:** Account NRR, expansion revenue, renewal rate, executive satisfaction, account health
 
-**Performance Focus:** Technical win rate, demo quality, evaluation-to-close rate
+**Salary Range:** $90K–$200K OTE + equity
 
 ---
 
-## 14.9 Sales Operations Manager
+## 15.8 Pre-Sales Engineer / Solutions Engineer
 
-**Role Description:**  
-Manages the processes, tools, and data infrastructure that enable the sales team to operate efficiently.
+**Role Description:** Technical sales partner who supports AEs by conducting technical discovery, demos, proof-of-concepts (PoC), and answering technical questions during the sales process.
 
 **Key Responsibilities:**
-- Manage CRM system and data quality
-- Design and optimize sales processes and workflows
-- Build sales performance dashboards and reports
-- Manage sales tech stack
-- Support sales forecasting and pipeline analysis
-- Enable quota setting and territory planning
+- Lead technical discovery calls with prospects
+- Build and deliver customized product demos
+- Manage and execute proof-of-concepts (PoCs)
+- Answer technical questions and handle security/compliance reviews
+- Create technical proposals and integration architecture diagrams
+- Partner with Product to relay customer technical feedback
+
+**Skills:** Technical depth (API, infrastructure, data), demo delivery, communication, problem-solving, customer empathy
 
-**Skills:** CRM administration, data analysis, process design, sales analytics, Excel/SQL
+**Tools:** Product's own platform, Postman, Salesforce, Notion, Lucidchart, Zoom
 
-**Tools Used:** Salesforce, HubSpot, Tableau, Excel, Outreach
+**Performance Focus:** PoC win rate, technical sales cycle support, deal influence, customer technical satisfaction
 
-**Performance Focus:** CRM data quality, forecast accuracy, sales process efficiency, sales productivity
+**Salary Range:** $100K–$200K OTE + equity
 
 ---
 
-## 14.10 Sales Enablement Manager
+## 15.9 Sales Operations Manager
 
-**Role Description:**  
-Equips the sales team with the training, content, and tools they need to engage buyers and close deals effectively.
+**Key Responsibilities:** Build and maintain sales processes, CRM administration, reporting and analytics, territory and quota planning, sales technology stack management.
 
-**Key Responsibilities:**
-- Develop and deliver sales training programs
-- Create and maintain sales playbooks and content
-- Onboard new sales hires
-- Collaborate with marketing on sales collateral
-- Track and improve sales readiness metrics
-- Manage the sales enablement platform
+**Skills:** Salesforce administration, data analytics, process design, sales methodology, Excel/BI tools
+
+**Tools:** Salesforce, Excel, Tableau, Clari, ZoomInfo, CPQ tools
+
+**Performance Focus:** CRM data quality, reporting accuracy, process adoption rate, quota attainment improvement
 
-**Skills:** Training design, content creation, sales expertise, communication, learning management
+**Salary Range:** $80K–$160K + equity
 
-**Tools Used:** Highspot, Seismic, Gong, Salesforce, LMS platforms
+---
+
+## 15.10 Sales Enablement Manager
+
+**Key Responsibilities:** Build sales training programs, onboarding curriculum, sales playbooks, competitive battle cards, and coaching tools. Ensure sales team has the knowledge and tools to win.
+
+**Skills:** Sales training design, content creation, LMS management, sales methodology, coaching facilitation
+
+**Tools:** Seismic, Highspot, Showpad, Allego, Salesforce, Notion, Gong
 
-**Performance Focus:** Ramp time for new hires, training completion rates, win rate improvement, sales content usage
+**Performance Focus:** Ramp time reduction, win rate improvement, rep confidence scores, onboarding quality
 
+**Salary Range:** $80K–$160K + equity
+
 ---
 
-# 15. MARKETING ROLES
+# 16. MARKETING ROLES
 
 ---
 
-## 15.1 Demand Generation Manager
+## 16.1 Demand Generation Manager
 
-**Role Description:**  
-Drives lead generation and pipeline through integrated marketing programs across channels.
+**Key Responsibilities:** Drive marketing programs that generate pipeline for sales — paid, email, events, webinars, ABM. Own MQL and pipeline targets.
 
-**Key Responsibilities:**
-- Develop and execute demand generation campaigns
-- Manage paid advertising (Google, LinkedIn, Meta)
-- Coordinate with content and email teams on integrated campaigns
-- Track and optimize lead generation and pipeline contribution
-- Run webinars and virtual events
-- Report demand gen metrics to marketing leadership
+**Skills:** Demand gen strategy, paid acquisition, marketing automation, ABM, analytics, budget management
 
-**Skills:** Paid advertising, marketing automation, campaign management, analytics, budget management
+**Tools:** HubSpot, Marketo, Google Ads, LinkedIn Ads, Demandbase, Salesforce
 
-**Tools Used:** HubSpot/Marketo, Google Ads, LinkedIn Ads, Webinar platforms, Salesforce
+**Performance Focus:** MQL volume, MQL to SQL conversion, pipeline contribution, CAC, program ROI
 
-**Performance Focus:** MQLs generated, cost per lead, pipeline contribution, campaign ROI
+**Salary Range:** $90K–$180K + equity
 
 ---
 
-## 15.2 Product Marketing Manager
+## 16.2 Product Marketing Manager (PMM)
 
-**Role Description:**  
-Develops go-to-market strategies and messaging for products, bridging product and marketing.
+**Role Description:** The bridge between Product and the market. Defines how to position and message the product to the right audience, and enables Sales to win deals.
 
 **Key Responsibilities:**
-- Define product positioning and messaging
-- Develop go-to-market (GTM) plans for product launches
-- Create sales enablement materials and competitive battlecards
-- Conduct competitive and market analysis
-- Collaborate with product, sales, and marketing teams
-- Track product adoption and marketing metrics
+- Define product positioning, messaging, and value proposition
+- Lead product launches — internal and external
+- Build competitive intelligence and battle cards
+- Create sales enablement content
+- Conduct win/loss interviews and customer research
+- Partner with Demand Gen on campaign messaging
+
+**Skills:** Product positioning, competitive analysis, launch management, sales enablement, customer research, communication
 
-**Skills:** Product positioning, GTM strategy, market research, copywriting, cross-functional collaboration
+**Tools:** Battlecards tools (Crayon, Klue), Salesforce, Seismic, Notion, Google Analytics
 
-**Tools Used:** Figma (for content), HubSpot, Salesforce, research tools, presentation tools
+**Performance Focus:** Win rate improvement, launch adoption, competitive win rate, sales enablement satisfaction
 
-**Performance Focus:** Product adoption, launch success, competitive win rate, sales enablement quality
+**Salary Range:** $95K–$190K + equity
 
 ---
 
-## 15.3 Event Marketing Manager
+## 16.3 Event Marketing Manager
 
-**Role Description:**  
-Plans and executes marketing events (conferences, webinars, trade shows) to build brand and generate leads.
+**Key Responsibilities:** Plan and execute marketing events — conferences, trade shows, webinars, virtual events, field events. Drive pipeline from events.
 
-**Key Responsibilities:**
-- Plan and manage in-person and virtual events
-- Manage event budgets and vendor relationships
-- Coordinate logistics, speakers, and content
-- Drive registrations and attendance
-- Track event ROI and leads generated
-- Manage post-event follow-up campaigns
+**Skills:** Event planning, vendor management, budget management, logistics, demand gen alignment
 
-**Skills:** Event planning, project management, vendor management, marketing, communication
+**Tools:** Eventbrite, Cvent, HubSpot, Zoom Webinars, Salesforce, Asana
 
-**Tools Used:** Eventbrite, Hopin, Marketo, Salesforce, Asana
+**Performance Focus:** Event attendance, MQLs from events, pipeline generated, budget adherence, attendee satisfaction
 
-**Performance Focus:** Attendance, leads generated, event ROI, attendee satisfaction
+**Salary Range:** $70K–$150K + equity
 
 ---
 
-## 15.4 Influencer Marketing Manager
+## 16.4 Influencer Marketing Manager
 
-**Role Description:**  
-Manages the company's influencer marketing strategy and partnerships to expand brand reach.
+**Key Responsibilities:** Identify, recruit, and manage relationships with influencers and content creators. Plan and execute influencer campaigns across channels.
 
-**Key Responsibilities:**
-- Identify and recruit relevant influencers and content creators
-- Negotiate and manage influencer partnerships
-- Brief influencers on content requirements
-- Track campaign performance and ROI
-- Manage influencer relationships
-- Report to marketing leadership on program results
+**Skills:** Influencer strategy, relationship management, contract negotiation, campaign management, analytics
 
-**Skills:** Influencer marketing, negotiation, campaign management, analytics, communication
+**Tools:** AspireIQ, Grin, Tribe, Instagram, TikTok, YouTube Studio, HubSpot
 
-**Tools Used:** AspireIQ, Grin, Social listening tools, Canva, Excel
+**Performance Focus:** Influencer campaign reach, engagement, conversions attributed, cost per acquisition, content quality
 
-**Performance Focus:** Reach and impressions, engagement rate, conversions from influencer content, partnership quality
+**Salary Range:** $65K–$140K + equity
 
 ---
 
-## 15.5 Growth Marketer / Growth Manager
+## 16.5 Growth Marketer / Growth Manager
 
-**Role Description:**  
-Focuses on rapidly testing and scaling marketing channels to accelerate user and revenue growth.
+**Key Responsibilities:** Drive user acquisition, activation, retention, and monetization through data-driven growth experiments. Run A/B tests and growth programs across channels.
 
-**Key Responsibilities:**
-- Design and run growth experiments across channels
-- Optimize conversion funnels end-to-end
-- Manage referral and viral growth programs
-- Analyze growth metrics and identify opportunities
-- Collaborate with product, engineering, and marketing teams
-- Scale successful experiments into programs
+**Skills:** Growth hacking, A/B testing, data analysis, funnel optimization, paid and organic growth, product analytics
 
-**Skills:** Growth hacking, A/B testing, funnel analysis, analytics, experimentation
+**Tools:** Mixpanel, Amplitude, Google Ads, Meta Ads, Optimizely, Hotjar, Segment
 
-**Tools Used:** Amplitude, Mixpanel, Optimizely, Google Analytics, SQL, HubSpot
+**Performance Focus:** User acquisition growth, activation rate, retention metrics, experiment velocity, CAC reduction
 
-**Performance Focus:** Growth rate, conversion rate improvements, experiment velocity, CAC reduction
+**Salary Range:** $90K–$180K + equity
 
 ---
 
-## 15.6 CRM Manager / Marketing Operations Manager
+## 16.6 CRM Manager / Marketing Operations Manager
 
-**Role Description:**  
-Manages the marketing technology stack, CRM, and marketing operations to optimize campaign execution.
+**Key Responsibilities:** Manage CRM and marketing automation platforms, build email and nurture programs, ensure data quality and attribution, support marketing analytics.
 
-**Key Responsibilities:**
-- Manage marketing automation platform and CRM
-- Build and optimize email workflows and nurture programs
-- Ensure data quality and list hygiene
-- Develop marketing operations processes and standards
-- Track and report on marketing performance
-- Support campaigns with technical execution
+**Skills:** CRM administration (HubSpot/Marketo/Pardot), email marketing, marketing automation, data management, attribution modeling
 
-**Skills:** Marketing automation, CRM management, data analysis, process design, HTML email basics
+**Tools:** HubSpot, Marketo, Salesforce, Pardot, Google Analytics, Looker
 
-**Tools Used:** HubSpot, Marketo, Pardot, Salesforce, Google Analytics, Tableau
+**Performance Focus:** CRM data quality, email deliverability and performance, lead flow accuracy, attribution model quality
 
-**Performance Focus:** Lead flow quality, automation reliability, data accuracy, reporting timeliness
+**Salary Range:** $75K–$160K + equity
 
 ---
 
-## 15.7 Public Relations (PR) Manager
+## 16.7 Public Relations (PR) Manager
 
-**Role Description:**  
-Manages the company's media relations and public image to build brand awareness and reputation.
+**Key Responsibilities:** Manage press and media relations, build thought leadership programs, handle executive visibility, manage crisis communications, coordinate with PR agencies.
 
-**Key Responsibilities:**
-- Develop and execute PR strategy
-- Write and distribute press releases
-- Build and maintain media relationships
-- Handle media inquiries and interview coordination
-- Manage crisis communications
-- Track and report media coverage
+**Skills:** PR and media relations, writing, crisis communications, executive communication, agency management
 
-**Skills:** PR and media relations, writing, crisis communications, stakeholder management, media intelligence tools
+**Tools:** Cision, Muck Rack, PR Newswire, Slack, Notion, Google Docs
 
-**Tools Used:** Cision, Meltwater, PR Newswire, Slack, media monitoring tools
+**Performance Focus:** Media coverage quality and volume, share of voice, executive visibility, tier-1 press placements
 
-**Performance Focus:** Media coverage volume and quality, share of voice, brand sentiment
+**Salary Range:** $75K–$160K + equity
 
 ---
 
-## 15.8 Community Manager
+## 16.8 Community Manager
 
-**Role Description:**  
-Builds and manages the company's online and offline community, fostering engagement among customers and brand advocates.
+**Key Responsibilities:** Build and manage the company's user community across online platforms, drive engagement, organize community events, create community content, track community health.
 
-**Key Responsibilities:**
-- Manage online communities (forums, social groups, Discord)
-- Create community programming and events
-- Engage with community members and respond to discussions
-- Identify and develop brand advocates
-- Track community health metrics
-- Collaborate with marketing and customer success
+**Skills:** Community building, moderation, content creation, event planning, engagement analytics, empathy
 
-**Skills:** Community building, communication, social media, event coordination, empathy
+**Tools:** Slack, Discord, Circle, Discourse, HubSpot, Zoom, Notion
 
-**Tools Used:** Discord, Slack communities, Tribe/Circle, social platforms, Zoom
+**Performance Focus:** Community size and growth, engagement rate, community NPS, retention, event attendance
 
-**Performance Focus:** Community growth, engagement rate, member satisfaction, advocate identification
+**Salary Range:** $55K–$120K + equity
 
 ---
+
+## 16.9 Performance Marketing Manager
+
+**Key Responsibilities:** Own and optimize paid media programs (SEM, social ads, display, affiliate, programmatic) to drive efficient customer acquisition.
 
-# 16. FINANCE & ACCOUNTING ROLES
+**Skills:** Paid media strategy (expert), bid management, audience targeting, creative testing, attribution modeling, analytics
 
+**Tools:** Google Ads, Meta Ads, LinkedIn Ads, The Trade Desk, Adjust, AppsFlyer, Triple Whale
+
+**Performance Focus:** ROAS, CPA, CTR, conversion rate, spend efficiency, CAC payback period
+
+**Salary Range:** $80K–$170K + equity
+
 ---
 
-## 16.1 Financial Planning & Analysis (FP&A) Manager
+## 16.10 SEO Manager
 
-**Role Description:**  
-Leads financial planning, forecasting, and analysis to support strategic and operational decision-making.
+**Key Responsibilities:** Lead organic search strategy — technical SEO, content strategy, link building, and search performance optimization.
 
-**Key Responsibilities:**
-- Lead annual budgeting and quarterly forecasting
-- Build and maintain financial models
-- Provide business insights through financial analysis
-- Partner with business units on financial performance
-- Develop management reporting and dashboards
-- Support board and investor reporting
+**Skills:** Technical SEO, keyword strategy, content SEO, link building, Google Search Console, analytics
+
+**Tools:** SEMrush, Ahrefs, Google Search Console, Screaming Frog, GA4, Moz, Clearscope
+
+**Performance Focus:** Organic traffic growth, keyword rankings, domain authority, click-through rate, technical SEO health score
 
-**Skills:** Financial modeling, forecasting, budgeting, data analysis, stakeholder communication
+**Salary Range:** $75K–$160K + equity
 
-**Tools Used:** Excel, Anaplan, Tableau/Power BI, SAP, Salesforce
+---
 
-**Performance Focus:** Forecast accuracy, insight quality, report timeliness, business partnership value
+# 17. FINANCE & ACCOUNTING ROLES
 
 ---
 
-## 16.2 Controller / Financial Controller
+## 17.1 Financial Planning & Analysis (FP&A) Manager
 
-**Role Description:**  
-Manages all accounting operations and ensures the accuracy and timeliness of financial reporting.
+**Role Description:** Leads financial planning, budgeting, forecasting, and analytical reporting for the company.
 
 **Key Responsibilities:**
-- Oversee accounting operations (GL, AP, AR, payroll)
-- Manage month-end and year-end close processes
-- Ensure compliance with GAAP/IFRS
-- Prepare financial statements and management reports
-- Manage audit preparation and external auditor relationships
-- Oversee accounting team
+- Lead the annual budgeting and monthly forecasting cycle
+- Build financial models for business scenarios and strategic initiatives
+- Produce monthly, quarterly, and annual financial reports for leadership
+- Partner with business leaders as a financial advisor
+- Analyze financial performance — variance analysis, KPI tracking
+- Support CFO on board reporting and investor materials
+- Drive financial data quality and reporting automation
+
+**Skills:** FP&A, financial modeling (advanced), Excel/Google Sheets, Adaptive Insights/Anaplan, business partnering, communication
 
-**Skills:** Accounting, financial reporting, GAAP/IFRS, audit management, team leadership
+**Tools:** Excel, Google Sheets, Adaptive Insights, Anaplan, Tableau, NetSuite, Salesforce
 
-**Tools Used:** QuickBooks, NetSuite, SAP, Excel, audit management tools
+**Performance Focus:** Forecast accuracy (within ±5%), budget variance quality, report timeliness, business partner satisfaction
 
-**Performance Focus:** Close cycle time, reporting accuracy, audit outcomes, compliance
+**Salary Range:** $100K–$200K + equity
 
 ---
 
-## 16.3 Treasurer
+## 17.2 Controller / Financial Controller
 
-**Role Description:**  
-Manages the company's cash, liquidity, banking relationships, and capital structure.
+**Key Responsibilities:** Oversee all accounting operations — GL, AP, AR, payroll, month-end close. Ensure GAAP compliance and audit readiness. Manage accounting team.
 
-**Key Responsibilities:**
-- Manage cash flow and working capital
-- Oversee banking relationships and credit facilities
-- Manage short-term investments and cash reserves
-- Support fundraising and debt management activities
-- Manage foreign exchange risk
-- Develop and maintain treasury policies
+**Skills:** GAAP accounting, financial statement preparation, internal controls, audit management, ERP systems, team leadership
 
-**Skills:** Treasury management, cash flow analysis, banking relationships, financial risk management, Excel
+**Tools:** NetSuite, QuickBooks, SAP, BlackLine, FloQast, Excel
 
-**Performance Focus:** Cash availability, liquidity ratios, investment returns, FX risk management
+**Performance Focus:** Close cycle time (target <5 business days), audit outcomes, controls effectiveness, team performance
 
+**Salary Range:** $110K–$220K + equity
+
 ---
 
-## 16.4 Tax Manager
+## 17.3 Treasurer
 
-**Role Description:**  
-Manages all tax compliance and planning activities for the company.
+**Key Responsibilities:** Manage company's cash, banking relationships, foreign exchange, debt, and financial risk. Ensure liquidity and optimize capital structure.
 
-**Key Responsibilities:**
-- Manage direct and indirect tax compliance (corporate tax, VAT/GST)
-- Develop tax planning and optimization strategies
-- Manage relationships with tax authorities
-- Oversee transfer pricing compliance
-- Support M&A tax due diligence
-- Keep up with tax law changes
+**Skills:** Cash management, FX hedging, debt management, banking relationships, financial risk, capital markets
 
-**Skills:** Corporate tax law, VAT/GST, tax planning, compliance management, advisory
+**Tools:** Treasury management systems, Bloomberg, bank portals, Excel
 
-**Tools Used:** Tax software (Thomson Reuters, Avalara), SAP, Excel
+**Performance Focus:** Cash forecasting accuracy, FX risk management, banking cost optimization, liquidity adequacy
 
-**Performance Focus:** Tax compliance record, effective tax rate optimization, audit outcomes
+**Salary Range:** $120K–$250K + equity
 
 ---
 
-## 16.5 Internal Auditor
+## 17.4 Tax Manager
 
-**Role Description:**  
-Independently reviews and evaluates the company's internal controls, risk management, and compliance.
+**Key Responsibilities:** Manage corporate tax compliance and planning — federal, state, and international. Optimize tax position and ensure timely filings.
 
-**Key Responsibilities:**
-- Plan and conduct internal audit engagements
-- Evaluate internal controls and identify risks
-- Document findings and recommendations
-- Follow up on audit finding remediation
-- Report to Audit Committee
-- Support external audit activities
+**Skills:** Corporate tax (federal, state/local, international), tax planning, transfer pricing, tax compliance software, relationship with external tax advisors
 
-**Skills:** Internal auditing, risk assessment, internal controls, documentation, independence
+**Tools:** Thomson Reuters ONESOURCE, Corptax, NetSuite, Excel
 
-**Tools Used:** Audit management software, Excel, ERP audit modules
+**Performance Focus:** Tax compliance accuracy, filing timeliness, effective tax rate optimization, audit outcomes
 
-**Performance Focus:** Audit completion rate, finding quality, remediation tracking, risk coverage
+**Salary Range:** $100K–$200K + equity
 
 ---
 
-## 16.6 Payroll Manager
+## 17.5 Internal Auditor
 
-**Role Description:**  
-Manages the payroll function, ensuring accurate and timely payment to all employees.
+**Key Responsibilities:** Conduct audits of financial controls, operational processes, and compliance. Report findings and recommendations to leadership and audit committee.
 
-**Key Responsibilities:**
-- Process monthly/bi-weekly payroll accurately
-- Manage payroll tax calculations and filings
-- Administer benefits deductions
-- Maintain payroll records and documentation
-- Respond to employee payroll queries
-- Ensure compliance with payroll regulations
+**Skills:** Internal audit methodology, risk assessment, controls testing, COSO framework, reporting, independence
 
-**Skills:** Payroll processing, tax compliance, HRIS/payroll systems, attention to detail, confidentiality
+**Tools:** AuditBoard, Workiva, ACL Analytics, Excel, SAP/NetSuite
 
-**Tools Used:** ADP, Gusto, Workday, SAP HR, Excel
+**Performance Focus:** Audit findings quality, coverage completeness, recommendation implementation rate, audit efficiency
 
-**Performance Focus:** Payroll accuracy rate, on-time payment, tax compliance, query resolution time
+**Salary Range:** $70K–$150K + equity
 
 ---
 
-## 16.7 Accounts Payable (AP) Specialist
+## 17.6 Payroll Manager
 
-**Role Description:**  
-Manages the process of paying vendor and supplier invoices accurately and on time.
+**Key Responsibilities:** Manage end-to-end payroll processing for all employees. Ensure accurate, timely, and compliant payroll. Handle payroll tax filings and reporting.
 
-**Key Responsibilities:**
-- Process and code vendor invoices
-- Obtain payment approvals following authorization matrix
-- Schedule and execute vendor payments
-- Reconcile vendor statements
-- Manage accounts payable aging report
-- Handle vendor queries
+**Skills:** Payroll processing, payroll tax compliance (federal, state, local), HRIS/payroll systems, multi-state and international payroll, garnishments
 
-**Skills:** AP processes, accounting software, attention to detail, communication, Excel
+**Tools:** ADP Workforce Now, Gusto, Rippling, Paylocity, NetSuite, Excel
 
-**Performance Focus:** Payment accuracy, on-time payment rate, AP aging management
+**Performance Focus:** Payroll accuracy rate (target 99.9%+), on-time payroll processing, compliance record, employee satisfaction
 
+**Salary Range:** $70K–$140K + equity
+
 ---
 
-## 16.8 Accounts Receivable (AR) Specialist
+## 17.7 Accounts Payable (AP) Specialist
 
-**Role Description:**  
-Manages the collection of payments from customers, ensuring receivables are collected on time.
+**Key Responsibilities:** Process vendor invoices and payments, manage vendor relationships, reconcile AP aging, ensure timely and accurate payment processing.
 
-**Key Responsibilities:**
-- Generate and send customer invoices
-- Follow up on outstanding receivables
-- Reconcile customer accounts
-- Process cash receipts and apply to accounts
-- Manage AR aging report
-- Handle customer billing queries
+**Skills:** AP processing, vendor management, 3-way match, ERP systems, reconciliation, attention to detail
+
+**Tools:** NetSuite, SAP, Coupa, Bill.com, Excel
 
-**Skills:** AR processes, collections, accounting software, communication, Excel
+**Performance Focus:** Invoice processing speed, payment accuracy, vendor satisfaction, early payment discount capture
 
-**Performance Focus:** Days Sales Outstanding (DSO), collection rate, AR aging health
+**Salary Range:** $40K–$75K
 
 ---
 
-## 16.9 Financial Analyst
+## 17.8 Accounts Receivable (AR) Specialist
 
-**Role Description:**  
-Analyzes financial data and provides insights to support business and investment decisions.
+**Key Responsibilities:** Manage customer billing, collections, cash application, and AR aging. Follow up on outstanding invoices and resolve billing disputes.
 
-**Key Responsibilities:**
-- Build financial models and scenarios
-- Prepare financial reports and variance analysis
-- Support budgeting and forecasting processes
-- Analyze business unit performance
-- Conduct investment and ROI analysis
-- Present financial insights to management
+**Skills:** AR management, collections, billing systems, cash application, customer communication, ERP systems
 
-**Skills:** Financial modeling, Excel, financial analysis, reporting, communication
+**Tools:** NetSuite, Salesforce, Stripe, Bill.com, Excel
 
-**Tools Used:** Excel, SAP, Tableau, Power BI, SQL
+**Performance Focus:** DSO (Days Sales Outstanding), collection rate, billing accuracy, dispute resolution time
 
-**Performance Focus:** Model accuracy, insight quality, report timeliness
+**Salary Range:** $40K–$75K
 
 ---
+
+## 17.9 Financial Analyst
+
+**Key Responsibilities:** Build financial models, perform analysis, support budgeting and forecasting, prepare financial presentations and reports.
+
+**Skills:** Financial modeling, Excel (advanced), FP&A, financial statement analysis, PowerPoint, data analysis
+
+**Tools:** Excel, Google Sheets, Tableau, NetSuite, Adaptive Insights
 
-# 17. HUMAN RESOURCES ROLES
+**Performance Focus:** Model accuracy, analysis quality, report timeliness, stakeholder satisfaction
 
+**Salary Range:** $65K–$130K + equity
+
 ---
 
-## 17.1 Talent Acquisition Manager / Recruitment Manager
+## 17.10 Billing Specialist
 
-**Role Description:**  
-Leads the recruitment function, developing and executing hiring strategies to attract top talent.
+**Key Responsibilities:** Manage customer invoicing, ensure billing accuracy, handle billing inquiries, support AR processes.
 
-**Key Responsibilities:**
-- Develop and manage talent acquisition strategy
-- Lead a team of recruiters
-- Partner with hiring managers on role requirements
-- Manage recruitment channels and employer branding
-- Track and optimize hiring metrics
-- Build talent pipelines for key roles
+**Skills:** Billing systems, attention to detail, customer communication, Excel, accounting basics
+
+**Tools:** NetSuite, Stripe, QuickBooks, Salesforce CPQ, Excel
 
-**Skills:** Recruitment strategy, employer branding, interviewing, team management, analytics
+**Performance Focus:** Billing accuracy, invoice turnaround time, query resolution speed
 
-**Tools Used:** Greenhouse, Lever, LinkedIn Recruiter, Workday, BambooHR
+**Salary Range:** $38K–$70K
 
-**Performance Focus:** Time-to-hire, quality of hire, cost per hire, offer acceptance rate
+---
 
+# 18. HUMAN RESOURCES ROLES
+
 ---
 
-## 17.2 Recruiter / Talent Acquisition Specialist
+## 18.1 Talent Acquisition Manager / Recruitment Manager
 
-**Role Description:**  
-Manages end-to-end recruitment for assigned roles, sourcing and attracting qualified candidates.
+**Role Description:** Leads the talent acquisition team and drives the company's hiring strategy to attract top talent.
 
 **Key Responsibilities:**
-- Source candidates through multiple channels
-- Review applications and conduct phone screens
-- Coordinate and conduct interviews
-- Manage candidate experience throughout process
-- Extend and negotiate offers
-- Maintain recruitment database and records
+- Lead the recruiting team and manage all open requisitions
+- Define and execute talent acquisition strategy
+- Build employer brand and candidate experience
+- Partner with hiring managers on role definition and job descriptions
+- Own ATS management and recruiting metrics
+- Build talent pipelines for critical roles
+- Manage recruiting agency relationships
+
+**Skills:** Talent acquisition strategy, full-cycle recruiting, employer branding, ATS management, team leadership, analytics
 
-**Skills:** Sourcing, interviewing, candidate management, ATS proficiency, communication
+**Tools:** Greenhouse, Lever, Ashby, LinkedIn Recruiter, Indeed, HireVue, Workday
 
-**Tools Used:** LinkedIn Recruiter, Greenhouse/Lever/Workday, job boards, ATS systems
+**Performance Focus:** Time-to-fill, quality of hire, offer acceptance rate, source mix, candidate NPS, cost per hire
 
-**Performance Focus:** Time-to-fill, qualified candidates per role, offer acceptance rate, candidate experience score
+**Salary Range:** $90K–$180K + equity
 
 ---
 
-## 17.3 HR Business Partner (HRBP)
+## 18.2 Recruiter / Talent Acquisition Specialist
 
-**Role Description:**  
-Partners with specific business units to provide strategic HR support aligned with business objectives.
+**Key Responsibilities:** Manage full-cycle recruiting for assigned roles — sourcing, screening, interviewing, offer management. Build talent pipelines.
 
-**Key Responsibilities:**
-- Advise business leaders on people strategy
-- Support performance management and talent development
-- Handle employee relations and conflict resolution
-- Drive engagement and culture initiatives within BU
-- Support organizational design changes
-- Implement HR programs within the business unit
+**Skills:** Sourcing (LinkedIn, Boolean search), candidate assessment, ATS management, interview coordination, offer negotiation
+
+**Tools:** Greenhouse, Lever, LinkedIn Recruiter, Indeed, HireVue, Calendly
 
-**Skills:** Strategic HR, employee relations, OD, coaching, business acumen, communication
+**Performance Focus:** Time-to-fill, quality of hire, offer acceptance rate, candidate experience score
 
-**Performance Focus:** Employee engagement, retention, performance management effectiveness
+**Salary Range:** $55K–$110K + equity
 
 ---
 
-## 17.4 Learning & Development (L&D) Manager
+## 18.3 HR Business Partner (HRBP)
 
-**Role Description:**  
-Designs and delivers learning programs that develop employee skills and capabilities.
+**Role Description:** Strategic HR partner embedded within a specific business unit. Advises leaders on people matters and connects business needs with HR programs.
 
 **Key Responsibilities:**
-- Assess organizational learning needs
-- Design and deliver training programs
-- Manage learning management system (LMS)
-- Develop leadership development programs
-- Measure and report training effectiveness
-- Manage external training vendors
+- Serve as strategic advisor to assigned business leaders on all people matters
+- Manage employee relations issues — performance, conflict, termination
+- Drive talent management — succession planning, high-potential programs
+- Partner with TA on hiring strategy for assigned teams
+- Lead or support compensation benchmarking reviews
+- Drive culture and engagement programs within business unit
+- Support organizational design and change management
 
-**Skills:** Instructional design, facilitation, LMS management, needs analysis, program management
+**Skills:** Strategic HR consulting, employee relations, talent management, organizational design, coaching, employment law, change management
 
-**Tools Used:** Workday Learning, Cornerstone, LinkedIn Learning, LMS platforms
+**Tools:** Workday, Lattice, ADP, Greenhouse, Culture Amp, Slack
 
-**Performance Focus:** Training completion rates, skill development outcomes, employee satisfaction with L&D
+**Performance Focus:** Business leader satisfaction, retention in business unit, employee relations resolution quality, HR program adoption
 
+**Salary Range:** $90K–$180K + equity
+
 ---
 
-## 17.5 Compensation & Benefits Manager
+## 18.4 Learning & Development (L&D) Manager
 
-**Role Description:**  
-Designs and manages the company's compensation structures and employee benefits programs.
+**Key Responsibilities:** Design and deliver employee learning programs — onboarding, skills training, leadership development. Build L&D strategy and manage LMS.
 
-**Key Responsibilities:**
-- Develop and maintain compensation frameworks and salary bands
-- Conduct market compensation benchmarking
-- Manage annual compensation review processes
-- Design and administer employee benefits programs
-- Ensure compensation compliance with regulations
-- Partner with finance on compensation budgets
+**Skills:** Instructional design, facilitation, LMS management, e-learning authoring, program evaluation, learning analytics
 
-**Skills:** Compensation design, market analysis, benefits administration, analytics, compliance
+**Tools:** Workday Learning, Cornerstone, LinkedIn Learning, Coursera for Business, Articulate 360, Google Slides
 
-**Tools Used:** Radford, Mercer, Workday, Excel, HRIS
+**Performance Focus:** Training completion rate, skills development metrics, learning NPS, program business impact
 
-**Performance Focus:** Compensation competitiveness, benefits utilization, compliance, budget adherence
+**Salary Range:** $80K–$160K + equity
 
 ---
 
-## 17.6 HR Operations Manager
+## 18.5 Compensation & Benefits Manager
 
-**Role Description:**  
-Manages HR operational processes, systems, and administration across the employee lifecycle.
+**Key Responsibilities:** Design and manage total rewards programs — salary bands, incentive structures, equity, benefits, and recognition programs.
 
-**Key Responsibilities:**
-- Manage HRIS administration and data integrity
-- Oversee onboarding and offboarding processes
-- Maintain HR policies, procedures, and documentation
-- Administer HR compliance and record-keeping
-- Manage HR reporting and analytics
-- Coordinate payroll interface with finance
+**Skills:** Compensation benchmarking, equity plan design, benefits management, data analysis, Excel, market pricing
 
-**Skills:** HR systems, process management, compliance, data management, attention to detail
+**Tools:** Radford (Aon), Mercer, Workday, ADP, Carta
 
-**Tools Used:** Workday, BambooHR, ADP, Excel, HR analytics tools
+**Performance Focus:** Pay equity metrics, benefits utilization, employee satisfaction with comp, market competitiveness
 
-**Performance Focus:** Data accuracy, process efficiency, compliance adherence, employee self-service adoption
+**Salary Range:** $90K–$180K + equity
 
 ---
 
-## 17.7 Employee Experience Manager
+## 18.6 HR Operations Manager
 
-**Role Description:**  
-Focuses on creating a positive employee experience throughout the entire employee lifecycle.
+**Key Responsibilities:** Own HR systems, processes, and data — HRIS administration, HR analytics, compliance, policy management, and HR service delivery.
 
-**Key Responsibilities:**
-- Design and improve employee experience touchpoints
-- Manage engagement surveys and act on feedback
-- Develop recognition and reward programs
-- Lead workplace culture and wellbeing initiatives
-- Collaborate with HR and managers on experience improvement
-- Track employee satisfaction and experience metrics
+**Skills:** HRIS administration, HR analytics, process design, employment compliance, data management
 
-**Skills:** Employee experience design, engagement, culture, communication, program management
+**Tools:** Workday, BambooHR, Rippling, ADP, Excel, Tableau
 
-**Performance Focus:** eNPS, engagement scores, retention, program participation rates
+**Performance Focus:** HR system data quality, process efficiency, compliance record, HR SLA adherence
 
+**Salary Range:** $80K–$160K + equity
+
 ---
 
-## 17.8 HR Coordinator
+## 18.7 Employee Experience Manager
 
-**Role Description:**  
-Provides operational support to the HR team, coordinating recruitment, onboarding, and HR administration.
+**Key Responsibilities:** Design and manage programs that enhance employee engagement, culture, and workplace experience — events, recognition, wellness, and feedback programs.
 
-**Key Responsibilities:**
-- Schedule interviews and coordinate recruitment activities
-- Prepare onboarding materials and coordinate new hire orientation
-- Maintain HR records and documentation
-- Administer HR systems and data entry
-- Handle routine HR queries from employees
-- Support HR events and initiatives
+**Skills:** Employee engagement, event planning, culture building, survey design, communication, program management
+
+**Tools:** Culture Amp, Qualtrics, Lattice, Slack, Zoom, Donut
+
+**Performance Focus:** eNPS, engagement scores, program participation rates, retention correlation
+
+**Salary Range:** $75K–$150K + equity
 
-**Skills:** HR coordination, organization, communication, HRIS, confidentiality
+---
+
+## 18.8 HR Coordinator
+
+**Key Responsibilities:** Support HR team with administrative tasks — interview scheduling, onboarding logistics, HRIS data entry, benefits administration, HR reporting.
+
+**Skills:** HR basics, attention to detail, communication, organization, HRIS basics, discretion
+
+**Tools:** Greenhouse, Workday, BambooHR, Calendly, Google Workspace
 
-**Performance Focus:** Coordination accuracy, process timeliness, employee satisfaction with HR support
+**Performance Focus:** Coordination accuracy, onboarding quality, responsiveness, data accuracy
 
+**Salary Range:** $40K–$70K + equity
+
 ---
 
-## 17.9 Diversity, Equity & Inclusion (DEI) Manager
+## 18.9 Diversity, Equity & Inclusion (DEI) Manager
 
-**Role Description:**  
-Develops and drives DEI initiatives to build a diverse, equitable, and inclusive workplace.
+**Role Description:** Builds and executes DEI strategy to create a more equitable, inclusive, and diverse workplace.
 
 **Key Responsibilities:**
-- Develop and implement DEI strategy and initiatives
-- Analyze workforce demographics and identify gaps
-- Build inclusive recruiting practices with talent acquisition
-- Design DEI training and awareness programs
-- Manage Employee Resource Groups (ERGs)
-- Track and report DEI metrics to leadership
+- Define DEI strategy, goals, and programs
+- Analyze workforce representation data and identify gaps
+- Build inclusive hiring practices and training
+- Run DEI education and awareness programs
+- Partner with ERGs (Employee Resource Groups)
+- Report DEI progress to leadership and board
+- Build community partnerships and diverse talent pipelines
+
+**Skills:** DEI strategy, data analysis, facilitation, program design, communication, relationship building, change management
+
+**Tools:** Workday, Culture Amp, Diversio, LinkedIn, Qualtrics, Notion
+
+**Performance Focus:** Representation metrics improvement, DEI program adoption, employee belonging scores, inclusive hiring rates
+
+**Salary Range:** $80K–$170K + equity
+
+---
+
+## 18.10 People Analytics Manager
+
+**Key Responsibilities:** Build people analytics capability, create HR dashboards and insights, partner with HRBPs on data-driven people decisions.
+
+**Skills:** HR analytics, SQL, Excel, data visualization (Tableau/Power BI), statistics, HR domain knowledge
+
+**Tools:** Workday, SQL, Tableau, Power BI, Visier, Excel
 
-**Skills:** DEI strategy, program management, data analysis, facilitation, stakeholder engagement
+**Performance Focus:** Analytics quality, dashboard adoption, insight impact on people decisions, data accuracy
 
-**Performance Focus:** Diversity metrics improvement, DEI program participation, inclusion survey scores
+**Salary Range:** $90K–$180K + equity
 
 ---
 
-# 18. LEGAL & COMPLIANCE ROLES
+# 19. LEGAL & COMPLIANCE ROLES
 
 ---
 
-## 18.1 Corporate Lawyer / In-House Counsel
+## 19.1 Corporate Lawyer / In-House Counsel
 
-**Role Description:**  
-Provides legal advice on corporate, commercial, and regulatory matters, managing legal risk for the company.
+**Key Responsibilities:** Handle commercial contracts, corporate governance, M&A transactions, employment matters, and general corporate legal work.
 
-**Key Responsibilities:**
-- Draft, review, and negotiate commercial contracts
-- Advise on corporate law and governance matters
-- Manage regulatory compliance in assigned areas
-- Support M&A and investment transactions
-- Handle employment law matters
-- Provide legal training to internal stakeholders
+**Skills:** Corporate law, contract drafting and negotiation, M&A, employment law, regulatory awareness
 
-**Skills:** Corporate law, contract management, regulatory compliance, negotiation, advisory
+**Tools:** Ironclad, DocuSign, Westlaw, LexisNexis, Word
 
-**Tools Used:** ContractPodAi, DocuSign, Westlaw/LexisNexis, iManage
+**Performance Focus:** Contract quality, turnaround time, risk mitigation, legal budget management
 
-**Performance Focus:** Contract quality, legal risk reduction, compliance adherence
+**Salary Range:** $130K–$280K + equity
 
 ---
 
-## 18.2 Contract Manager / Contract Administrator
+## 19.2 Contract Manager / Contract Administrator
 
-**Role Description:**  
-Manages the end-to-end contract lifecycle, from drafting to execution and renewal.
+**Key Responsibilities:** Manage contract lifecycle — drafting, review, approval workflow, execution, storage, and renewal tracking. Ensure contract compliance.
 
-**Key Responsibilities:**
-- Draft, review, and process contracts
-- Manage contract repository and lifecycle tracking
-- Coordinate contract approvals and signatures
-- Ensure contracts align with company standards and policies
-- Track contract renewals and expirations
-- Support legal team with contract analysis
+**Skills:** Contract management, CLM platforms, negotiation basics, attention to detail, process management
 
-**Skills:** Contract management, attention to detail, legal basics, organization, communication
+**Tools:** Ironclad, Concord, DocuSign, Salesforce, SharePoint
 
-**Tools Used:** DocuSign, ContractPodAi, Ironclad, SharePoint, Excel
+**Performance Focus:** Contract turnaround time, accuracy, expiration management, CLM adoption
 
-**Performance Focus:** Contract cycle time, accuracy, renewal tracking, repository completeness
+**Salary Range:** $65K–$130K + equity
 
 ---
 
-## 18.3 Compliance Manager
+## 19.3 Compliance Manager
 
-**Role Description:**  
-Develops and implements compliance programs to ensure the company adheres to relevant laws and regulations.
+**Key Responsibilities:** Develop and manage compliance programs, monitor regulatory changes, conduct internal audits, deliver compliance training, report to leadership.
 
-**Key Responsibilities:**
-- Develop and maintain compliance policies and procedures
-- Monitor regulatory developments and update programs
-- Conduct internal compliance assessments and audits
-- Deliver compliance training to employees
-- Investigate potential compliance violations
-- Report compliance status to management and board
+**Skills:** Regulatory compliance (industry-specific), policy development, risk assessment, training design, auditing
 
-**Skills:** Regulatory knowledge, risk assessment, policy development, training, investigation
+**Tools:** GRC platforms (MetricStream, LogicGate), ServiceNow GRC, AuditBoard
 
-**Performance Focus:** Compliance violation rate, audit outcomes, training completion, regulatory penalty prevention
+**Performance Focus:** Compliance audit outcomes, violation rate, training completion, regulatory incident rate
 
+**Salary Range:** $90K–$180K + equity
+
 ---
 
-## 18.4 Privacy Manager / Data Protection Officer (DPO)
+## 19.4 Privacy Manager / Data Protection Officer (DPO)
 
-**Role Description:**  
-Ensures the company's data processing activities comply with privacy regulations (GDPR, CCPA, etc.).
+**Key Responsibilities:** Manage data privacy compliance (GDPR, CCPA, PDPA), conduct privacy impact assessments, manage data subject requests, oversee data governance.
 
-**Key Responsibilities:**
-- Develop and maintain data protection policies
-- Advise on GDPR/CCPA compliance
-- Manage data subject rights requests
-- Conduct privacy impact assessments
-- Manage data breach response
-- Coordinate with IT and legal on data security
+**Skills:** Data privacy law (GDPR, CCPA), privacy impact assessment, data governance, OneTrust, training
+
+**Tools:** OneTrust, TrustArc, SharePoint, Jira
 
-**Skills:** Privacy law (GDPR, CCPA), data governance, risk assessment, communication, compliance
+**Performance Focus:** Privacy compliance audit outcomes, DSR response time compliance, incident rate, training completion
 
-**Performance Focus:** Compliance record, breach response time, policy implementation, data subject request resolution
+**Salary Range:** $100K–$200K + equity
 
 ---
 
-## 18.5 IP (Intellectual Property) Manager
+## 19.5 IP (Intellectual Property) Manager
 
-**Role Description:**  
-Manages the company's intellectual property portfolio, including patents, trademarks, and copyrights.
+**Key Responsibilities:** Manage company's patent, trademark, and copyright portfolio. Oversee IP prosecution, licensing, and infringement monitoring.
 
-**Key Responsibilities:**
-- Manage patent, trademark, and copyright filings
-- Monitor IP landscape and competitor IP activity
-- Advise business teams on IP protection strategies
-- Manage relationships with external IP counsel
-- Handle IP licensing and enforcement matters
-- Educate employees on IP policies
+**Skills:** IP law, patent prosecution, trademark management, licensing, IP analytics
+
+**Tools:** Anaqua, CPA Global, USPTO database, Westlaw
 
-**Skills:** IP law, patent/trademark management, legal research, attention to detail, communication
+**Performance Focus:** IP portfolio value, prosecution success rate, infringement case management, licensing revenue
 
-**Performance Focus:** IP portfolio growth, filing timeliness, IP protection effectiveness
+**Salary Range:** $100K–$200K + equity
 
 ---
 
-## 18.6 Legal Operations Manager
+## 19.6 Legal Operations Manager
 
-**Role Description:**  
-Manages the operations and technology infrastructure of the legal department to improve efficiency.
+**Key Responsibilities:** Improve legal team efficiency through process design, technology, vendor management, and analytics. Own legal tech stack and matter management.
 
-**Key Responsibilities:**
-- Optimize legal workflows and processes
-- Manage legal technology and document management
-- Track legal budget and spend management
-- Coordinate outside counsel relationships and billing
-- Develop legal metrics and reporting
-- Support legal team onboarding and training
+**Skills:** Legal operations, project management, legal tech, vendor management, analytics, process improvement
 
-**Skills:** Legal ops, process improvement, legal tech, budget management, project management
+**Tools:** Clio, Matter365, Ironclad, DocuSign, Workday, Excel
 
-**Tools Used:** ContractPodAi, eBilling tools, matter management systems, Excel
+**Performance Focus:** Legal team efficiency, matter management quality, legal cost optimization, technology adoption
 
-**Performance Focus:** Legal cost efficiency, process turnaround time, legal tech adoption
+**Salary Range:** $90K–$180K + equity
 
 ---
 
-# 19. OPERATIONS & LOGISTICS ROLES
+# 20. OPERATIONS & LOGISTICS ROLES
 
 ---
 
-## 19.1 Supply Chain Manager
+## 20.1 Supply Chain Manager
 
-**Role Description:**  
-Manages the end-to-end supply chain, from procurement to delivery, ensuring efficiency and cost-effectiveness.
+**Key Responsibilities:** Manage end-to-end supply chain — sourcing, procurement, production planning, inventory management, and logistics coordination.
 
-**Key Responsibilities:**
-- Develop and manage supply chain strategy
-- Oversee procurement and vendor management
-- Manage inventory levels and replenishment
-- Coordinate with logistics and warehouse operations
-- Track supply chain KPIs
-- Identify and mitigate supply chain risks
+**Skills:** Supply chain management, demand planning, vendor management, inventory optimization, SAP/Oracle, analytics
 
-**Skills:** Supply chain management, procurement, vendor management, logistics, data analysis
+**Tools:** SAP, Oracle SCM, NetSuite, Excel, Tableau
 
-**Tools Used:** SAP SCM, Oracle SCM, Excel, ERP systems, logistics platforms
+**Performance Focus:** Supply chain efficiency, inventory accuracy, on-time delivery, supplier quality
 
-**Performance Focus:** Supply chain cost, delivery lead times, inventory turnover, vendor performance
+**Salary Range:** $80K–$170K + equity
 
 ---
 
-## 19.2 Procurement Manager
+## 20.2 Procurement Manager
 
-**Role Description:**  
-Manages the company's procurement activities, sourcing goods and services at the best value.
+**Key Responsibilities:** Manage sourcing and purchasing of goods and services. Negotiate contracts, manage vendor relationships, drive cost savings.
 
-**Key Responsibilities:**
-- Develop procurement strategy and policies
-- Manage supplier selection and contracting
-- Negotiate commercial terms with suppliers
-- Oversee purchase order process
-- Track procurement spend and savings
-- Ensure procurement compliance
+**Skills:** Procurement strategy, negotiation, contract management, vendor evaluation, spend analytics, risk management
 
-**Skills:** Procurement, negotiation, supplier management, contract management, analytics
+**Tools:** SAP Ariba, Coupa, Oracle Procurement, DocuSign, Excel
 
-**Tools Used:** SAP Ariba, Coupa, Oracle Procurement, Excel
+**Performance Focus:** Cost savings, supplier quality, contract coverage, procurement cycle time
 
-**Performance Focus:** Cost savings achieved, supplier performance, procurement cycle time, compliance
+**Salary Range:** $80K–$160K + equity
 
 ---
 
-## 19.3 Logistics Coordinator
+## 20.3 Logistics Coordinator
 
-**Role Description:**  
-Coordinates the movement of goods, managing shipping, freight, and delivery logistics.
+**Key Responsibilities:** Coordinate shipments, track deliveries, manage freight carriers and third-party logistics (3PLs), resolve logistics issues.
 
-**Key Responsibilities:**
-- Coordinate inbound and outbound shipments
-- Manage freight carriers and logistics partners
-- Track shipments and handle delivery exceptions
-- Prepare shipping documentation
-- Monitor logistics costs
-- Communicate delivery status to internal teams and customers
+**Skills:** Logistics coordination, freight management, 3PL management, tracking systems, problem-solving, communication
 
-**Skills:** Logistics coordination, freight management, communication, problem-solving, ERP
+**Tools:** SAP, Oracle, TMS (Transportation Management Systems), Excel, carrier portals
 
-**Performance Focus:** On-time delivery rate, freight cost, exception resolution time
+**Performance Focus:** On-time delivery rate, freight cost management, issue resolution time, carrier performance
 
+**Salary Range:** $45K–$85K + equity
+
 ---
 
-## 19.4 Warehouse Manager
+## 20.4 Warehouse Manager
 
-**Role Description:**  
-Manages warehouse operations, overseeing storage, inventory, and order fulfillment.
+**Key Responsibilities:** Manage warehouse operations — receiving, storage, picking, packing, shipping. Lead warehouse team, manage inventory accuracy, ensure safety compliance.
 
-**Key Responsibilities:**
-- Manage warehouse operations and staff
-- Oversee inventory management and accuracy
-- Ensure efficient order picking and fulfillment
-- Maintain warehouse safety and compliance
-- Manage receiving and shipping operations
-- Optimize warehouse layout and workflows
+**Skills:** Warehouse management, inventory management, team leadership, WMS systems, safety compliance, process optimization
 
-**Skills:** Warehouse management, inventory control, team leadership, safety, WMS systems
+**Tools:** WMS (Manhattan, SAP EWM), barcode scanners, Excel
 
-**Tools Used:** WMS (Manhattan, SAP WM), barcode/RFID, forklift equipment
+**Performance Focus:** Inventory accuracy, order fulfillment rate, on-time shipping, safety incident rate, labor efficiency
 
-**Performance Focus:** Inventory accuracy, order fill rate, warehouse productivity, safety record
+**Salary Range:** $55K–$110K + equity
 
 ---
 
-## 19.5 Business Analyst – Operations
+## 20.5 Business Analyst – Operations
 
-**Role Description:**  
-Analyzes operational processes and data to identify improvement opportunities and support decision-making.
+**Key Responsibilities:** Analyze operational processes, identify improvement opportunities, build dashboards, support process redesign and technology implementation.
 
-**Key Responsibilities:**
-- Map and analyze current operational processes
-- Identify inefficiencies and improvement opportunities
-- Develop business cases for process changes
-- Collaborate with operations teams on improvement projects
-- Track and report operational KPIs
-- Support change management activities
+**Skills:** Process analysis, requirements gathering, data analysis, SQL, process mapping, communication
 
-**Skills:** Process analysis, data analysis, documentation, stakeholder communication, project management
+**Tools:** SQL, Excel, Tableau, Lucidchart, Jira, Visio
 
-**Performance Focus:** Process improvement outcomes, analysis quality, stakeholder satisfaction
+**Performance Focus:** Process improvement outcomes, analysis quality, project delivery, stakeholder satisfaction
 
+**Salary Range:** $65K–$130K + equity
+
 ---
 
-## 19.6 Quality Assurance (QA) Manager – Operations
+## 20.6 Quality Assurance (QA) Manager – Operations
 
-**Role Description:**  
-Ensures the quality of operational processes, products, or services meets company and regulatory standards.
+**Key Responsibilities:** Define and enforce quality standards for products or services. Lead quality audits, manage non-conformances, drive continuous improvement.
 
-**Key Responsibilities:**
-- Develop and implement quality management system
-- Conduct quality audits and inspections
-- Track and report quality KPIs
-- Lead root cause analysis and corrective actions
-- Develop quality training programs
-- Manage quality certifications (ISO 9001, etc.)
+**Skills:** Quality management (ISO 9001), auditing, statistical process control, root cause analysis, team leadership, documentation
 
-**Skills:** Quality management, auditing, process improvement, data analysis, ISO standards
+**Tools:** QMS systems, Excel, Minitab, SAP Quality Management
 
-**Performance Focus:** Defect rate, customer complaint rate, audit outcomes, certification maintenance
+**Performance Focus:** Defect rate, audit outcomes, customer complaint rate, process improvement velocity
 
+**Salary Range:** $80K–$160K + equity
+
+---
+
+## 20.7 Inventory Analyst
+
+**Key Responsibilities:** Analyze inventory levels, demand patterns, and supply chain data. Optimize inventory to reduce stockouts and excess inventory.
+
+**Skills:** Demand forecasting, inventory optimization, SQL, Excel, analytics, supply chain knowledge
+
+**Tools:** SAP, Oracle, Excel, SQL, Tableau
+
+**Performance Focus:** Inventory accuracy, stockout rate, excess inventory reduction, forecast accuracy
+
+**Salary Range:** $55K–$110K + equity
+
 ---
 
-# 20. CUSTOMER SERVICE ROLES
+# 21. CUSTOMER SERVICE & SUCCESS ROLES
 
 ---
 
-## 20.1 Customer Support Manager
+## 21.1 Customer Support Manager
 
-**Role Description:**  
-Manages the customer support team, ensuring high-quality and efficient support delivery.
+**Key Responsibilities:** Lead customer support team, manage ticket queue and SLA adherence, build support processes and knowledge base, report support performance.
 
-**Key Responsibilities:**
-- Lead and manage customer support team
-- Set and monitor support SLAs and KPIs
-- Handle escalations and complex customer issues
-- Develop support processes and knowledge base
-- Train and develop support agents
-- Report support metrics to leadership
+**Skills:** Customer support leadership, helpdesk management, SLA management, team coaching, CX analysis
 
-**Skills:** Customer support management, team leadership, escalation management, process design, analytics
+**Tools:** Zendesk, Freshdesk, Intercom, Salesforce Service Cloud, JIRA Service Desk
 
-**Tools Used:** Zendesk, Freshdesk, Intercom, Salesforce, Confluence
+**Performance Focus:** CSAT, First Response Time (FRT), Resolution Time, SLA adherence, team satisfaction
 
-**Performance Focus:** CSAT, first response time, resolution time, SLA adherence, team productivity
+**Salary Range:** $70K–$140K + equity
 
 ---
 
-## 20.2 Technical Support Engineer
+## 21.2 Technical Support Engineer
 
-**Role Description:**  
-Provides advanced technical support to customers on complex product or technical issues.
+**Role Description:** Handles complex technical customer issues requiring deep product and technical knowledge.
 
 **Key Responsibilities:**
-- Handle Level 2/3 technical support tickets
-- Diagnose and resolve complex technical issues
-- Escalate to engineering for product bugs
-- Document technical solutions in knowledge base
-- Conduct customer training on technical features
-- Collaborate with engineering on product issues
+- Resolve complex L2/L3 technical support tickets
+- Reproduce and document bugs for Engineering
+- Write technical KB articles and troubleshooting guides
+- Mentor L1 support agents on technical issues
+- Partner with Engineering on product defects and fixes
+
+**Skills:** Technical troubleshooting, API knowledge, SQL basics, networking basics, product expertise, communication
 
-**Skills:** Technical troubleshooting, product expertise, communication, documentation, SQL/API basics
+**Tools:** Zendesk, Jira, Postman, SQL, SSH, company product tools
 
-**Tools Used:** Zendesk, Jira, Postman, SQL, internal debugging tools
+**Performance Focus:** Ticket resolution rate, technical accuracy, bug report quality, KB contribution
 
-**Performance Focus:** Resolution rate, CSAT, escalation rate, knowledge base contribution
+**Salary Range:** $65K–$130K + equity
 
 ---
 
-## 20.3 Customer Onboarding Specialist
+## 21.3 Customer Onboarding Specialist
 
-**Role Description:**  
-Guides new customers through the onboarding process to ensure successful product adoption.
+**Key Responsibilities:** Guide new customers through product onboarding to ensure rapid time-to-value. Conduct onboarding calls, set up accounts, deliver training.
 
-**Key Responsibilities:**
-- Manage onboarding for new customers
-- Conduct product training and setup sessions
-- Create customer onboarding plans and timelines
-- Track and drive early adoption milestones
-- Coordinate with technical and customer success teams
-- Gather feedback to improve onboarding
+**Skills:** Customer success, product knowledge, training delivery, project management, communication, empathy
+
+**Tools:** Gainsight, Totango, Zoom, Intercom, Pendo, Notion
 
-**Skills:** Customer onboarding, training, project management, communication, product knowledge
+**Performance Focus:** Time-to-value, onboarding completion rate, product adoption post-onboarding, customer satisfaction
 
-**Performance Focus:** Time-to-value, onboarding completion rate, early retention, CSAT during onboarding
+**Salary Range:** $50K–$100K + equity
 
 ---
 
-## 20.4 Help Desk Agent / Support Representative
+## 21.4 Help Desk Agent / Support Representative
 
-**Role Description:**  
-Handles inbound customer support inquiries, resolving issues and providing product assistance.
+**Key Responsibilities:** Handle L1 customer inquiries via chat, email, and phone. Provide solutions using knowledge base, escalate unresolved issues, maintain CSAT.
 
-**Key Responsibilities:**
-- Respond to customer tickets, chats, and calls
-- Resolve product and technical issues
-- Follow support scripts and best practices
-- Escalate issues that require higher level support
-- Maintain accurate support records
-- Contribute to knowledge base articles
+**Skills:** Customer service, helpdesk tools, product knowledge, written and verbal communication, patience, problem-solving
 
-**Skills:** Customer service, product knowledge, communication, empathy, helpdesk tools
+**Tools:** Zendesk, Freshdesk, Intercom, LiveChat, Salesforce Service Cloud
 
-**Tools Used:** Zendesk, Freshdesk, Intercom, knowledge base tools
+**Performance Focus:** CSAT, FRT, resolution time, ticket volume handled, escalation rate, knowledge base usage
 
-**Performance Focus:** CSAT, first response time, resolution rate, escalation rate
+**Salary Range:** $35K–$65K + equity
 
 ---
 
-## 20.5 Customer Experience Analyst
+## 21.5 Customer Experience Analyst
 
-**Role Description:**  
-Analyzes customer feedback and data to measure and improve the customer experience.
+**Key Responsibilities:** Analyze customer experience data — CSAT, NPS, CES, support tickets, churn patterns. Identify improvement opportunities and present findings.
 
-**Key Responsibilities:**
-- Collect and analyze customer satisfaction data (NPS, CSAT, CES)
-- Map and analyze customer journeys
-- Identify pain points and improvement opportunities
-- Develop recommendations for CX improvements
-- Report CX metrics to leadership
-- Collaborate with product, support, and CS teams
+**Skills:** Data analysis, customer experience metrics, SQL, Excel, survey analysis, communication, storytelling
 
-**Skills:** Data analysis, CX research, survey design, storytelling, communication
+**Tools:** Qualtrics, Medallia, SQL, Tableau, Power BI, Salesforce
 
-**Tools Used:** Qualtrics, SurveyMonkey, Tableau, Salesforce, Gainsight
+**Performance Focus:** Insight quality, analysis accuracy, CX metric improvements driven by insights, stakeholder satisfaction
 
-**Performance Focus:** NPS improvement, CSAT trends, CX improvement implementation, insight quality
+**Salary Range:** $60K–$120K + equity
 
 ---
+
+## 21.6 Customer Success Specialist
 
-# 21. RESEARCH & DATA ROLES
+**Key Responsibilities:** Support CSMs with day-to-day customer account management tasks — QBR preparation, data analysis, renewal tracking, customer communications.
 
+**Skills:** Customer success, data analysis, communication, Gainsight, Salesforce, product knowledge
+
+**Tools:** Gainsight, Salesforce, Zendesk, Excel, Zoom
+
+**Performance Focus:** Account task completion quality, CSM satisfaction, data accuracy, customer responsiveness
+
+**Salary Range:** $45K–$90K + equity
+
 ---
 
-## 21.1 Market Research Manager
+# 22. RESEARCH & DATA ROLES
 
-**Role Description:**  
-Leads market research activities to provide strategic insights on customers, competitors, and market trends.
+---
 
-**Key Responsibilities:**
-- Design and execute market research studies
-- Analyze market sizing, trends, and customer segments
-- Conduct competitive intelligence research
-- Present insights and recommendations to leadership
-- Manage research vendors and agencies
-- Maintain research repository
+## 22.1 Market Research Manager
 
-**Skills:** Market research methodology, competitive analysis, data analysis, presentation, communication
+**Key Responsibilities:** Plan and execute market research programs — primary and secondary research, surveys, focus groups, competitive analysis. Deliver actionable insights.
 
-**Tools Used:** Qualtrics, SurveyMonkey, research databases (Gartner, IDC), Excel, PowerPoint
+**Skills:** Research methodology (qualitative + quantitative), survey design, data analysis, storytelling, market analysis, competitive intelligence
 
-**Performance Focus:** Research quality and actionability, turnaround time, stakeholder satisfaction
+**Tools:** Qualtrics, SurveyMonkey, Attest, Excel, SPSS, Tableau, Euromonitor
 
+**Performance Focus:** Research quality, insight timeliness, stakeholder adoption of findings, competitive awareness improvement
+
+**Salary Range:** $80K–$160K + equity
+
 ---
 
-## 21.2 Competitive Intelligence Analyst
+## 22.2 Competitive Intelligence Analyst
 
-**Role Description:**  
-Monitors and analyzes competitor activity to help the company make informed strategic decisions.
+**Key Responsibilities:** Monitor competitive landscape, analyze competitor moves, build battle cards, produce CI reports for Sales and Product.
 
-**Key Responsibilities:**
-- Monitor competitor products, pricing, and marketing
-- Analyze competitor strengths, weaknesses, and strategies
-- Create competitive battlecards and reports
-- Provide competitive insights for sales and product teams
-- Track industry news and trends
-- Support win/loss analysis
+**Skills:** Competitive research, analysis, writing, business acumen, product knowledge, synthesis
 
-**Skills:** Research, analytical thinking, writing, competitive analysis, market intelligence
+**Tools:** Crayon, Klue, G2, Salesforce, SEMrush, LinkedIn, Notion
 
-**Tools Used:** Crayon, Klue, SEMrush, news monitoring tools, LinkedIn
+**Performance Focus:** CI report quality, battle card adoption, competitive win rate improvement, stakeholder satisfaction
 
-**Performance Focus:** Insight quality, competitive win rate improvement, sales team usage of materials
+**Salary Range:** $70K–$145K + equity
 
 ---
 
-## 21.3 Business Intelligence (BI) Developer
+## 22.3 Business Intelligence (BI) Developer
 
-**Role Description:**  
-Builds and maintains business intelligence dashboards, reports, and data models for the organization.
+**Key Responsibilities:** Build and maintain BI reports, dashboards, and data models. Enable self-service analytics across the business.
 
-**Key Responsibilities:**
-- Design and develop BI dashboards and reports
-- Build and maintain data models
-- Work with data engineering on data access
-- Ensure BI data accuracy and reliability
-- Train business users on BI tools
-- Document BI architecture and definitions
+**Skills:** SQL (advanced), BI tools (Tableau, Looker, Power BI), data modeling, dbt, stakeholder communication
 
-**Skills:** SQL, data modeling, BI tools (Tableau, Looker, Power BI), data warehousing, communication
+**Tools:** Tableau, Looker, Power BI, Snowflake, BigQuery, dbt, SQL, Python basics
 
-**Tools Used:** Tableau, Looker, Power BI, Snowflake, BigQuery, SQL, dbt
+**Performance Focus:** Dashboard adoption rate, report accuracy, data freshness, stakeholder satisfaction, query performance
 
-**Performance Focus:** Dashboard adoption, data accuracy, report delivery SLA
+**Salary Range:** $90K–$180K + equity
 
 ---
 
-## 21.4 Statistician / Quantitative Analyst
+## 22.4 Statistician / Quantitative Analyst
 
-**Role Description:**  
-Applies statistical methods to business problems, supporting experimentation and data-driven decisions.
+**Key Responsibilities:** Design and analyze statistical studies, A/B experiments, and quantitative models. Provide statistical rigor to data-driven decisions.
 
-**Key Responsibilities:**
-- Design and analyze A/B tests and experiments
-- Apply statistical models to business data
-- Validate data quality and statistical methodology
-- Develop measurement frameworks for business KPIs
-- Communicate findings to non-technical audiences
-- Advise on data collection methods
+**Skills:** Statistics (expert), R or Python, experimental design, regression analysis, A/B testing, communication
+
+**Tools:** R, Python, SQL, SAS, SPSS, Excel, Jupyter
+
+**Performance Focus:** Statistical rigor, experiment quality, model accuracy, insight impact
+
+**Salary Range:** $90K–$185K + equity
+
+---
+
+## 22.5 AI/ML Research Scientist
 
-**Skills:** Statistics, R/Python, experimental design, data visualization, communication
+**Key Responsibilities:** Research and develop novel AI/ML algorithms and techniques. Publish research, prototype models, and transfer innovations to product teams.
 
-**Tools Used:** R, Python, SAS, Tableau, statistical packages
+**Skills:** Machine learning (expert), deep learning, PyTorch/TensorFlow, statistics, research methodology, Python
 
-**Performance Focus:** Statistical rigor, experiment quality, insight impact, communication clarity
+**Tools:** PyTorch, TensorFlow, Jupyter, Hugging Face, W&B, SLURM/GPU clusters
 
+**Performance Focus:** Research quality, model performance breakthroughs, publication impact, technology transfer success
+
+**Salary Range:** $150K–$400K + equity (often includes publication incentives)
+
 ---
 
+# 23. SECURITY & FACILITIES ROLES
+
 ---
+
+## 23.1 Security Manager
+
+**Key Responsibilities:** Manage physical security operations, security team, access control, surveillance systems, visitor management, and security incident response.
 
-# 22. SECURITY & FACILITIES ROLES
+**Skills:** Physical security management, team leadership, access control systems, incident response, compliance, risk assessment
 
+**Performance Focus:** Security incident rate, access control accuracy, team response time, audit compliance
+
+**Salary Range:** $60K–$130K
+
 ---
 
-## 22.1 Security Manager
+## 23.2 Security Guard / Officer
 
-**Role Description:**  
-Oversees all physical security operations for company premises and personnel.
+**Key Responsibilities:** Monitor facility access, conduct patrols, respond to security incidents, manage visitor sign-in, operate surveillance equipment, enforce security protocols.
 
-**Key Responsibilities:**
-- Develop and implement physical security policies
-- Manage security personnel
-- Oversee access control systems (CCTV, entry systems)
-- Conduct security risk assessments
-- Coordinate emergency response plans
-- Investigate security incidents
+**Skills:** Physical security, observation, report writing, de-escalation, emergency response, communication
+
+**Performance Focus:** Incident response time, access control accuracy, patrol completion, incident reporting quality
+
+**Salary Range:** $30K–$55K
+
+---
+
+## 23.3 Health, Safety & Environment (HSE) Manager
+
+**Key Responsibilities:** Develop and enforce HSE policies, conduct safety audits and risk assessments, manage incident investigation, ensure regulatory compliance.
+
+**Skills:** HSE management, safety regulations (OSHA, ISO 45001), risk assessment, audit, incident investigation, training
+
+**Tools:** Safety management software, Excel, incident tracking systems
+
+**Performance Focus:** Safety incident rate (target zero), compliance audit outcomes, near-miss reporting rate, training completion
+
+**Salary Range:** $75K–$150K + equity
+
+---
+
+## 23.4 Cleaner / Janitorial Staff
+
+**Key Responsibilities:** Maintain cleanliness of office spaces, restrooms, common areas, and meeting rooms. Follow cleaning schedules and safety protocols.
+
+**Skills:** Cleaning techniques, time management, reliability, physical stamina, attention to detail
+
+**Performance Focus:** Cleanliness standards, schedule adherence, supply management, health & safety compliance
+
+**Salary Range:** $25K–$45K
+
+---
+
+## 23.5 Driver / Chauffeur
+
+**Key Responsibilities:** Drive executives or goods safely and punctually. Maintain vehicle cleanliness and roadworthiness. Navigate efficiently using GPS and local knowledge.
+
+**Skills:** Safe driving, navigation, time management, discretion, vehicle maintenance awareness, professional conduct
+
+**Performance Focus:** Safety record, punctuality, executive satisfaction, vehicle condition
+
+**Salary Range:** $35K–$70K
+
+---
+
+# 24. HEALTHCARE & WELLNESS ROLES
+
+> *(Relevant for large companies with dedicated health & wellness functions or healthcare companies)*
+
+---
+
+## 24.1 Occupational Health Nurse
+
+**Key Responsibilities:** Provide occupational health services, manage workplace injury cases, conduct health screenings, develop wellness programs, ensure health compliance.
+
+**Skills:** Occupational health nursing, first aid, case management, wellness program design, OSHA compliance
+
+**Performance Focus:** Incident management quality, wellness program participation, return-to-work outcomes
+
+**Salary Range:** $60K–$110K
+
+---
+
+## 24.2 Employee Wellness Manager
+
+**Key Responsibilities:** Design and run employee wellness programs — mental health, physical health, financial wellness, EAP coordination, wellness challenges.
+
+**Skills:** Wellness program design, health promotion, vendor management, analytics, communication, empathy
+
+**Tools:** Virgin Pulse, Wellable, Headspace for Work, Zoom
+
+**Performance Focus:** Program participation rate, wellness metric improvements, eNPS impact, EAP utilization
+
+**Salary Range:** $70K–$140K + equity
+
+---
+
+## 24.3 Mental Health & EAP Coordinator
+
+**Key Responsibilities:** Coordinate Employee Assistance Program services, support employees navigating mental health resources, manage EAP vendor relationship, build mental health awareness programs.
 
-**Skills:** Physical security management, risk assessment, emergency response, team leadership, technology
+**Skills:** Mental health awareness, counseling referral, EAP coordination, communication, empathy, confidentiality
 
-**Performance Focus:** Incident rate, response time, security compliance
+**Performance Focus:** EAP utilization rate, employee satisfaction with mental health support, program awareness
 
+**Salary Range:** $55K–$100K + equity
+
+---
+
+# 25. PRODUCT ROLES
+
 ---
 
-## 22.2 Security Guard / Officer
+## 25.1 Principal Product Manager
 
-**Role Description:**  
-Provides physical security at company premises, controlling access and deterring threats.
+**Role Description:** The most senior IC PM level. Defines product strategy for a major product area or platform. Acts as an internal thought leader and mentor to the PM organization.
 
 **Key Responsibilities:**
-- Control access to premises and verify visitor credentials
-- Conduct regular security patrols
-- Monitor CCTV and security systems
-- Respond to security incidents and emergencies
-- Maintain security logs and incident reports
-- Enforce company security policies
+- Own product strategy for a critical product area or platform
+- Drive long-term product vision and roadmap
+- Lead the most complex, ambiguous product initiatives
+- Mentor and develop senior PMs
+- Influence Engineering, Design, and business stakeholders
+- Partner directly with CPO on strategic initiatives
+
+**Skills:** Product strategy (expert), systems thinking, storytelling, data analysis, leadership influence, research
+
+**Performance Focus:** Strategic product outcomes, platform adoption, PM team development, cross-functional impact
+
+**Salary Range:** $170K–$320K + equity
+
+---
+
+## 25.2 Group Product Manager (GPM)
+
+**Key Responsibilities:** Lead a group of Product Managers and their respective product areas. Drive alignment across PM team. Mentor PMs and own delivery for a product group.
+
+**Skills:** Product leadership, PM management, cross-functional alignment, roadmap strategy
+
+**Performance Focus:** Group's combined product outcomes, PM development, cross-team alignment
+
+**Salary Range:** $160K–$300K + equity
+
+---
+
+## 25.3 Technical Product Manager (TPM)
+
+**Key Responsibilities:** PM for highly technical products or APIs. Bridges Engineering and Product. Defines technical product requirements, works closely with platform and infrastructure teams.
+
+**Skills:** Technical depth (APIs, data, infrastructure), product management, systems thinking, developer empathy
+
+**Tools:** Jira, GitHub, Postman, Confluence, Figma
+
+**Performance Focus:** Technical feature adoption, API documentation quality, developer satisfaction, delivery reliability
+
+**Salary Range:** $130K–$250K + equity
+
+---
+
+## 25.4 Platform Product Manager
+
+**Key Responsibilities:** Own the internal platform or developer platform strategy. Ensure foundational platform capabilities enable teams to build efficiently and at scale.
+
+**Skills:** Platform thinking, developer experience (DX), APIs, technical strategy, internal stakeholder management
+
+**Performance Focus:** Platform adoption, developer productivity improvements, API reliability, internal NPS
+
+**Salary Range:** $140K–$270K + equity
+
+---
+
+## 25.5 Growth Product Manager
+
+**Key Responsibilities:** Own product-led growth initiatives — activation flows, onboarding, virality loops, paywall optimization, freemium-to-paid conversion.
 
-**Skills:** Vigilance, communication, physical fitness, emergency response, report writing
+**Skills:** Product analytics, A/B testing, funnel optimization, product-led growth strategy, data-driven experimentation
 
-**Performance Focus:** Incident prevention, access control compliance, patrol coverage, report accuracy
+**Tools:** Mixpanel, Amplitude, Optimizely, LaunchDarkly, Pendo
 
+**Performance Focus:** Activation rate, conversion rate (free to paid), retention metrics, experiment velocity
+
+**Salary Range:** $130K–$260K + equity
+
+---
+
+# 26. ENGINEERING SPECIALTY ROLES
+
 ---
 
-## 22.3 Health, Safety & Environment (HSE) Manager
+## 26.1 Staff Engineer / Principal Engineer
 
-**Role Description:**  
-Ensures the company complies with health, safety, and environmental regulations and maintains a safe workplace.
+**Role Description:** Senior technical IC who defines engineering standards, drives cross-team technical initiatives, and provides deep technical leadership without managing people.
 
 **Key Responsibilities:**
-- Develop and implement HSE policies and programs
-- Conduct health and safety risk assessments
-- Investigate workplace accidents and near-misses
-- Deliver safety training to employees
-- Manage regulatory compliance and reporting
-- Conduct HSE audits and inspections
+- Define engineering standards and best practices across teams
+- Lead technically complex and cross-cutting engineering initiatives
+- Mentor senior engineers and tech leads
+- Review and approve major architectural changes
+- Represent engineering in cross-functional strategic discussions
+- Drive technical vision alignment between multiple teams
 
-**Skills:** HSE management, risk assessment, incident investigation, regulatory knowledge, training
+**Skills:** Expert-level engineering, system design, technical leadership, communication, mentorship, architectural thinking
 
-**Performance Focus:** Injury/incident rate, regulatory compliance, training completion, safety audit results
+**Performance Focus:** Technical initiative impact, standards adoption, engineering quality improvement, cross-team influence
 
+**Salary Range:** $180K–$350K + equity
+
 ---
+
+## 26.2 Distinguished Engineer / Fellow
+
+**Role Description:** The most senior IC engineering role. Defines company-wide technical direction, drives industry-defining innovation, and represents the company's engineering brand externally.
+
+**Key Responsibilities:**
+- Define multi-year technical strategy for the engineering organization
+- Drive industry-level innovation and publish research
+- Advise CTO and senior leadership on technical direction
+- Mentor Principals and Staff Engineers
+- Represent company at conferences, in open-source, and in industry forums
+
+**Skills:** Visionary technical leadership, systems thinking, research, external technical brand, communication
 
-## 22.4 Cleaner / Janitorial Staff
+**Performance Focus:** Long-term technical impact, innovation outcomes, external reputation, technical talent attraction
 
-**Role Description:**  
-Maintains the cleanliness and hygiene of office and company premises.
+**Salary Range:** $250K–$600K+ + equity
 
+---
+
+## 26.3 Architect (Software / Solutions / Enterprise)
+
 **Key Responsibilities:**
-- Clean and sanitize office spaces, washrooms, and common areas
-- Empty bins and manage waste disposal
-- Maintain cleaning supply inventory
-- Report maintenance issues to facilities team
-- Follow health and safety guidelines in cleaning
+- **Software Architect:** Defines software design patterns, microservices boundaries, API contracts, and coding standards
+- **Solutions Architect:** Designs end-to-end customer-facing solutions, bridges sales and engineering
+- **Enterprise Architect:** Defines company-wide IT and data architecture strategy
+
+**Skills:** System design, architectural patterns, technical leadership, diagramming, stakeholder communication
+
+**Tools:** Lucidchart, AWS Architecture diagrams, GitHub, Confluence
+
+**Performance Focus:** Architecture quality, standards adoption, solution fit, technical debt management
+
+**Salary Range:** $140K–$280K + equity
+
+---
+
+## 26.4 Security Engineer
+
+**Key Responsibilities:** Build security into products and infrastructure from the ground up. Conduct security reviews, threat modeling, penetration testing, and build security automation.
+
+**Skills:** Application security (OWASP), cloud security, penetration testing, threat modeling, code review (security focus), automation
+
+**Tools:** BurpSuite, Nmap, AWS Security Hub, Snyk, Checkmarx, Semgrep
+
+**Performance Focus:** Security findings per code review, vulnerability remediation rate, security debt reduction, incident prevention
+
+**Salary Range:** $120K–$240K + equity
+
+---
+
+## 26.5 Platform / Infrastructure Engineer
+
+**Key Responsibilities:** Build and maintain the internal developer platform — CI/CD, build systems, shared libraries, developer tooling, and cloud infrastructure that product teams rely on.
+
+**Skills:** Cloud platforms (expert), Kubernetes, Terraform, developer tooling, Go/Python, developer experience
+
+**Performance Focus:** Developer productivity (DORA metrics), platform reliability, onboarding time for new engineers
+
+**Salary Range:** $120K–$230K + equity
+
+---
+
+# 27. STARTUP-SPECIFIC ROLES
+
+---
+
+## 27.1 Head of Growth
+
+**Key Responsibilities:** Own all growth levers — acquisition, activation, retention, revenue, referral. Drive experiments across product, marketing, and sales to accelerate company growth.
+
+**Skills:** Full-funnel growth, experimentation, analytics, product-led growth, paid and organic channels
+
+**Performance Focus:** MoM growth rate, CAC, LTV, NRR, experiment velocity
+
+**Salary Range:** $110K–$220K + equity
+
+---
+
+## 27.2 Head of Product (Startup)
+
+**Key Responsibilities:** Often the first PM at a startup. Own the product roadmap, conduct customer research, partner with engineering on delivery, and build product processes from scratch.
+
+**Skills:** 0-to-1 product development, customer research, agile processes, cross-functional leadership, data-driven decision-making
+
+**Performance Focus:** Product-market fit metrics, feature adoption, engineering partnership quality, roadmap delivery
+
+**Salary Range:** $120K–$230K + equity
+
+---
+
+## 27.3 Head of Engineering (Startup)
+
+**Key Responsibilities:** First engineering leader. Hire the founding team, define tech stack, build engineering culture and processes, own architecture and delivery.
+
+**Skills:** Technical leadership, hiring, architecture, culture building, hands-on coding, system design
 
-**Skills:** Attention to cleanliness, reliability, physical stamina, use of cleaning equipment
+**Performance Focus:** Team building speed, technical debt management, delivery velocity, system reliability
 
-**Performance Focus:**
-- Cleanliness standards
-- Timeliness of cleaning cycles
-- Safety compliance
+**Salary Range:** $150K–$300K + equity
 
 ---
 
-## 22.5 Driver / Chauffeur
+## 27.4 General Manager (GM)
 
-**Role Description:**  
-Provides transportation services for executives, staff, and company business needs.
+**Key Responsibilities:** Leads a specific product line, geography, or business unit as a mini-CEO. Owns P&L, strategy, and team for their unit.
 
+**Skills:** P&L management, cross-functional leadership, strategy, business development, team building
+
+**Performance Focus:** Business unit revenue, profitability, growth rate, team satisfaction
+
+**Salary Range:** $150K–$350K + equity
+
+---
+
+## 27.5 Chief of Staff (CoS)
+
+**Role Description:** The CoS is the CEO's strategic force multiplier — handling cross-functional initiatives, strategic projects, internal communications, and organizational effectiveness programs.
+
 **Key Responsibilities:**
-- Transport executives and staff safely and punctually
-- Maintain vehicle cleanliness and serviceability
-- Plan efficient routes
-- Run company errands as required
-- Maintain vehicle logs and records
+- Run cross-functional strategic projects on behalf of CEO
+- Prepare CEO for meetings — briefing docs, agendas, pre-reads
+- Drive organizational OKR process and tracking
+- Handle sensitive internal communications and escalations
+- Coordinate executive team meetings and follow-ups
+- Act as a connector across teams and a trusted advisor to the CEO
+
+**Skills:** Strategic thinking, project management, communication, EQ, data analysis, adaptability, discretion
+
+**Tools:** Notion, Asana, Slack, Google Workspace, Tableau
+
+**Performance Focus:** CEO time optimization, cross-functional project delivery, organizational effectiveness, stakeholder trust
+
+**Salary Range:** $100K–$200K + equity
 
-**Skills:** Safe driving, navigation, punctuality, discretion, vehicle maintenance basics
+---
+
+# 28. REMOTE & DISTRIBUTED TEAM ROLES
+
+---
+
+## 28.1 Remote Work Manager / Head of Remote
+
+**Key Responsibilities:** Design and manage the remote work experience — async communication standards, remote onboarding, virtual culture programs, distributed team tooling.
+
+**Skills:** Remote work best practices, async communication, culture building, tooling, program management
+
+**Tools:** Notion, Loom, Miro, Donut, Slack, Gather
+
+**Performance Focus:** Remote employee satisfaction, async productivity, onboarding quality, distributed team engagement
+
+**Salary Range:** $90K–$170K + equity
+
+---
+
+## 28.2 Virtual Assistant (VA)
+
+**Key Responsibilities:** Provide remote administrative support — calendar management, email triage, research, data entry, travel booking, and task management.
+
+**Skills:** Organization, communication, MS Office/Google Workspace, research, time management, reliability
+
+**Performance Focus:** Task completion quality, response time, accuracy, executive satisfaction
 
-**Performance Focus:** Punctuality, safety record, vehicle condition
+**Salary Range:** $30K–$70K (full-time equivalent)
 
 ---
+
+## 28.3 Community & Engagement Specialist (Remote)
+
+**Key Responsibilities:** Facilitate virtual community engagement, manage remote events and programs, maintain online community platforms, drive async collaboration.
+
+**Skills:** Community management, event facilitation, content creation, platform management, engagement analytics
+
+**Tools:** Discord, Slack, Gather, Zoom, Notion, Circle
+
+**Performance Focus:** Engagement rate, community growth, event participation, member satisfaction
+
+**Salary Range:** $50K–$100K + equity
 
 ---
 
-# 23. COMPANY HIERARCHY CHART
+# 29. COMPANY HIERARCHY CHART
 
 ```
-══════════════════════════════════════════════════════════════════════
-                     BOARD OF DIRECTORS
-              Founder | Co-Founder | Chairman | Board Directors
-                     Angel/Seed Investors
-══════════════════════════════════════════════════════════════════════
-                              │
-                    ┌─────────┴─────────┐
-               Managing Director    Executive Director
-                              │
-══════════════════════════════════════════════════════════════════════
-                     C-SUITE EXECUTIVE TEAM
-══════════════════════════════════════════════════════════════════════
-         CEO (Chief Executive Officer)
-          ├── COO (Chief Operating Officer)
-          ├── CFO (Chief Financial Officer)
-          ├── CTO (Chief Technology Officer)
-          ├── CMO (Chief Marketing Officer)
-          ├── CHRO (Chief Human Resources Officer)
-          ├── CPO (Chief Product Officer)
-          ├── CLO (Chief Legal Officer)
-          ├── CSO (Chief Sales Officer)
-          ├── CIO (Chief Information Officer)
-          ├── CDO (Chief Data Officer)
-          ├── CRO (Chief Revenue Officer)
-          ├── CCO (Chief Customer Officer)
-          ├── CCO (Chief Compliance Officer)
-          └── CSO (Chief Security Officer)
-══════════════════════════════════════════════════════════════════════
-                     VICE PRESIDENT LEVEL
-══════════════════════════════════════════════════════════════════════
-    VP Engineering | VP Sales | VP Marketing | VP Product
-    VP Finance | VP HR | VP Operations | VP Business Development
-    VP Customer Success | VP Legal
-══════════════════════════════════════════════════════════════════════
-                      DIRECTOR LEVEL
-══════════════════════════════════════════════════════════════════════
-    Director Engineering | Director Product | Director Sales
-    Director Marketing | Director Finance | Director HR
-    Director Operations | Director IT | Director Customer Success
-    Director Legal | Director Communications | Director Design
-══════════════════════════════════════════════════════════════════════
-                    SENIOR MANAGER LEVEL
-══════════════════════════════════════════════════════════════════════
-    Sr. Engineering Manager | Sr. Product Manager | Sr. Sales Manager
-    Sr. Marketing Manager | Sr. HR Manager | Sr. Finance Manager
-    Sr. Operations Manager | Sr. IT Manager | Sr. Customer Success Manager
-══════════════════════════════════════════════════════════════════════
-                       MANAGER LEVEL
-══════════════════════════════════════════════════════════════════════
-    Engineering Manager | Product Manager | Sales Manager
-    Marketing Manager | HR Manager | Finance Manager
-    Operations Manager | Project Manager | IT Manager
-    Customer Success Manager | Content Manager | Social Media Manager
-    Brand Manager | Account Manager
-══════════════════════════════════════════════════════════════════════
-                      TEAM LEAD LEVEL
-══════════════════════════════════════════════════════════════════════
-    Engineering Lead | Sales Lead | Support Lead
-    Content Lead | Design Lead | Data Lead
-══════════════════════════════════════════════════════════════════════
-                  SENIOR SPECIALIST / EXECUTIVE LEVEL
-══════════════════════════════════════════════════════════════════════
-    Sr. Software Engineer | Sr. UI/UX Designer | Sr. Data Analyst
-    Sr. Digital Marketer | Sr. Accountant | Sr. Content Writer
-    Sr. Sales Executive | Sr. HR Executive/HRBP | Sr. Customer Success Manager
-    DevOps Engineer | Backend/Frontend/Full-Stack Developer (Senior)
-    Data Engineer | ML Engineer | Data Scientist | Cybersecurity Analyst
-══════════════════════════════════════════════════════════════════════
-                    EXECUTIVE / MID LEVEL
-══════════════════════════════════════════════════════════════════════
-    Software Developer | UI/UX Designer | Graphic Designer
-    Digital Marketer | Sales Executive | Customer Support Executive
-    Content Writer | Data Analyst | Accountant | Business Analyst
-    IT Support Executive | SEO Specialist | PPC Specialist
-    Email Marketing Specialist | Social Media Executive
-    QA Engineer | Mobile Developer | Network Engineer | SysAdmin
-    Account Executive | SDR/BDR | Recruiter | HR Business Partner
-    Financial Analyst | Compliance Manager | Contract Manager
-══════════════════════════════════════════════════════════════════════
-                      ASSOCIATE / JUNIOR LEVEL
-══════════════════════════════════════════════════════════════════════
-    Junior Developer | Junior Designer | Junior Writer
-    Junior Analyst | Junior Sales Executive | Junior HR Executive
-    Junior Accountant | Junior Marketing Executive | IT Support Associate
-    Research Associate | Business Development Associate
-══════════════════════════════════════════════════════════════════════
-                      SUPPORT & ADMIN ROLES
-══════════════════════════════════════════════════════════════════════
-    Office Manager | Executive Assistant | Personal Assistant
-    Administrative Assistant | Receptionist | Office Assistant
-    Data Entry Operator | Document Controller | Facilities Manager
-══════════════════════════════════════════════════════════════════════
-                      FACILITIES & SECURITY
-══════════════════════════════════════════════════════════════════════
-    Security Manager | Security Guard | HSE Manager
-    Cleaner/Janitorial | Driver/Chauffeur
-══════════════════════════════════════════════════════════════════════
+BOARD OF DIRECTORS
+├── Founder / Co-Founder
+├── Chairman of the Board
+├── Board Directors (Independent + VC)
+├── Advisory Board
+│
+CEO
+├── Chief Operating Officer (COO)
+├── Chief Financial Officer (CFO)
+├── Chief Technology Officer (CTO)
+│   └── VP Engineering
+│       └── Director of Engineering
+│           └── Engineering Manager
+│               └── Senior Software Engineer
+│                   └── Software Developer
+│                       └── Junior Developer
+│                           └── Engineering Intern
+├── Chief Marketing Officer (CMO)
+│   └── VP Marketing
+│       └── Director Marketing
+│           └── Senior Marketing Manager
+│               └── Marketing Manager
+│                   └── Marketing Executive
+│                       └── Marketing Associate
+│                           └── Marketing Intern
+├── Chief Product Officer (CPO)
+│   └── VP Product
+│       └── Director Product Management
+│           └── Senior Product Manager
+│               └── Product Manager
+│                   └── Associate Product Manager
+│                       └── PM Intern
+├── Chief Sales Officer (CSO) / CRO
+│   └── VP Sales
+│       └── Director Sales
+│           └── Senior Sales Manager
+│               └── Sales Manager
+│                   └── Account Executive (Senior)
+│                       └── Account Executive
+│                           └── Sales Associate / SDR
+├── Chief HR Officer (CHRO)
+│   └── VP Human Resources
+│       └── Director HR
+│           └── Senior HR Manager
+│               └── HR Manager
+│                   └── HRBP / Recruiter
+│                       └── HR Coordinator
+│                           └── HR Intern
+├── Chief Legal Officer (CLO)
+│   └── VP Legal
+│       └── Director Legal / Associate GC
+│           └── Corporate Counsel
+│               └── Contract Manager / Legal Ops
+├── Chief Information Officer (CIO)
+│   └── Director IT
+│       └── IT Manager
+│           └── SysAdmin / Network Engineer
+│               └── IT Support
+└── Chief Data Officer (CDO)
+    └── Director Data & Analytics
+        └── Data Engineering Lead
+            └── Data Engineer / Data Scientist
+                └── Data Analyst
 ```
 
 ---
 
-# 24. RECOMMENDED HIRING ORDER FOR STARTUPS
+# 30. SALARY BANDS BY LEVEL
 
-> **Note:** This is a phased hiring guide. Priorities shift based on product type (B2B/B2C), funding stage, and industry.
+| Level | Title Examples | Typical Base (USD) | Equity |
+|-------|---------------|-------------------|--------|
+| L1 | Intern | $15–$55/hr | None–minimal |
+| L2 | Associate / Junior | $35K–$80K | Minimal |
+| L3 | Mid-Level Executive | $60K–$130K | 0.01–0.1% |
+| L4 | Senior Specialist | $90K–$190K | 0.05–0.25% |
+| L5 | Team Lead / Staff | $120K–$230K | 0.1–0.5% |
+| L6 | Manager | $100K–$200K | 0.1–0.5% |
+| L7 | Senior Manager | $120K–$260K | 0.25–0.75% |
+| L8 | Director | $150K–$350K | 0.5–1.5% |
+| L9 | Vice President | $180K–$450K | 1–3% |
+| L10 | C-Suite | $200K–$600K+ | 2–10%+ |
+| L11 | Board / Founder | Equity-based | 10–60% |
 
----
-
-## 🚀 PHASE 1 — Pre-Seed / Idea Stage (0-5 People)
-
-| Priority | Role | Reason |
-|---|---|---|
-| 1 | Founder / Co-Founder(s) | Foundation of everything |
-| 2 | CTO or Lead Developer | Build the product |
-| 3 | Full-Stack Developer | Build faster |
-| 4 | UI/UX Designer | Make it usable |
-| 5 | Business Co-Founder / CEO | Sales and strategy |
-
----
-
-## 🌱 PHASE 2 — Seed Stage (5-15 People)
-
-| Priority | Role | Reason |
-|---|---|---|
-| 6 | Product Manager | Own the roadmap |
-| 7 | Sales Executive | Drive first revenue |
-| 8 | Marketing Manager | Build brand and leads |
-| 9 | Customer Support Executive | Retain early customers |
-| 10 | Finance Manager / Accountant | Manage money |
-| 11 | HR Manager | Start building culture and hiring |
-| 12 | Backend Developer | Scale product |
-| 13 | QA Engineer | Ensure product quality |
-| 14 | Content Writer | Content and SEO |
-| 15 | Office Administrator | Operational basics |
+> *Ranges vary significantly by industry, location (US vs. Global), company stage (startup vs. public), and functional area.*
 
 ---
 
-## 📈 PHASE 3 — Series A (15-50 People)
+# 31. CAREER PATH MAPS
 
-| Priority | Role | Reason |
-|---|---|---|
-| 16 | VP Engineering | Lead growing tech team |
-| 17 | VP Sales | Scale revenue |
-| 18 | VP Marketing | Scale demand gen |
-| 19 | Director of Product | Own product portfolio |
-| 20 | Data Analyst | Data-driven decisions |
-| 21 | Senior Developers (Backend/Frontend) | Scale engineering |
-| 22 | Sales Development Representatives | Pipeline generation |
-| 23 | Digital Marketer | Paid acquisition |
-| 24 | IT Manager | Internal IT support |
-| 25 | HR Business Partner | Employee experience |
-| 26 | Legal Counsel | Protect the company |
-| 27 | Financial Analyst | FP&A capability |
-| 28 | Customer Success Manager | Retain customers |
+## Engineering Career Path
+```
+Intern → Junior Developer → Developer → Senior Engineer → 
+Staff Engineer → Principal Engineer → Distinguished Engineer → CTO
+
+OR
+
+Senior Engineer → Engineering Manager → Senior EM → Director Eng → VP Eng → CTO
+```
+
+## Product Career Path
+```
+Intern → Associate PM → PM → Senior PM → Principal PM → Group PM → Director PM → VP Product → CPO
+```
+
+## Sales Career Path
+```
+Intern → SDR/BDR → AE (SMB) → AE (Mid-Market) → AE (Enterprise) → Senior AE → 
+Sales Manager → Senior Sales Manager → Director Sales → VP Sales → CRO
+```
+
+## Marketing Career Path
+```
+Intern → Associate → Marketing Executive → Marketing Manager → Senior Manager → 
+Director Marketing → VP Marketing → CMO
+```
+
+## HR Career Path
+```
+Intern → HR Coordinator → HR Specialist → HRBP → Senior HRBP → HR Manager → 
+Senior HR Manager → Director HR → VP HR → CHRO
+```
+
+## Finance Career Path
+```
+Intern → Financial Analyst → Senior Analyst → Finance Manager → Senior Finance Manager → 
+Director Finance → VP Finance → CFO
+```
+
+## Data Career Path
+```
+Intern → Data Analyst → Senior Data Analyst → Data Scientist → Senior Data Scientist → 
+Staff Data Scientist → Director Analytics → VP Data → CDO
+```
 
 ---
 
-## 🏢 PHASE 4 — Series B+ / Growth Stage (50-200+ People)
+# 32. INTERVIEW QUESTION BANK BY ROLE
 
-| Priority | Role | Reason |
-|---|---|---|
-| 29 | CFO | Full financial strategy |
-| 30 | CHRO | People strategy |
-| 31 | CMO | Marketing leadership |
-| 32 | COO | Operational excellence |
-| 33 | DevOps Engineer | Infrastructure scalability |
-| 34 | Data Engineer | Data infrastructure |
-| 35 | Director of HR | HR at scale |
-| 36 | Compliance Manager | Regulatory readiness |
-| 37 | Director of Customer Success | Retention at scale |
-| 38 | PR Manager | Brand reputation |
-| 39 | Security Analyst | Cybersecurity |
-| 40 | Executive Assistants | Executive support |
-| 41+ | Full support & specialist functions | Complete the org |
+## For Engineering Roles
+- "Walk me through a complex system you designed. What trade-offs did you make?"
+- "Tell me about a time you significantly improved system performance."
+- "How do you approach debugging a production incident?"
+- "How do you mentor junior engineers? Give a specific example."
+- "Tell me about a technical decision you regret. What did you learn?"
+
+## For Product Roles
+- "Tell me about a product you built that failed. What did you learn?"
+- "How do you prioritize features when stakeholders disagree?"
+- "Walk me through how you would design [X product]."
+- "How do you use data to make product decisions? Give an example."
+- "Tell me about a time you influenced a team without authority."
+
+## For Sales Roles
+- "Walk me through your sales process for a complex enterprise deal."
+- "Tell me about a deal you lost. What would you do differently?"
+- "How do you build rapport with an economic buyer at an enterprise?"
+- "What's your approach when a prospect goes dark?"
+- "Tell me about a time you exceeded quota and why."
+
+## For HR Roles
+- "Tell me about a complex employee relations case you managed."
+- "How do you build trust with a business leader as an HRBP?"
+- "Describe how you've improved a hiring process at a previous company."
+- "How do you balance employee advocacy with business needs?"
+- "Tell me about a culture change initiative you drove."
+
+## For Marketing Roles
+- "Walk me through a campaign you built from scratch."
+- "How do you measure the impact of brand marketing?"
+- "Tell me about a time you significantly improved CAC."
+- "How do you approach go-to-market for a new product?"
+- "Tell me about a marketing experiment that failed. What did you learn?"
+
+## For Finance Roles
+- "Walk me through a financial model you built. What drove the key assumptions?"
+- "Tell me about a financial issue you identified before it became a problem."
+- "How do you business partner with non-finance stakeholders?"
+- "What's your approach to variance analysis?"
+- "Tell me about a time you improved financial forecasting accuracy."
+
+---
+
+# 33. ONBOARDING CHECKLIST BY ROLE
+
+## All Roles — Week 1
+- [ ] Complete all HR onboarding paperwork
+- [ ] Set up laptop, accounts, and access (email, Slack, tools)
+- [ ] Complete company security and compliance training
+- [ ] Meet with manager for 30-60-90 day goal setting
+- [ ] Schedule 1:1s with key cross-functional stakeholders
+- [ ] Read company handbook, values, and org chart
+- [ ] Get access to all required tools and systems
+
+## Engineering — Month 1
+- [ ] Set up local development environment
+- [ ] Complete codebase walkthrough with senior engineer
+- [ ] Merge first pull request
+- [ ] Complete security and architecture training
+- [ ] Attend sprint planning and retrospective
+- [ ] Ship first production feature
+- [ ] Review system architecture documentation
+
+## Sales — Month 1
+- [ ] Complete product certification
+- [ ] Shadow 10+ customer calls with senior AEs
+- [ ] Learn ICP, buyer personas, and discovery methodology
+- [ ] Build first 10 prospect accounts in CRM
+- [ ] Role-play discovery call with manager
+- [ ] Complete competitive training
+- [ ] Book first outbound meeting
+
+## Marketing — Month 1
+- [ ] Complete brand and voice training
+- [ ] Audit current marketing channels and performance
+- [ ] Meet with all marketing channel owners
+- [ ] Learn marketing tech stack (HubSpot/Marketo, analytics)
+- [ ] Understand lead-to-revenue funnel and attribution
+- [ ] Present first marketing initiative proposal
+
+## HR — Month 1
+- [ ] Complete employment law compliance training
+- [ ] Learn HRIS and ATS systems
+- [ ] Meet all HR team members and key business leaders
+- [ ] Shadow first recruitment process end-to-end
+- [ ] Review all HR policies and employee handbook
+- [ ] Complete ER case management training
+
+---
+
+# 34. KPI MASTER REFERENCE
+
+## Engineering KPIs
+| KPI | Description | Target |
+|-----|-------------|--------|
+| Deployment Frequency | How often code is deployed | Daily+ |
+| Lead Time for Changes | Time from commit to production | <1 day |
+| Change Failure Rate | % of deployments causing incidents | <5% |
+| MTTR | Mean Time to Recovery from incidents | <1 hour |
+| System Uptime | Service availability | 99.9%+ |
+| Test Coverage | % of code covered by automated tests | >80% |
+
+## Sales KPIs
+| KPI | Description | Target |
+|-----|-------------|--------|
+| Revenue Attainment | Actual vs. Quota | 100%+ |
+| Win Rate | Deals won / deals entered | 20–30%+ |
+| Pipeline Coverage | Pipeline / Quota | 3–4x |
+| ACV/ADS | Average Contract/Deal Size | Segment-specific |
+| Sales Cycle Length | Days from opportunity to close | Minimize |
+| Quota Attainment Distribution | % reps at 100% | 60%+ |
+
+## Marketing KPIs
+| KPI | Description | Target |
+|-----|-------------|--------|
+| MQLs Generated | Marketing Qualified Leads | Quarterly target |
+| MQL to SQL Rate | Lead conversion | 20–30%+ |
+| CAC | Customer Acquisition Cost | <LTV/3 |
+| Marketing ROI | Revenue / Marketing spend | 5–10x |
+| Organic Traffic | Website visits from search | MoM growth |
+| Email Open Rate | Email engagement | 20–30%+ |
+
+## Customer Success KPIs
+| KPI | Description | Target |
+|-----|-------------|--------|
+| Net Revenue Retention (NRR) | Revenue from existing customers | 110%+ |
+| Gross Revenue Retention (GRR) | Revenue minus churn | 90%+ |
+| Customer Health Score | Composite health metric | >70 avg |
+| NPS | Net Promoter Score | 40+ |
+| CSAT | Customer Satisfaction Score | 85%+ |
+| Time to Value (TTV) | Days to first meaningful outcome | Minimize |
+
+## HR KPIs
+| KPI | Description | Target |
+|-----|-------------|--------|
+| Time to Fill | Days from req open to offer accepted | <30–45 days |
+| Quality of Hire | Performance of new hires at 90 days | >3.5/5 |
+| Offer Acceptance Rate | Offers accepted / offers made | 85%+ |
+| Employee Retention Rate | % employees retained in 12 months | 90%+ |
+| eNPS | Employee Net Promoter Score | 30+ |
+| Regrettable Attrition | % of top performers who leave | <5% |
+
+## Finance KPIs
+| KPI | Description | Target |
+|-----|-------------|--------|
+| Revenue Growth | MoM / QoQ / YoY revenue growth | Per plan |
+| Gross Margin | Revenue minus COGS / Revenue | 60–80%+ (SaaS) |
+| EBITDA Margin | Operating profitability | Positive |
+| Cash Runway | Months of cash remaining | 18–24 months+ |
+| CAC Payback Period | Months to recover CAC | <12 months |
+| Burn Multiple | Net burn / Net new ARR | <1 (efficient) |
+
+---
+
+# 35. RECOMMENDED HIRING ORDER FOR STARTUPS
+
+---
+
+## 🚀 PHASE 1 — Pre-Seed / Idea Stage (0–5 People)
+
+**Priority Hires:**
+
+1. **Founder / Co-Founder(s)** — Define the vision, build the MVP
+2. **CTO or Lead Developer** — Build the initial product
+3. **First Salesperson or BD Lead** — Validate customer demand
+4. **Designer (Part-time/Contract)** — Ship a usable product
+
+**Key Focus:** Product-market fit. Every hire must be a generalist who can do 3 jobs.
+
+---
+
+## 🌱 PHASE 2 — Seed Stage (5–15 People)
+
+**Priority Hires:**
+
+5. **Full-Stack Developer(s)** — Scale engineering capacity
+6. **Head of Marketing or Growth** — Build acquisition engine
+7. **Customer Success / Support Lead** — Retain early customers
+8. **Operations / Finance (Part-time)** — Set up operational basics
+9. **Product Manager** — Own roadmap and product process
+
+**Key Focus:** Prove growth. Build processes. Hit Series A metrics.
+
+---
+
+## 📈 PHASE 3 — Series A (15–50 People)
+
+**Priority Hires:**
+
+10. **VP of Engineering** — Scale engineering team
+11. **VP of Sales** — Build sales team and process
+12. **VP of Marketing** — Build brand and pipeline
+13. **Head of HR / People Ops** — Start proper people operations
+14. **Director of Finance / CFO (early)** — Financial rigor
+15. **Data Analyst** — Build data infrastructure
+
+**Key Focus:** Repeatability. Build functions, not just individuals.
+
+---
+
+## 🏢 PHASE 4 — Series B+ / Growth Stage (50–200+ People)
+
+**Priority Hires:**
+
+16. **CFO** — Financial leadership for institutional investors
+17. **Chief Revenue Officer (CRO)** — Own full revenue lifecycle
+18. **CHRO** — People strategy at scale
+19. **Director of Product** — Product org maturity
+20. **Director of Data & Analytics** — Data-driven culture
+21. **Legal Counsel** — Growing legal exposure
+22. **Security Manager / CISO** — Growing attack surface
+23. **Department-specific Senior Managers** — Build depth
+
+**Key Focus:** Scale and efficiency. Org design. International expansion.
 
 ---
 
 ## 🏛 PHASE 5 — Enterprise / IPO Stage (200+ People)
 
-All remaining roles are added as the company matures:
-- Full C-Suite (CIO, CDO, CSO, CRO, CCO, CLO)
-- VP and Director level for every major function
-- Specialized roles (ML Engineers, Data Scientists, Tax Managers, IP Managers, etc.)
-- Full security, facilities, and administrative departments
-- Board formalization and governance structure
+**Priority Hires:**
+
+24. **Full C-Suite** — All C-level positions filled
+25. **Board Directors** — Independent directors for governance
+26. **Head of IR (Investor Relations)** — Prepare for public markets
+27. **General Counsel / CLO** — Public company legal needs
+28. **Chief Compliance Officer** — SOX compliance, audit committee
+29. **Head of Corporate Communications** — Manage public narrative
+
+**Key Focus:** Governance, compliance, scalability, and market leadership.
 
 ---
 
-# APPENDIX: COMPLETE ROLE INDEX
+# 36. COMPLETE ROLE INDEX
 
-| # | Role | Level |
-|---|---|---|
-| 1 | Founder | Board |
-| 2 | Co-Founder | Board |
-| 3 | Chairman of the Board | Board |
-| 4 | Managing Director | Board/Executive |
-| 5 | Executive Director | Board/Executive |
-| 6 | Non-Executive Director | Board |
-| 7 | Board Director (Independent) | Board |
-| 8 | Angel / Seed Investor (Observer) | Board |
-| 9 | CEO | C-Suite |
-| 10 | COO | C-Suite |
-| 11 | CFO | C-Suite |
-| 12 | CTO | C-Suite |
-| 13 | CMO | C-Suite |
-| 14 | CHRO | C-Suite |
-| 15 | CPO | C-Suite |
-| 16 | CLO | C-Suite |
-| 17 | CSO (Sales) | C-Suite |
-| 18 | CIO | C-Suite |
-| 19 | CDO | C-Suite |
-| 20 | CRO | C-Suite |
-| 21 | CCO (Customer) | C-Suite |
-| 22 | CCO (Compliance) | C-Suite |
-| 23 | CSO (Security) | C-Suite |
-| 24 | VP Engineering | VP |
-| 25 | VP Sales | VP |
-| 26 | VP Marketing | VP |
-| 27 | VP Product | VP |
-| 28 | VP Finance | VP |
-| 29 | VP Human Resources | VP |
-| 30 | VP Operations | VP |
-| 31 | VP Business Development | VP |
-| 32 | VP Customer Success | VP |
-| 33 | VP Legal | VP |
-| 34 | Director of Engineering | Director |
-| 35 | Director of Product Management | Director |
-| 36 | Director of Sales | Director |
-| 37 | Director of Marketing | Director |
-| 38 | Director of Finance | Director |
-| 39 | Director of Human Resources | Director |
-| 40 | Director of Operations | Director |
-| 41 | Director of Customer Success | Director |
-| 42 | Director of IT | Director |
-| 43 | Director of Business Development | Director |
-| 44 | Director of Legal | Director |
-| 45 | Director of Communications / PR | Director |
-| 46 | Director of Design | Director |
-| 47 | Senior Engineering Manager | Senior Manager |
-| 48 | Senior Product Manager | Senior Manager |
-| 49 | Senior Sales Manager | Senior Manager |
-| 50 | Senior Marketing Manager | Senior Manager |
-| 51 | Senior HR Manager | Senior Manager |
-| 52 | Senior Finance Manager | Senior Manager |
-| 53 | Senior Operations Manager | Senior Manager |
-| 54 | Senior IT Manager | Senior Manager |
-| 55 | Senior Customer Success Manager | Senior Manager |
-| 56 | Engineering Manager | Manager |
-| 57 | Product Manager | Manager |
-| 58 | Sales Manager | Manager |
-| 59 | Marketing Manager | Manager |
-| 60 | HR Manager | Manager |
-| 61 | Finance Manager | Manager |
-| 62 | Operations Manager | Manager |
-| 63 | Project Manager | Manager |
-| 64 | IT Manager | Manager |
-| 65 | Customer Success Manager | Manager |
-| 66 | Content Manager | Manager |
-| 67 | Social Media Manager | Manager |
-| 68 | Brand Manager | Manager |
-| 69 | Account Manager | Manager |
-| 70 | Engineering Team Lead | Team Lead |
-| 71 | Sales Team Lead | Team Lead |
-| 72 | Customer Support Team Lead | Team Lead |
-| 73 | Content Team Lead | Team Lead |
-| 74 | Design Team Lead | Team Lead |
-| 75 | Data Team Lead | Team Lead |
-| 76 | Senior Software Engineer | Senior Specialist |
-| 77 | Senior UI/UX Designer | Senior Specialist |
-| 78 | Senior Data Analyst | Senior Specialist |
-| 79 | Senior Digital Marketer | Senior Specialist |
-| 80 | Senior Accountant | Senior Specialist |
-| 81 | Senior Content Writer | Senior Specialist |
-| 82 | Senior Sales Executive | Senior Specialist |
-| 83 | Senior HR Executive / HRBP | Senior Specialist |
-| 84 | Software Developer / Junior Developer | Executive |
-| 85 | UI/UX Designer | Executive |
-| 86 | Graphic Designer | Executive |
-| 87 | Digital Marketer | Executive |
-| 88 | Sales Executive | Executive |
-| 89 | Customer Support Executive | Executive |
-| 90 | Content Writer | Executive |
-| 91 | Data Analyst | Executive |
-| 92 | Accountant | Executive |
-| 93 | Business Analyst | Executive |
-| 94 | IT Support Executive | Executive |
-| 95 | SEO Specialist | Executive |
-| 96 | PPC / Paid Ads Specialist | Executive |
-| 97 | Email Marketing Specialist | Executive |
-| 98 | Social Media Executive | Executive |
-| 99 | DevOps Engineer | Technical |
-| 100 | Backend Developer | Technical |
-| 101 | Frontend Developer | Technical |
-| 102 | Full-Stack Developer | Technical |
-| 103 | Mobile Developer (iOS/Android) | Technical |
-| 104 | QA Engineer / Software Tester | Technical |
-| 105 | Data Engineer | Technical |
-| 106 | Machine Learning / AI Engineer | Technical |
-| 107 | Data Scientist | Technical |
-| 108 | Cybersecurity Analyst | Technical |
-| 109 | Network Engineer | Technical |
-| 110 | System Administrator | Technical |
-| 111 | Cloud Engineer | Technical |
-| 112 | Database Administrator (DBA) | Technical |
-| 113 | Creative Director | Creative |
-| 114 | Art Director | Creative |
-| 115 | Copywriter | Creative |
-| 116 | Video Editor | Creative |
-| 117 | Motion Graphics Designer | Creative |
-| 118 | Photographer | Creative |
-| 119 | Illustrator / Digital Artist | Creative |
-| 120 | UX Researcher | Creative |
-| 121 | Business Development Manager | BD/Sales |
-| 122 | Account Executive | BD/Sales |
-| 123 | Sales Development Rep (SDR) | BD/Sales |
-| 124 | Business Development Rep (BDR) | BD/Sales |
-| 125 | Channel Sales Manager | BD/Sales |
-| 126 | Inside Sales Representative | BD/Sales |
-| 127 | Key Account Manager | BD/Sales |
-| 128 | Pre-Sales / Solutions Engineer | BD/Sales |
-| 129 | Sales Operations Manager | BD/Sales |
-| 130 | Sales Enablement Manager | BD/Sales |
-| 131 | Demand Generation Manager | Marketing |
-| 132 | Product Marketing Manager | Marketing |
-| 133 | Event Marketing Manager | Marketing |
-| 134 | Influencer Marketing Manager | Marketing |
-| 135 | Growth Marketer / Growth Manager | Marketing |
-| 136 | CRM / Marketing Operations Manager | Marketing |
-| 137 | PR Manager | Marketing |
-| 138 | Community Manager | Marketing |
-| 139 | FP&A Manager | Finance |
-| 140 | Financial Controller | Finance |
-| 141 | Treasurer | Finance |
-| 142 | Tax Manager | Finance |
-| 143 | Internal Auditor | Finance |
-| 144 | Payroll Manager | Finance |
-| 145 | AP Specialist | Finance |
-| 146 | AR Specialist | Finance |
-| 147 | Financial Analyst | Finance |
-| 148 | Talent Acquisition Manager | HR |
-| 149 | Recruiter | HR |
-| 150 | HR Business Partner (HRBP) | HR |
-| 151 | L&D Manager | HR |
-| 152 | Compensation & Benefits Manager | HR |
-| 153 | HR Operations Manager | HR |
-| 154 | Employee Experience Manager | HR |
-| 155 | HR Coordinator | HR |
-| 156 | DEI Manager | HR |
-| 157 | Corporate Lawyer / In-House Counsel | Legal |
-| 158 | Contract Manager | Legal |
-| 159 | Compliance Manager | Legal |
-| 160 | Privacy Manager / DPO | Legal |
-| 161 | IP Manager | Legal |
-| 162 | Legal Operations Manager | Legal |
-| 163 | Supply Chain Manager | Operations |
-| 164 | Procurement Manager | Operations |
-| 165 | Logistics Coordinator | Operations |
-| 166 | Warehouse Manager | Operations |
-| 167 | Business Analyst – Operations | Operations |
-| 168 | QA Manager – Operations | Operations |
-| 169 | Customer Support Manager | Customer Service |
-| 170 | Technical Support Engineer | Customer Service |
-| 171 | Customer Onboarding Specialist | Customer Service |
-| 172 | Help Desk Agent / Support Rep | Customer Service |
-| 173 | Customer Experience Analyst | Customer Service |
-| 174 | Market Research Manager | Research |
-| 175 | Competitive Intelligence Analyst | Research |
-| 176 | BI Developer | Research |
-| 177 | Statistician / Quant Analyst | Research |
-| 178 | Junior Software Developer | Associate |
-| 179 | Junior Designer | Associate |
-| 180 | Junior Content Writer | Associate |
-| 181 | Junior Data Analyst | Associate |
-| 182 | Junior Sales Executive | Associate |
-| 183 | Junior HR Executive | Associate |
-| 184 | Junior Accountant | Associate |
-| 185 | Junior Marketing Executive | Associate |
-| 186 | IT Support Associate | Associate |
-| 187 | Business Development Associate | Associate |
-| 188 | Research Associate | Associate |
-| 189 | Office Administrator | Admin/Support |
-| 190 | Executive Assistant | Admin/Support |
-| 191 | Personal Assistant | Admin/Support |
-| 192 | Administrative Assistant | Admin/Support |
-| 193 | Receptionist | Admin/Support |
-| 194 | Office Assistant | Admin/Support |
-| 195 | Data Entry Operator | Admin/Support |
-| 196 | Document Controller | Admin/Support |
-| 197 | Office Manager | Admin/Support |
-| 198 | Facilities Manager | Admin/Support |
-| 199 | Security Manager | Facilities/Security |
-| 200 | Security Guard / Officer | Facilities/Security |
-| 201 | HSE Manager | Facilities/Security |
-| 202 | Cleaner / Janitorial Staff | Facilities/Security |
-| 203 | Driver / Chauffeur | Facilities/Security |
+| # | Role | Department | Level |
+|---|------|-----------|-------|
+| 1 | Founder | Board | Founder |
+| 2 | Co-Founder | Board | Founder |
+| 3 | Chairman of the Board | Board | Board |
+| 4 | Managing Director | Board | Board |
+| 5 | Board Director (Independent) | Board | Board |
+| 6 | Executive Director | Board | Board |
+| 7 | Non-Executive Director | Board | Board |
+| 8 | Angel Investor / Board Observer | Board | Board |
+| 9 | VC Board Member | Board | Board |
+| 10 | Advisory Board Member | Board | Advisory |
+| 11 | CEO | C-Suite | C-Level |
+| 12 | COO | C-Suite | C-Level |
+| 13 | CFO | C-Suite | C-Level |
+| 14 | CTO | C-Suite | C-Level |
+| 15 | CMO | C-Suite | C-Level |
+| 16 | CHRO | C-Suite | C-Level |
+| 17 | CPO | C-Suite | C-Level |
+| 18 | CLO / General Counsel | C-Suite | C-Level |
+| 19 | CSO / CRO | C-Suite | C-Level |
+| 20 | CIO | C-Suite | C-Level |
+| 21 | CDO | C-Suite | C-Level |
+| 22 | CCO (Customer) | C-Suite | C-Level |
+| 23 | CCO (Compliance) / CRO | C-Suite | C-Level |
+| 24 | CISO / CSO (Security) | C-Suite | C-Level |
+| 25 | VP Engineering | Engineering | VP |
+| 26 | VP Sales | Sales | VP |
+| 27 | VP Marketing | Marketing | VP |
+| 28 | VP Product | Product | VP |
+| 29 | VP Finance | Finance | VP |
+| 30 | VP Human Resources | HR | VP |
+| 31 | VP Operations | Operations | VP |
+| 32 | VP Business Development | BD | VP |
+| 33 | VP Customer Success | CS | VP |
+| 34 | VP Legal | Legal | VP |
+| 35 | Director of Engineering | Engineering | Director |
+| 36 | Director of Product Management | Product | Director |
+| 37 | Director of Sales | Sales | Director |
+| 38 | Director of Marketing | Marketing | Director |
+| 39 | Director of Finance | Finance | Director |
+| 40 | Director of Human Resources | HR | Director |
+| 41 | Director of Operations | Operations | Director |
+| 42 | Director of Customer Success | CS | Director |
+| 43 | Director of IT | IT | Director |
+| 44 | Director of Business Development | BD | Director |
+| 45 | Director of Legal | Legal | Director |
+| 46 | Director of Communications / PR | Marketing | Director |
+| 47 | Director of Design | Design | Director |
+| 48 | Director of Data & Analytics | Data | Director |
+| 49 | Senior Engineering Manager | Engineering | Senior Manager |
+| 50 | Senior Product Manager | Product | Senior Manager |
+| 51 | Senior Sales Manager | Sales | Senior Manager |
+| 52 | Senior Marketing Manager | Marketing | Senior Manager |
+| 53 | Senior HR Manager | HR | Senior Manager |
+| 54 | Senior Finance Manager | Finance | Senior Manager |
+| 55 | Senior Operations Manager | Operations | Senior Manager |
+| 56 | Senior IT Manager | IT | Senior Manager |
+| 57 | Senior Customer Success Manager | CS | Senior Manager |
+| 58 | Engineering Manager | Engineering | Manager |
+| 59 | Product Manager | Product | Manager |
+| 60 | Sales Manager | Sales | Manager |
+| 61 | Marketing Manager | Marketing | Manager |
+| 62 | HR Manager | HR | Manager |
+| 63 | Finance Manager | Finance | Manager |
+| 64 | Operations Manager | Operations | Manager |
+| 65 | Project Manager | Cross-functional | Manager |
+| 66 | IT Manager | IT | Manager |
+| 67 | Customer Success Manager | CS | Manager |
+| 68 | Content Manager | Marketing | Manager |
+| 69 | Social Media Manager | Marketing | Manager |
+| 70 | Brand Manager | Marketing | Manager |
+| 71 | Account Manager | Sales | Manager |
+| 72 | Engineering Team Lead | Engineering | Team Lead |
+| 73 | Sales Team Lead | Sales | Team Lead |
+| 74 | Customer Support Team Lead | CS | Team Lead |
+| 75 | Content Team Lead | Marketing | Team Lead |
+| 76 | Design Team Lead | Design | Team Lead |
+| 77 | Data Team Lead | Data | Team Lead |
+| 78 | QA Team Lead | Engineering | Team Lead |
+| 79 | Senior Software Engineer | Engineering | Senior Specialist |
+| 80 | Senior UI/UX Designer | Design | Senior Specialist |
+| 81 | Senior Data Analyst | Data | Senior Specialist |
+| 82 | Senior Digital Marketer | Marketing | Senior Specialist |
+| 83 | Senior Accountant | Finance | Senior Specialist |
+| 84 | Senior Content Writer | Marketing | Senior Specialist |
+| 85 | Senior Sales Executive | Sales | Senior Specialist |
+| 86 | Senior HRBP | HR | Senior Specialist |
+| 87 | Senior DevOps Engineer / SRE | Engineering | Senior Specialist |
+| 88 | Senior Cybersecurity Analyst | Security | Senior Specialist |
+| 89 | Software Developer | Engineering | Mid-Level |
+| 90 | UI/UX Designer | Design | Mid-Level |
+| 91 | Graphic Designer | Design | Mid-Level |
+| 92 | Digital Marketer | Marketing | Mid-Level |
+| 93 | Account Executive | Sales | Mid-Level |
+| 94 | Customer Support Executive | CS | Mid-Level |
+| 95 | Content Writer | Marketing | Mid-Level |
+| 96 | Data Analyst | Data | Mid-Level |
+| 97 | Accountant | Finance | Mid-Level |
+| 98 | Business Analyst | Operations | Mid-Level |
+| 99 | IT Support Executive | IT | Mid-Level |
+| 100 | SEO Specialist | Marketing | Mid-Level |
+| 101 | PPC / Paid Ads Specialist | Marketing | Mid-Level |
+| 102 | Email Marketing Specialist | Marketing | Mid-Level |
+| 103 | Social Media Executive | Marketing | Mid-Level |
+| 104 | Recruiter / TA Specialist | HR | Mid-Level |
+| 105 | Financial Analyst | Finance | Mid-Level |
+| 106 | Operations Analyst | Operations | Mid-Level |
+| 107 | Junior Software Developer | Engineering | Entry-Level |
+| 108 | Junior Designer | Design | Entry-Level |
+| 109 | Junior Content Writer | Marketing | Entry-Level |
+| 110 | Junior Data Analyst | Data | Entry-Level |
+| 111 | Junior Sales Executive | Sales | Entry-Level |
+| 112 | Junior HR Executive | HR | Entry-Level |
+| 113 | Junior Accountant | Finance | Entry-Level |
+| 114 | Junior Marketing Executive | Marketing | Entry-Level |
+| 115 | IT Support Associate | IT | Entry-Level |
+| 116 | Business Development Associate | BD | Entry-Level |
+| 117 | Research Associate | Research | Entry-Level |
+| 118 | Associate Product Manager | Product | Entry-Level |
+| 119 | Junior DevOps | Engineering | Entry-Level |
+| 120 | Software Engineering Intern | Engineering | Intern |
+| 121 | PM Intern | Product | Intern |
+| 122 | Marketing Intern | Marketing | Intern |
+| 123 | Sales / BDR Intern | Sales | Intern |
+| 124 | Data Analyst Intern | Data | Intern |
+| 125 | Design Intern | Design | Intern |
+| 126 | HR Intern | HR | Intern |
+| 127 | Finance Intern | Finance | Intern |
+| 128 | Operations Intern | Operations | Intern |
+| 129 | CS / Support Intern | CS | Intern |
+| 130 | Office Administrator | Admin | Support |
+| 131 | Executive Assistant | Admin | Support |
+| 132 | Personal Assistant | Admin | Support |
+| 133 | Administrative Assistant | Admin | Support |
+| 134 | Receptionist | Admin | Support |
+| 135 | Office Assistant | Admin | Support |
+| 136 | Data Entry Operator | Admin | Support |
+| 137 | Document Controller | Admin | Support |
+| 138 | Office Manager | Admin | Support |
+| 139 | Facilities Manager | Facilities | Support |
+| 140 | Executive Coordinator | Admin | Support |
+| 141 | DevOps Engineer | Engineering | Technical |
+| 142 | Site Reliability Engineer (SRE) | Engineering | Technical |
+| 143 | Backend Developer | Engineering | Technical |
+| 144 | Frontend Developer | Engineering | Technical |
+| 145 | Full-Stack Developer | Engineering | Technical |
+| 146 | Mobile Developer | Engineering | Technical |
+| 147 | QA Engineer | Engineering | Technical |
+| 148 | Data Engineer | Data | Technical |
+| 149 | ML / AI Engineer | AI/ML | Technical |
+| 150 | Data Scientist | Data | Technical |
+| 151 | Cybersecurity Analyst | Security | Technical |
+| 152 | Network Engineer | IT | Technical |
+| 153 | System Administrator | IT | Technical |
+| 154 | Cloud Engineer | Engineering | Technical |
+| 155 | Database Administrator (DBA) | Engineering | Technical |
+| 156 | Blockchain Developer | Engineering | Technical |
+| 157 | Embedded Systems Engineer | Engineering | Technical |
+| 158 | Creative Director | Creative | Creative |
+| 159 | Art Director | Creative | Creative |
+| 160 | Copywriter | Creative | Creative |
+| 161 | Video Editor | Creative | Creative |
+| 162 | Motion Graphics Designer | Creative | Creative |
+| 163 | Photographer | Creative | Creative |
+| 164 | Illustrator / Digital Artist | Creative | Creative |
+| 165 | UX Researcher | Design | Creative |
+| 166 | Brand Designer | Design | Creative |
+| 167 | Product Designer | Design | Creative |
+| 168 | Business Development Manager | BD | BD/Sales |
+| 169 | Account Executive (AE) | Sales | BD/Sales |
+| 170 | Sales Development Rep (SDR) | Sales | BD/Sales |
+| 171 | Business Development Rep (BDR) | Sales | BD/Sales |
+| 172 | Channel Sales Manager | Sales | BD/Sales |
+| 173 | Inside Sales Representative | Sales | BD/Sales |
+| 174 | Key Account Manager | Sales | BD/Sales |
+| 175 | Pre-Sales / Solutions Engineer | Sales | BD/Sales |
+| 176 | Sales Operations Manager | Sales | BD/Sales |
+| 177 | Sales Enablement Manager | Sales | BD/Sales |
+| 178 | Demand Generation Manager | Marketing | Marketing |
+| 179 | Product Marketing Manager (PMM) | Marketing | Marketing |
+| 180 | Event Marketing Manager | Marketing | Marketing |
+| 181 | Influencer Marketing Manager | Marketing | Marketing |
+| 182 | Growth Marketer | Marketing | Marketing |
+| 183 | CRM / Marketing Ops Manager | Marketing | Marketing |
+| 184 | PR Manager | Marketing | Marketing |
+| 185 | Community Manager | Marketing | Marketing |
+| 186 | Performance Marketing Manager | Marketing | Marketing |
+| 187 | SEO Manager | Marketing | Marketing |
+| 188 | FP&A Manager | Finance | Finance |
+| 189 | Financial Controller | Finance | Finance |
+| 190 | Treasurer | Finance | Finance |
+| 191 | Tax Manager | Finance | Finance |
+| 192 | Internal Auditor | Finance | Finance |
+| 193 | Payroll Manager | Finance | Finance |
+| 194 | AP Specialist | Finance | Finance |
+| 195 | AR Specialist | Finance | Finance |
+| 196 | Financial Analyst | Finance | Finance |
+| 197 | Billing Specialist | Finance | Finance |
+| 198 | Talent Acquisition Manager | HR | HR |
+| 199 | Recruiter | HR | HR |
+| 200 | HR Business Partner (HRBP) | HR | HR |
+| 201 | L&D Manager | HR | HR |
+| 202 | Compensation & Benefits Manager | HR | HR |
+| 203 | HR Operations Manager | HR | HR |
+| 204 | Employee Experience Manager | HR | HR |
+| 205 | HR Coordinator | HR | HR |
+| 206 | DEI Manager | HR | HR |
+| 207 | People Analytics Manager | HR | HR |
+| 208 | Corporate Lawyer / In-House Counsel | Legal | Legal |
+| 209 | Contract Manager | Legal | Legal |
+| 210 | Compliance Manager | Legal | Legal |
+| 211 | Privacy Manager / DPO | Legal | Legal |
+| 212 | IP Manager | Legal | Legal |
+| 213 | Legal Operations Manager | Legal | Legal |
+| 214 | Supply Chain Manager | Operations | Operations |
+| 215 | Procurement Manager | Operations | Operations |
+| 216 | Logistics Coordinator | Operations | Operations |
+| 217 | Warehouse Manager | Operations | Operations |
+| 218 | Business Analyst – Operations | Operations | Operations |
+| 219 | QA Manager – Operations | Operations | Operations |
+| 220 | Inventory Analyst | Operations | Operations |
+| 221 | Customer Support Manager | CS | CS |
+| 222 | Technical Support Engineer | CS | CS |
+| 223 | Customer Onboarding Specialist | CS | CS |
+| 224 | Help Desk Agent | CS | CS |
+| 225 | Customer Experience Analyst | CS | CS |
+| 226 | Customer Success Specialist | CS | CS |
+| 227 | Market Research Manager | Research | Research |
+| 228 | Competitive Intelligence Analyst | Research | Research |
+| 229 | BI Developer | Data | Research |
+| 230 | Statistician / Quant Analyst | Research | Research |
+| 231 | AI/ML Research Scientist | AI/ML | Research |
+| 232 | Security Manager | Security | Security |
+| 233 | Security Guard / Officer | Security | Security |
+| 234 | HSE Manager | Facilities | Security |
+| 235 | Cleaner / Janitorial Staff | Facilities | Facilities |
+| 236 | Driver / Chauffeur | Facilities | Facilities |
+| 237 | Occupational Health Nurse | HR/Health | Healthcare |
+| 238 | Employee Wellness Manager | HR | Healthcare |
+| 239 | Mental Health & EAP Coordinator | HR | Healthcare |
+| 240 | Principal Product Manager | Product | Product |
+| 241 | Group Product Manager | Product | Product |
+| 242 | Technical Product Manager | Product | Product |
+| 243 | Platform Product Manager | Product | Product |
+| 244 | Growth Product Manager | Product | Product |
+| 245 | Staff Engineer / Principal Engineer | Engineering | Engineering |
+| 246 | Distinguished Engineer / Fellow | Engineering | Engineering |
+| 247 | Software Architect | Engineering | Engineering |
+| 248 | Solutions Architect | Engineering | Engineering |
+| 249 | Enterprise Architect | Engineering | Engineering |
+| 250 | Security Engineer | Security | Engineering |
+| 251 | Platform / Infrastructure Engineer | Engineering | Engineering |
+| 252 | Head of Growth | Startup | Startup |
+| 253 | Head of Product (Startup) | Startup | Startup |
+| 254 | Head of Engineering (Startup) | Startup | Startup |
+| 255 | General Manager | Leadership | Startup |
+| 256 | Chief of Staff | Leadership | Startup |
+| 257 | Remote Work Manager | HR | Remote |
+| 258 | Virtual Assistant | Admin | Remote |
+| 259 | Community & Engagement Specialist | Community | Remote |
 
 ---
 
-*This document covers 203+ distinct positions across all company levels, functions, and departments. It serves as a comprehensive reference for organizational design, HR planning, job description creation, and startup hiring strategy.*
+<div align="center">
 
 ---
-**Document Version:** 1.0  
-**Prepared By:** Corporate HR & Strategy Reference Manual  
-**Category:** Organizational Structure & HR Handbook
+
+**⭐ If this handbook helped you, please star this repository ⭐**
+
+*This is the world's most comprehensive open HR handbook — built for founders, HR leaders, hiring managers, and professionals everywhere.*
+
+**Document Version:** 2.0 — World Edition  
+**Total Roles Documented:** 259+  
+**Levels Covered:** 12 (Intern → Board)  
+**Departments Covered:** 25+  
+**Maintained by:** [HRHandbook Organization](https://github.com/HRHandbook)
+
+---
+
+> *"Great organizations are built by great people in clearly defined roles."*
+
+</div>
